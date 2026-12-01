@@ -1,0 +1,49 @@
+{
+  "strict_passed": false,
+  "methods": {
+    "wgmm": {
+      "session_checks_passed": true,
+      "verified": 55,
+      "strict_zero_quality_passed": false,
+      "clean_signed_partition_max_abs": {
+        "M2": 2.557002126970306e-15,
+        "ari": 0.0,
+        "cov": 0.0,
+        "low_support_recall": 0.0,
+        "vms": 0.0
+      },
+      "max_parameter_error": {
+        "center_max_abs": 2.220446049250313e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0
+      },
+      "median_runtime_s": 37.39193779998459,
+      "recovered_10x": 5,
+      "number_true_process_sessions": 55,
+      "process_peak_mib": 847.33203125
+    },
+    "wkm": {
+      "session_checks_passed": true,
+      "verified": 55,
+      "strict_zero_quality_passed": true,
+      "clean_signed_partition_max_abs": {
+        "ari": 0.0,
+        "low_support_recall": 0.0,
+        "vms": 0.0
+      },
+      "max_parameter_error": {
+        "center_max_abs": 2.220446049250313e-16
+      },
+      "median_runtime_s": 20.36377579998225,
+      "recovered_10x": 5,
+      "number_true_process_sessions": 55,
+      "process_peak_mib": 582.94140625
+    }
+  },
+  "raw_reverified_signed_frames": 420,
+  "negative_tests_rejected": 12,
+  "elapsed_after_recovery_s": 775.3628116999753,
+  "worker_count": 4,
+  "phase1_windows_precrypto_failures": 4,
+  "plan_sha256": "d7a1576a93b4da3b054c51bb210650580c8af410690036c9a5db8864dedd2200"
+}

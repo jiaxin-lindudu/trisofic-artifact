@@ -1,0 +1,2522 @@
+{
+  "matched_units": 100,
+  "archive_npz_and_receipt_pairs_verified": 200,
+  "condition_views_verified": 400,
+  "client_or_cluster_fits": 0,
+  "encryption_rounds": 0,
+  "logistic_diagnostic_fits": 16,
+  "aggregate_results": {
+    "wkm": {
+      "clean-f0": {
+        "digits": {
+          "random_pair_precision": {
+            "mean": 0.09090909090909091,
+            "ci95": [
+              0.09090909090909091,
+              0.09090909090909091
+            ]
+          },
+          "mean_distance_auroc": {
+            "mean": 0.508215061728395,
+            "ci95": [
+              0.5011044575604925,
+              0.5153256658962976
+            ]
+          },
+          "mean_distance_precision_at_1pct": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "weight_gap_auroc": {
+            "mean": 0.532024375308642,
+            "ci95": [
+              0.515927847128312,
+              0.548120903488972
+            ]
+          },
+          "weight_gap_precision_at_1pct": {
+            "mean": 0.10645618196037046,
+            "ci95": [
+              0.09841058287363436,
+              0.11450178104710657
+            ]
+          },
+          "joint_auroc": {
+            "mean": 0.5307216197530865,
+            "ci95": [
+              0.516052739980346,
+              0.5453904995258271
+            ]
+          },
+          "joint_precision_at_1pct": {
+            "mean": 0.0856,
+            "ci95": [
+              0.06371636557707579,
+              0.1074836344229242
+            ]
+          }
+        },
+        "reuters": {
+          "random_pair_precision": {
+            "mean": 0.015075376884422112,
+            "ci95": [
+              0.01507537688442211,
+              0.015075376884422113
+            ]
+          },
+          "mean_distance_auroc": {
+            "mean": 0.5264394183673469,
+            "ci95": [
+              0.5224605011835153,
+              0.5304183355511785
+            ]
+          },
+          "mean_distance_precision_at_1pct": {
+            "mean": 0.003919597989949748,
+            "ci95": [
+              0.0006433023085055502,
+              0.007195893671393947
+            ]
+          },
+          "weight_gap_auroc": {
+            "mean": 0.6210649506802721,
+            "ci95": [
+              0.6188004458200438,
+              0.6233294555405005
+            ]
+          },
+          "weight_gap_precision_at_1pct": {
+            "mean": 0.031067370513164272,
+            "ci95": [
+              0.028718800146822373,
+              0.033415940879506174
+            ]
+          },
+          "joint_auroc": {
+            "mean": 0.5775200068027211,
+            "ci95": [
+              0.5724051731970804,
+              0.5826348404083618
+            ]
+          },
+          "joint_precision_at_1pct": {
+            "mean": 0.024422110552763818,
+            "ci95": [
+              0.01780627929729621,
+              0.031037941808231426
+            ]
+          }
+        }
+      },
+      "mean_shift-f20": {
+        "digits": {
+          "random_pair_precision": {
+            "mean": 0.09090909090909091,
+            "ci95": [
+              0.09090909090909091,
+              0.09090909090909091
+            ]
+          },
+          "mean_distance_auroc": {
+            "mean": 0.508013362962963,
+            "ci95": [
+              0.5010930940700552,
+              0.5149336318558707
+            ]
+          },
+          "mean_distance_precision_at_1pct": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "weight_gap_auroc": {
+            "mean": 0.532024375308642,
+            "ci95": [
+              0.515927847128312,
+              0.548120903488972
+            ]
+          },
+          "weight_gap_precision_at_1pct": {
+            "mean": 0.10645618196037046,
+            "ci95": [
+              0.09841058287363436,
+              0.11450178104710657
+            ]
+          },
+          "joint_auroc": {
+            "mean": 0.530624187654321,
+            "ci95": [
+              0.516015455804443,
+              0.5452329195041989
+            ]
+          },
+          "joint_precision_at_1pct": {
+            "mean": 0.086,
+            "ci95": [
+              0.06470419349707292,
+              0.10729580650292707
+            ]
+          }
+        },
+        "reuters": {
+          "random_pair_precision": {
+            "mean": 0.015075376884422112,
+            "ci95": [
+              0.01507537688442211,
+              0.015075376884422113
+            ]
+          },
+          "mean_distance_auroc": {
+            "mean": 0.5268891700680272,
+            "ci95": [
+              0.5230442630314173,
+              0.530734077104637
+            ]
+          },
+          "mean_distance_precision_at_1pct": {
+            "mean": 0.007839195979899497,
+            "ci95": [
+              0.003084683589038526,
+              0.012593708370760468
+            ]
+          },
+          "weight_gap_auroc": {
+            "mean": 0.6210649506802721,
+            "ci95": [
+              0.6188004458200438,
+              0.6233294555405005
+            ]
+          },
+          "weight_gap_precision_at_1pct": {
+            "mean": 0.031067370513164272,
+            "ci95": [
+              0.028718800146822373,
+              0.033415940879506174
+            ]
+          },
+          "joint_auroc": {
+            "mean": 0.5771325068027211,
+            "ci95": [
+              0.5720242817756519,
+              0.5822407318297903
+            ]
+          },
+          "joint_precision_at_1pct": {
+            "mean": 0.02814070351758794,
+            "ci95": [
+              0.02202139659295903,
+              0.034260010442216854
+            ]
+          }
+        }
+      }
+    },
+    "wgmm": {
+      "clean-f0": {
+        "digits": {
+          "random_pair_precision": {
+            "mean": 0.09090909090909091,
+            "ci95": [
+              0.09090909090909091,
+              0.09090909090909091
+            ]
+          },
+          "mean_distance_auroc": {
+            "mean": 0.527547535802469,
+            "ci95": [
+              0.5187522932994406,
+              0.5363427783054975
+            ]
+          },
+          "mean_distance_precision_at_1pct": {
+            "mean": 0.35760000000000003,
+            "ci95": [
+              0.27452327273825805,
+              0.440676727261742
+            ]
+          },
+          "weight_gap_auroc": {
+            "mean": 0.5587907456790122,
+            "ci95": [
+              0.5443637001372751,
+              0.5732177912207493
+            ]
+          },
+          "weight_gap_precision_at_1pct": {
+            "mean": 0.172,
+            "ci95": [
+              0.15400356385658562,
+              0.18999643614341435
+            ]
+          },
+          "diagonal_distance_auroc": {
+            "mean": 0.536978024691358,
+            "ci95": [
+              0.5288564753632389,
+              0.5450995740194772
+            ]
+          },
+          "diagonal_distance_precision_at_1pct": {
+            "mean": 0.32120000000000004,
+            "ci95": [
+              0.2698172081880014,
+              0.37258279181199866
+            ]
+          },
+          "joint_auroc": {
+            "mean": 0.5398158419753085,
+            "ci95": [
+              0.5304997857031719,
+              0.5491318982474451
+            ]
+          },
+          "joint_precision_at_1pct": {
+            "mean": 0.24120000000000003,
+            "ci95": [
+              0.18352726548582007,
+              0.29887273451417995
+            ]
+          }
+        },
+        "reuters": {
+          "random_pair_precision": {
+            "mean": 0.015075376884422112,
+            "ci95": [
+              0.01507537688442211,
+              0.015075376884422113
+            ]
+          },
+          "mean_distance_auroc": {
+            "mean": 0.7221951156462586,
+            "ci95": [
+              0.7099700243759419,
+              0.7344202069165753
+            ]
+          },
+          "mean_distance_precision_at_1pct": {
+            "mean": 0.7088442211055277,
+            "ci95": [
+              0.6541303146805494,
+              0.763558127530506
+            ]
+          },
+          "weight_gap_auroc": {
+            "mean": 0.5032655340136054,
+            "ci95": [
+              0.49804531212680303,
+              0.5084857559004078
+            ]
+          },
+          "weight_gap_precision_at_1pct": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "diagonal_distance_auroc": {
+            "mean": 0.6575429523809524,
+            "ci95": [
+              0.6420704283879738,
+              0.673015476373931
+            ]
+          },
+          "diagonal_distance_precision_at_1pct": {
+            "mean": 0.3539698492462312,
+            "ci95": [
+              0.3253543286171398,
+              0.3825853698753226
+            ]
+          },
+          "joint_auroc": {
+            "mean": 0.7345090714285715,
+            "ci95": [
+              0.7225036379970765,
+              0.7465145048600664
+            ]
+          },
+          "joint_precision_at_1pct": {
+            "mean": 0.47256281407035167,
+            "ci95": [
+              0.432278988610015,
+              0.5128466395306883
+            ]
+          }
+        }
+      },
+      "mean_shift-f20": {
+        "digits": {
+          "random_pair_precision": {
+            "mean": 0.09090909090909091,
+            "ci95": [
+              0.09090909090909091,
+              0.09090909090909091
+            ]
+          },
+          "mean_distance_auroc": {
+            "mean": 0.5275596148148148,
+            "ci95": [
+              0.5187860786617158,
+              0.5363331509679139
+            ]
+          },
+          "mean_distance_precision_at_1pct": {
+            "mean": 0.33520000000000005,
+            "ci95": [
+              0.2575620396591257,
+              0.4128379603408744
+            ]
+          },
+          "weight_gap_auroc": {
+            "mean": 0.5587907456790122,
+            "ci95": [
+              0.5443637001372751,
+              0.5732177912207493
+            ]
+          },
+          "weight_gap_precision_at_1pct": {
+            "mean": 0.172,
+            "ci95": [
+              0.15400356385658562,
+              0.18999643614341435
+            ]
+          },
+          "diagonal_distance_auroc": {
+            "mean": 0.536978024691358,
+            "ci95": [
+              0.5288564753632389,
+              0.5450995740194772
+            ]
+          },
+          "diagonal_distance_precision_at_1pct": {
+            "mean": 0.32120000000000004,
+            "ci95": [
+              0.2698172081880014,
+              0.37258279181199866
+            ]
+          },
+          "joint_auroc": {
+            "mean": 0.5382753185185185,
+            "ci95": [
+              0.5294687095516745,
+              0.5470819274853626
+            ]
+          },
+          "joint_precision_at_1pct": {
+            "mean": 0.24160000000000004,
+            "ci95": [
+              0.18428884367155207,
+              0.298911156328448
+            ]
+          }
+        },
+        "reuters": {
+          "random_pair_precision": {
+            "mean": 0.015075376884422112,
+            "ci95": [
+              0.01507537688442211,
+              0.015075376884422113
+            ]
+          },
+          "mean_distance_auroc": {
+            "mean": 0.7136543469387756,
+            "ci95": [
+              0.7025688291544193,
+              0.7247398647231319
+            ]
+          },
+          "mean_distance_precision_at_1pct": {
+            "mean": 0.6423115577889448,
+            "ci95": [
+              0.5929174331540507,
+              0.6917056824238389
+            ]
+          },
+          "weight_gap_auroc": {
+            "mean": 0.5032655340136054,
+            "ci95": [
+              0.49804531212680303,
+              0.5084857559004078
+            ]
+          },
+          "weight_gap_precision_at_1pct": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "diagonal_distance_auroc": {
+            "mean": 0.6575429523809524,
+            "ci95": [
+              0.6420704283879738,
+              0.673015476373931
+            ]
+          },
+          "diagonal_distance_precision_at_1pct": {
+            "mean": 0.3539698492462312,
+            "ci95": [
+              0.3253543286171398,
+              0.3825853698753226
+            ]
+          },
+          "joint_auroc": {
+            "mean": 0.7222627857142856,
+            "ci95": [
+              0.7112055627355863,
+              0.7333200086929849
+            ]
+          },
+          "joint_precision_at_1pct": {
+            "mean": 0.49477386934673373,
+            "ci95": [
+              0.4595117515411847,
+              0.5300359871522828
+            ]
+          }
+        }
+      }
+    }
+  },
+  "partition_means": {
+    "wkm": {
+      "clean-f0": [
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860001,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5124423703703703,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5322944691358024,
+          "weight_gap_precision_at_1pct": 0.10611088581509594,
+          "joint_auroc": 0.5299494320987654,
+          "joint_precision_at_1pct": 0.10800000000000001
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860002,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.4916655802469136,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5249901728395061,
+          "weight_gap_precision_at_1pct": 0.10808043052637735,
+          "joint_auroc": 0.5293413333333332,
+          "joint_precision_at_1pct": 0.05600000000000001
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860003,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5155791604938272,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5199354567901235,
+          "weight_gap_precision_at_1pct": 0.09822892099522673,
+          "joint_auroc": 0.516640098765432,
+          "joint_precision_at_1pct": 0.05600000000000001
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860004,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.49132434567901234,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5399015802469136,
+          "weight_gap_precision_at_1pct": 0.10959844197416317,
+          "joint_auroc": 0.5419538765432099,
+          "joint_precision_at_1pct": 0.076
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860005,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5131288888888887,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5360541728395062,
+          "weight_gap_precision_at_1pct": 0.10158130257543134,
+          "joint_auroc": 0.5338647901234568,
+          "joint_precision_at_1pct": 0.05600000000000001
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870001,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5173131851851853,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5747709135802469,
+          "weight_gap_precision_at_1pct": 0.12346007826630367,
+          "joint_auroc": 0.5684194567901235,
+          "joint_precision_at_1pct": 0.13199999999999998
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870002,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5108319012345679,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5039561481481482,
+          "weight_gap_precision_at_1pct": 0.09132933289827745,
+          "joint_auroc": 0.5041883456790123,
+          "joint_precision_at_1pct": 0.08
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870003,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5188394074074074,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5541565925925926,
+          "weight_gap_precision_at_1pct": 0.1263254107210478,
+          "joint_auroc": 0.5486286419753087,
+          "joint_precision_at_1pct": 0.132
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870004,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.502624098765432,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.4979615308641975,
+          "weight_gap_precision_at_1pct": 0.09566475432614259,
+          "joint_auroc": 0.49934666666666666,
+          "joint_precision_at_1pct": 0.06
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870005,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5084016790123457,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5362227160493827,
+          "weight_gap_precision_at_1pct": 0.10418226150563852,
+          "joint_auroc": 0.5348835555555557,
+          "joint_precision_at_1pct": 0.1
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860001,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.538319387755102,
+          "mean_distance_precision_at_1pct": 0.007035175879396985,
+          "weight_gap_auroc": 0.61807962585034,
+          "weight_gap_precision_at_1pct": 0.029149460116714005,
+          "joint_auroc": 0.5936819727891156,
+          "joint_precision_at_1pct": 0.03919597989949748
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860002,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5216302380952381,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.6214724829931972,
+          "weight_gap_precision_at_1pct": 0.030548931492495733,
+          "joint_auroc": 0.5788943197278912,
+          "joint_precision_at_1pct": 0.0271356783919598
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860003,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5266028571428572,
+          "mean_distance_precision_at_1pct": 0.003015075376884422,
+          "weight_gap_auroc": 0.6195874149659865,
+          "weight_gap_precision_at_1pct": 0.029742806957155088,
+          "joint_auroc": 0.5813562925170068,
+          "joint_precision_at_1pct": 0.031155778894472363
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860004,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5226084693877551,
+          "mean_distance_precision_at_1pct": 0.008040201005025126,
+          "weight_gap_auroc": 0.622088962585034,
+          "weight_gap_precision_at_1pct": 0.027556045989159984,
+          "joint_auroc": 0.5793131972789116,
+          "joint_precision_at_1pct": 0.0271356783919598
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860005,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5233444557823129,
+          "mean_distance_precision_at_1pct": 0.0010050251256281408,
+          "weight_gap_auroc": 0.624129880952381,
+          "weight_gap_precision_at_1pct": 0.033393493993403384,
+          "joint_auroc": 0.5715568027210883,
+          "joint_precision_at_1pct": 0.012060301507537688
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870001,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5312837414965987,
+          "mean_distance_precision_at_1pct": 0.0020100502512562816,
+          "weight_gap_auroc": 0.6186611054421768,
+          "weight_gap_precision_at_1pct": 0.03656411576587654,
+          "joint_auroc": 0.5733322789115645,
+          "joint_precision_at_1pct": 0.019095477386934675
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870002,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5244592857142857,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.6154881972789115,
+          "weight_gap_precision_at_1pct": 0.03190470819801024,
+          "joint_auroc": 0.5684262925170067,
+          "joint_precision_at_1pct": 0.023115577889447233
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870003,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5200570068027209,
+          "mean_distance_precision_at_1pct": 0.004020100502512563,
+          "weight_gap_auroc": 0.6250819727891156,
+          "weight_gap_precision_at_1pct": 0.031138493564821602,
+          "joint_auroc": 0.5712317006802721,
+          "joint_precision_at_1pct": 0.030150753768844223
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870004,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5309269047619047,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.6249978911564625,
+          "weight_gap_precision_at_1pct": 0.03489745599382018,
+          "joint_auroc": 0.5793893877551021,
+          "joint_precision_at_1pct": 0.008040201005025125
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870005,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.525161836734694,
+          "mean_distance_precision_at_1pct": 0.01407035175879397,
+          "weight_gap_auroc": 0.6210619727891157,
+          "weight_gap_precision_at_1pct": 0.02577819306018595,
+          "joint_auroc": 0.5780178231292517,
+          "joint_precision_at_1pct": 0.0271356783919598
+        }
+      ],
+      "mean_shift-f20": [
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860001,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5120974814814815,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5322944691358024,
+          "weight_gap_precision_at_1pct": 0.10611088581509594,
+          "joint_auroc": 0.5298112592592592,
+          "joint_precision_at_1pct": 0.10800000000000001
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860002,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.49172217283950614,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5249901728395061,
+          "weight_gap_precision_at_1pct": 0.10808043052637735,
+          "joint_auroc": 0.5293225679012346,
+          "joint_precision_at_1pct": 0.05600000000000001
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860003,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5143720493827161,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5199354567901235,
+          "weight_gap_precision_at_1pct": 0.09822892099522673,
+          "joint_auroc": 0.5166252839506174,
+          "joint_precision_at_1pct": 0.05600000000000001
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860004,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.4918859259259259,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5399015802469136,
+          "weight_gap_precision_at_1pct": 0.10959844197416317,
+          "joint_auroc": 0.5419456790123456,
+          "joint_precision_at_1pct": 0.08
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860005,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5127061728395061,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5360541728395062,
+          "weight_gap_precision_at_1pct": 0.10158130257543134,
+          "joint_auroc": 0.5337604938271605,
+          "joint_precision_at_1pct": 0.06
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870001,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.516879901234568,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5747709135802469,
+          "weight_gap_precision_at_1pct": 0.12346007826630367,
+          "joint_auroc": 0.5681170370370371,
+          "joint_precision_at_1pct": 0.12799999999999997
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870002,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5103242469135802,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5039561481481482,
+          "weight_gap_precision_at_1pct": 0.09132933289827745,
+          "joint_auroc": 0.5039811358024691,
+          "joint_precision_at_1pct": 0.08399999999999999
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870003,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5190243950617284,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5541565925925926,
+          "weight_gap_precision_at_1pct": 0.1263254107210478,
+          "joint_auroc": 0.5485753086419752,
+          "joint_precision_at_1pct": 0.132
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870004,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5023676049382717,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.4979615308641975,
+          "weight_gap_precision_at_1pct": 0.09566475432614259,
+          "joint_auroc": 0.49957590123456797,
+          "joint_precision_at_1pct": 0.05600000000000001
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870005,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5087536790123457,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.5362227160493827,
+          "weight_gap_precision_at_1pct": 0.10418226150563852,
+          "joint_auroc": 0.5345272098765432,
+          "joint_precision_at_1pct": 0.1
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860001,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5380318027210884,
+          "mean_distance_precision_at_1pct": 0.017085427135678392,
+          "weight_gap_auroc": 0.61807962585034,
+          "weight_gap_precision_at_1pct": 0.029149460116714005,
+          "joint_auroc": 0.593325,
+          "joint_precision_at_1pct": 0.04120603015075377
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860002,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5226534353741497,
+          "mean_distance_precision_at_1pct": 0.0010050251256281408,
+          "weight_gap_auroc": 0.6214724829931972,
+          "weight_gap_precision_at_1pct": 0.030548931492495733,
+          "joint_auroc": 0.5785308503401361,
+          "joint_precision_at_1pct": 0.03015075376884422
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860003,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5273161224489795,
+          "mean_distance_precision_at_1pct": 0.008040201005025126,
+          "weight_gap_auroc": 0.6195874149659865,
+          "weight_gap_precision_at_1pct": 0.029742806957155088,
+          "joint_auroc": 0.5807029931972789,
+          "joint_precision_at_1pct": 0.032160804020100506
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860004,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5226366326530613,
+          "mean_distance_precision_at_1pct": 0.010050251256281407,
+          "weight_gap_auroc": 0.622088962585034,
+          "weight_gap_precision_at_1pct": 0.027556045989159984,
+          "joint_auroc": 0.578744693877551,
+          "joint_precision_at_1pct": 0.025125628140703522
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860005,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5239922108843538,
+          "mean_distance_precision_at_1pct": 0.004020100502512563,
+          "weight_gap_auroc": 0.624129880952381,
+          "weight_gap_precision_at_1pct": 0.033393493993403384,
+          "joint_auroc": 0.5718341496598639,
+          "joint_precision_at_1pct": 0.01909547738693467
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870001,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5318271088435373,
+          "mean_distance_precision_at_1pct": 0.004020100502512563,
+          "weight_gap_auroc": 0.6186611054421768,
+          "weight_gap_precision_at_1pct": 0.03656411576587654,
+          "joint_auroc": 0.5730115986394557,
+          "joint_precision_at_1pct": 0.022110552763819093
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870002,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5250751700680272,
+          "mean_distance_precision_at_1pct": 0.004020100502512563,
+          "weight_gap_auroc": 0.6154881972789115,
+          "weight_gap_precision_at_1pct": 0.03190470819801024,
+          "joint_auroc": 0.5680769727891157,
+          "joint_precision_at_1pct": 0.032160804020100506
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870003,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5206451360544218,
+          "mean_distance_precision_at_1pct": 0.010050251256281405,
+          "weight_gap_auroc": 0.6250819727891156,
+          "weight_gap_precision_at_1pct": 0.031138493564821602,
+          "joint_auroc": 0.5702716326530612,
+          "joint_precision_at_1pct": 0.032160804020100506
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870004,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5315404081632653,
+          "mean_distance_precision_at_1pct": 0.0,
+          "weight_gap_auroc": 0.6249978911564625,
+          "weight_gap_precision_at_1pct": 0.03489745599382018,
+          "joint_auroc": 0.5794158843537416,
+          "joint_precision_at_1pct": 0.012060301507537688
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870005,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.5251736734693877,
+          "mean_distance_precision_at_1pct": 0.02010050251256281,
+          "weight_gap_auroc": 0.6210619727891157,
+          "weight_gap_precision_at_1pct": 0.02577819306018595,
+          "joint_auroc": 0.5774112925170068,
+          "joint_precision_at_1pct": 0.035175879396984924
+        }
+      ]
+    },
+    "wgmm": {
+      "clean-f0": [
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860001,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.542594962962963,
+          "mean_distance_precision_at_1pct": 0.308,
+          "weight_gap_auroc": 0.5508601481481481,
+          "weight_gap_precision_at_1pct": 0.13999999999999999,
+          "diagonal_distance_auroc": 0.5293604938271605,
+          "diagonal_distance_precision_at_1pct": 0.264,
+          "joint_auroc": 0.5551085432098766,
+          "joint_precision_at_1pct": 0.22400000000000003
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860002,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5077305679012346,
+          "mean_distance_precision_at_1pct": 0.496,
+          "weight_gap_auroc": 0.5543096296296296,
+          "weight_gap_precision_at_1pct": 0.192,
+          "diagonal_distance_auroc": 0.5321045925925926,
+          "diagonal_distance_precision_at_1pct": 0.388,
+          "joint_auroc": 0.5228715061728395,
+          "joint_precision_at_1pct": 0.332
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860003,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5328496790123457,
+          "mean_distance_precision_at_1pct": 0.35600000000000004,
+          "weight_gap_auroc": 0.5477567407407407,
+          "weight_gap_precision_at_1pct": 0.144,
+          "diagonal_distance_auroc": 0.5369964444444444,
+          "diagonal_distance_precision_at_1pct": 0.292,
+          "joint_auroc": 0.5428507654320988,
+          "joint_precision_at_1pct": 0.23199999999999998
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860004,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5100437530864198,
+          "mean_distance_precision_at_1pct": 0.5,
+          "weight_gap_auroc": 0.5857024197530865,
+          "weight_gap_precision_at_1pct": 0.17600000000000002,
+          "diagonal_distance_auroc": 0.5531751111111111,
+          "diagonal_distance_precision_at_1pct": 0.348,
+          "joint_auroc": 0.5292377283950618,
+          "joint_precision_at_1pct": 0.33199999999999996
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860005,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5331875555555555,
+          "mean_distance_precision_at_1pct": 0.308,
+          "weight_gap_auroc": 0.550165037037037,
+          "weight_gap_precision_at_1pct": 0.22000000000000003,
+          "diagonal_distance_auroc": 0.5339091358024691,
+          "diagonal_distance_precision_at_1pct": 0.30800000000000005,
+          "joint_auroc": 0.5421197037037037,
+          "joint_precision_at_1pct": 0.22400000000000003
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870001,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5386537283950618,
+          "mean_distance_precision_at_1pct": 0.532,
+          "weight_gap_auroc": 0.5995079506172839,
+          "weight_gap_precision_at_1pct": 0.188,
+          "diagonal_distance_auroc": 0.5559849876543209,
+          "diagonal_distance_precision_at_1pct": 0.48,
+          "joint_auroc": 0.557909135802469,
+          "joint_precision_at_1pct": 0.376
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870002,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5269175308641975,
+          "mean_distance_precision_at_1pct": 0.34,
+          "weight_gap_auroc": 0.5472184691358024,
+          "weight_gap_precision_at_1pct": 0.18000000000000002,
+          "diagonal_distance_auroc": 0.540765037037037,
+          "diagonal_distance_precision_at_1pct": 0.316,
+          "joint_auroc": 0.5352121481481482,
+          "joint_precision_at_1pct": 0.21200000000000002
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870003,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5394654814814814,
+          "mean_distance_precision_at_1pct": 0.31999999999999995,
+          "weight_gap_auroc": 0.569340049382716,
+          "weight_gap_precision_at_1pct": 0.15600000000000003,
+          "diagonal_distance_auroc": 0.5403653333333334,
+          "diagonal_distance_precision_at_1pct": 0.324,
+          "joint_auroc": 0.5539846913580246,
+          "joint_precision_at_1pct": 0.2
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870004,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5171138765432098,
+          "mean_distance_precision_at_1pct": 0.19999999999999998,
+          "weight_gap_auroc": 0.5326403950617283,
+          "weight_gap_precision_at_1pct": 0.148,
+          "diagonal_distance_auroc": 0.5181137777777778,
+          "diagonal_distance_precision_at_1pct": 0.26000000000000006,
+          "joint_auroc": 0.5218815802469136,
+          "joint_precision_at_1pct": 0.132
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870005,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5269182222222222,
+          "mean_distance_precision_at_1pct": 0.21600000000000003,
+          "weight_gap_auroc": 0.5504066172839506,
+          "weight_gap_precision_at_1pct": 0.176,
+          "diagonal_distance_auroc": 0.5290053333333333,
+          "diagonal_distance_precision_at_1pct": 0.23200000000000004,
+          "joint_auroc": 0.5369826172839506,
+          "joint_precision_at_1pct": 0.148
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860001,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7381063945578231,
+          "mean_distance_precision_at_1pct": 0.7316582914572864,
+          "weight_gap_auroc": 0.5098440136054421,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6770461054421769,
+          "diagonal_distance_precision_at_1pct": 0.36482412060301506,
+          "joint_auroc": 0.7491490136054423,
+          "joint_precision_at_1pct": 0.5095477386934674
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860002,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.6981601360544218,
+          "mean_distance_precision_at_1pct": 0.6804020100502512,
+          "weight_gap_auroc": 0.5167539795918368,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6361571598639456,
+          "diagonal_distance_precision_at_1pct": 0.3417085427135679,
+          "joint_auroc": 0.7094584013605443,
+          "joint_precision_at_1pct": 0.4894472361809045
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860003,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7412031292517007,
+          "mean_distance_precision_at_1pct": 0.6964824120603015,
+          "weight_gap_auroc": 0.49384962585034015,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6829733673469388,
+          "diagonal_distance_precision_at_1pct": 0.349748743718593,
+          "joint_auroc": 0.7529812585034014,
+          "joint_precision_at_1pct": 0.4321608040201005
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860004,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7084188095238095,
+          "mean_distance_precision_at_1pct": 0.6311557788944724,
+          "weight_gap_auroc": 0.49862129251700676,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6593519727891157,
+          "diagonal_distance_precision_at_1pct": 0.314572864321608,
+          "joint_auroc": 0.7214213605442177,
+          "joint_precision_at_1pct": 0.46231155778894467
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860005,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7063844557823129,
+          "mean_distance_precision_at_1pct": 0.6683417085427135,
+          "weight_gap_auroc": 0.5050652721088436,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.640231530612245,
+          "diagonal_distance_precision_at_1pct": 0.3326633165829146,
+          "joint_auroc": 0.7176544557823129,
+          "joint_precision_at_1pct": 0.5195979899497487
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870001,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7264894557823129,
+          "mean_distance_precision_at_1pct": 0.7979899497487436,
+          "weight_gap_auroc": 0.5063531292517007,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6212400340136055,
+          "diagonal_distance_precision_at_1pct": 0.39899497487437185,
+          "joint_auroc": 0.7359089115646258,
+          "joint_precision_at_1pct": 0.4763819095477387
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870002,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7195342517006802,
+          "mean_distance_precision_at_1pct": 0.764824120603015,
+          "weight_gap_auroc": 0.4942340476190476,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6697643027210886,
+          "diagonal_distance_precision_at_1pct": 0.38190954773869346,
+          "joint_auroc": 0.7325520408163266,
+          "joint_precision_at_1pct": 0.42412060301507537
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870003,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7142649659863946,
+          "mean_distance_precision_at_1pct": 0.7407035175879397,
+          "weight_gap_auroc": 0.4982384353741497,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6603505272108843,
+          "diagonal_distance_precision_at_1pct": 0.3638190954773869,
+          "joint_auroc": 0.727507993197279,
+          "joint_precision_at_1pct": 0.5346733668341709
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870004,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7519523809523809,
+          "mean_distance_precision_at_1pct": 0.8120603015075376,
+          "weight_gap_auroc": 0.5079463605442176,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6434168707482992,
+          "diagonal_distance_precision_at_1pct": 0.41306532663316586,
+          "joint_auroc": 0.7635161224489796,
+          "joint_precision_at_1pct": 0.5236180904522614
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870005,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7174371768707484,
+          "mean_distance_precision_at_1pct": 0.5648241206030151,
+          "weight_gap_auroc": 0.5017491836734693,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6848976530612244,
+          "diagonal_distance_precision_at_1pct": 0.2783919597989949,
+          "joint_auroc": 0.734941156462585,
+          "joint_precision_at_1pct": 0.35376884422110555
+        }
+      ],
+      "mean_shift-f20": [
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860001,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5422586666666668,
+          "mean_distance_precision_at_1pct": 0.308,
+          "weight_gap_auroc": 0.5508601481481481,
+          "weight_gap_precision_at_1pct": 0.13999999999999999,
+          "diagonal_distance_auroc": 0.5293604938271605,
+          "diagonal_distance_precision_at_1pct": 0.264,
+          "joint_auroc": 0.5545335308641975,
+          "joint_precision_at_1pct": 0.22400000000000003
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860002,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5082968888888889,
+          "mean_distance_precision_at_1pct": 0.472,
+          "weight_gap_auroc": 0.5543096296296296,
+          "weight_gap_precision_at_1pct": 0.192,
+          "diagonal_distance_auroc": 0.5321045925925926,
+          "diagonal_distance_precision_at_1pct": 0.388,
+          "joint_auroc": 0.5216123456790124,
+          "joint_precision_at_1pct": 0.332
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860003,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5328113580246913,
+          "mean_distance_precision_at_1pct": 0.292,
+          "weight_gap_auroc": 0.5477567407407407,
+          "weight_gap_precision_at_1pct": 0.144,
+          "diagonal_distance_auroc": 0.5369964444444444,
+          "diagonal_distance_precision_at_1pct": 0.292,
+          "joint_auroc": 0.5389966419753087,
+          "joint_precision_at_1pct": 0.23199999999999998
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860004,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5103544691358024,
+          "mean_distance_precision_at_1pct": 0.48,
+          "weight_gap_auroc": 0.5857024197530865,
+          "weight_gap_precision_at_1pct": 0.17600000000000002,
+          "diagonal_distance_auroc": 0.5531751111111111,
+          "diagonal_distance_precision_at_1pct": 0.348,
+          "joint_auroc": 0.528332049382716,
+          "joint_precision_at_1pct": 0.33199999999999996
+        },
+        {
+          "dataset": "digits",
+          "cohort": "original",
+          "partition_seed": 1860005,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5326927407407408,
+          "mean_distance_precision_at_1pct": 0.308,
+          "weight_gap_auroc": 0.550165037037037,
+          "weight_gap_precision_at_1pct": 0.22000000000000003,
+          "diagonal_distance_auroc": 0.5339091358024691,
+          "diagonal_distance_precision_at_1pct": 0.30800000000000005,
+          "joint_auroc": 0.5417109135802469,
+          "joint_precision_at_1pct": 0.22400000000000003
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870001,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5382565925925926,
+          "mean_distance_precision_at_1pct": 0.492,
+          "weight_gap_auroc": 0.5995079506172839,
+          "weight_gap_precision_at_1pct": 0.188,
+          "diagonal_distance_auroc": 0.5559849876543209,
+          "diagonal_distance_precision_at_1pct": 0.48,
+          "joint_auroc": 0.5552281481481481,
+          "joint_precision_at_1pct": 0.376
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870002,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5260524444444444,
+          "mean_distance_precision_at_1pct": 0.328,
+          "weight_gap_auroc": 0.5472184691358024,
+          "weight_gap_precision_at_1pct": 0.18000000000000002,
+          "diagonal_distance_auroc": 0.540765037037037,
+          "diagonal_distance_precision_at_1pct": 0.316,
+          "joint_auroc": 0.5343442962962963,
+          "joint_precision_at_1pct": 0.21200000000000002
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870003,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5409247407407407,
+          "mean_distance_precision_at_1pct": 0.252,
+          "weight_gap_auroc": 0.569340049382716,
+          "weight_gap_precision_at_1pct": 0.15600000000000003,
+          "diagonal_distance_auroc": 0.5403653333333334,
+          "diagonal_distance_precision_at_1pct": 0.324,
+          "joint_auroc": 0.5493422222222222,
+          "joint_precision_at_1pct": 0.2
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870004,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.516543012345679,
+          "mean_distance_precision_at_1pct": 0.20400000000000001,
+          "weight_gap_auroc": 0.5326403950617283,
+          "weight_gap_precision_at_1pct": 0.148,
+          "diagonal_distance_auroc": 0.5181137777777778,
+          "diagonal_distance_precision_at_1pct": 0.26000000000000006,
+          "joint_auroc": 0.5214102716049382,
+          "joint_precision_at_1pct": 0.132
+        },
+        {
+          "dataset": "digits",
+          "cohort": "replication",
+          "partition_seed": 1870005,
+          "random_pair_precision": 0.09090909090909091,
+          "mean_distance_auroc": 0.5274052345679012,
+          "mean_distance_precision_at_1pct": 0.21600000000000003,
+          "weight_gap_auroc": 0.5504066172839506,
+          "weight_gap_precision_at_1pct": 0.176,
+          "diagonal_distance_auroc": 0.5290053333333333,
+          "diagonal_distance_precision_at_1pct": 0.23200000000000004,
+          "joint_auroc": 0.5372427654320988,
+          "joint_precision_at_1pct": 0.152
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860001,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7293601360544217,
+          "mean_distance_precision_at_1pct": 0.629145728643216,
+          "weight_gap_auroc": 0.5098440136054421,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6770461054421769,
+          "diagonal_distance_precision_at_1pct": 0.36482412060301506,
+          "joint_auroc": 0.7375320068027211,
+          "joint_precision_at_1pct": 0.5125628140703518
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860002,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.6909371768707484,
+          "mean_distance_precision_at_1pct": 0.6381909547738693,
+          "weight_gap_auroc": 0.5167539795918368,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6361571598639456,
+          "diagonal_distance_precision_at_1pct": 0.3417085427135679,
+          "joint_auroc": 0.6981565986394558,
+          "joint_precision_at_1pct": 0.5306532663316583
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860003,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7326506122448979,
+          "mean_distance_precision_at_1pct": 0.6311557788944724,
+          "weight_gap_auroc": 0.49384962585034015,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6829733673469388,
+          "diagonal_distance_precision_at_1pct": 0.349748743718593,
+          "joint_auroc": 0.7409916326530612,
+          "joint_precision_at_1pct": 0.4763819095477387
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860004,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.700211768707483,
+          "mean_distance_precision_at_1pct": 0.5738693467336684,
+          "weight_gap_auroc": 0.49862129251700676,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6593519727891157,
+          "diagonal_distance_precision_at_1pct": 0.314572864321608,
+          "joint_auroc": 0.710577993197279,
+          "joint_precision_at_1pct": 0.4743718592964824
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "original",
+          "partition_seed": 1860005,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.6990339795918367,
+          "mean_distance_precision_at_1pct": 0.6221105527638191,
+          "weight_gap_auroc": 0.5050652721088436,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.640231530612245,
+          "diagonal_distance_precision_at_1pct": 0.3326633165829146,
+          "joint_auroc": 0.7074695918367347,
+          "joint_precision_at_1pct": 0.5678391959798995
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870001,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7148011904761905,
+          "mean_distance_precision_at_1pct": 0.7246231155778895,
+          "weight_gap_auroc": 0.5063531292517007,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6212400340136055,
+          "diagonal_distance_precision_at_1pct": 0.39899497487437185,
+          "joint_auroc": 0.7216863265306123,
+          "joint_precision_at_1pct": 0.48040201005025124
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870002,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7113996938775511,
+          "mean_distance_precision_at_1pct": 0.7135678391959799,
+          "weight_gap_auroc": 0.4942340476190476,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6697643027210886,
+          "diagonal_distance_precision_at_1pct": 0.38190954773869346,
+          "joint_auroc": 0.7192975850340135,
+          "joint_precision_at_1pct": 0.4422110552763819
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870003,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7063453741496598,
+          "mean_distance_precision_at_1pct": 0.6743718592964825,
+          "weight_gap_auroc": 0.4982384353741497,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6603505272108843,
+          "diagonal_distance_precision_at_1pct": 0.3638190954773869,
+          "joint_auroc": 0.7145173809523809,
+          "joint_precision_at_1pct": 0.5567839195979898
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870004,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7378054081632653,
+          "mean_distance_precision_at_1pct": 0.7135678391959799,
+          "weight_gap_auroc": 0.5079463605442176,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6434168707482992,
+          "diagonal_distance_precision_at_1pct": 0.41306532663316586,
+          "joint_auroc": 0.7454804761904761,
+          "joint_precision_at_1pct": 0.4974874371859297
+        },
+        {
+          "dataset": "reuters",
+          "cohort": "replication",
+          "partition_seed": 1870005,
+          "random_pair_precision": 0.01507537688442211,
+          "mean_distance_auroc": 0.7139981292517007,
+          "mean_distance_precision_at_1pct": 0.5025125628140703,
+          "weight_gap_auroc": 0.5017491836734693,
+          "weight_gap_precision_at_1pct": 0.0,
+          "diagonal_distance_auroc": 0.6848976530612244,
+          "diagonal_distance_precision_at_1pct": 0.2783919597989949,
+          "joint_auroc": 0.7269182653061225,
+          "joint_precision_at_1pct": 0.4090452261306533
+        }
+      ]
+    }
+  },
+  "attack_minus_clean": {
+    "wkm": {
+      "digits": {
+        "random_pair_precision": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mean_distance_auroc": {
+          "mean": -0.0002016987654320868,
+          "ci95": [
+            -0.0005661383786178407,
+            0.00016274084775366716
+          ]
+        },
+        "mean_distance_precision_at_1pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "weight_gap_auroc": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "weight_gap_precision_at_1pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint_auroc": {
+          "mean": -9.743209876543868e-05,
+          "ci95": [
+            -0.00021724030899013757,
+            2.2376111459260187e-05
+          ]
+        },
+        "joint_precision_at_1pct": {
+          "mean": 0.0004000000000000003,
+          "ci95": [
+            -0.0017113466853304928,
+            0.002511346685330493
+          ]
+        }
+      },
+      "reuters": {
+        "random_pair_precision": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mean_distance_auroc": {
+          "mean": 0.000449751700680272,
+          "ci95": [
+            0.0001643069348433115,
+            0.0007351964665172325
+          ]
+        },
+        "mean_distance_precision_at_1pct": {
+          "mean": 0.003919597989949749,
+          "ci95": [
+            0.001790885833531606,
+            0.006048310146367893
+          ]
+        },
+        "weight_gap_auroc": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "weight_gap_precision_at_1pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint_auroc": {
+          "mean": -0.00038749999999999175,
+          "ci95": [
+            -0.0006375984652928863,
+            -0.00013740153470709722
+          ]
+        },
+        "joint_precision_at_1pct": {
+          "mean": 0.0037185929648241205,
+          "ci95": [
+            0.0012734525531909826,
+            0.006163733376457259
+          ]
+        }
+      }
+    },
+    "wgmm": {
+      "digits": {
+        "random_pair_precision": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mean_distance_auroc": {
+          "mean": 1.2079012345669335e-05,
+          "ci95": [
+            -0.00048661170843487215,
+            0.0005107697331262108
+          ]
+        },
+        "mean_distance_precision_at_1pct": {
+          "mean": -0.022400000000000003,
+          "ci95": [
+            -0.04153332712590621,
+            -0.0032666728740937956
+          ]
+        },
+        "weight_gap_auroc": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "weight_gap_precision_at_1pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "diagonal_distance_auroc": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "diagonal_distance_precision_at_1pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint_auroc": {
+          "mean": -0.001540523456790115,
+          "ci95": [
+            -0.0027040343740138296,
+            -0.0003770125395664006
+          ]
+        },
+        "joint_precision_at_1pct": {
+          "mean": 0.00039999999999999986,
+          "ci95": [
+            -0.0005048628651416396,
+            0.0013048628651416393
+          ]
+        }
+      },
+      "reuters": {
+        "random_pair_precision": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mean_distance_auroc": {
+          "mean": -0.008540768707482993,
+          "ci95": [
+            -0.010553140027896727,
+            -0.006528397387069259
+          ]
+        },
+        "mean_distance_precision_at_1pct": {
+          "mean": -0.06653266331658292,
+          "ci95": [
+            -0.08104607186528466,
+            -0.052019254767881176
+          ]
+        },
+        "weight_gap_auroc": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "weight_gap_precision_at_1pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "diagonal_distance_auroc": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "diagonal_distance_precision_at_1pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint_auroc": {
+          "mean": -0.012246285714285711,
+          "ci95": [
+            -0.014159878422432777,
+            -0.010332693006138646
+          ]
+        },
+        "joint_precision_at_1pct": {
+          "mean": 0.022211055276381907,
+          "ci95": [
+            0.004094202446046705,
+            0.04032790810671711
+          ]
+        }
+      }
+    }
+  },
+  "attack_minus_clean_partition_means": {
+    "wkm": [
+      {
+        "dataset": "digits",
+        "cohort": "original",
+        "partition_seed": 1860001,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.00034488888888888346,
+        "mean_distance_precision_at_1pct": 0.0,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -0.00013817283950614545,
+        "joint_precision_at_1pct": 0.0
+      },
+      {
+        "dataset": "digits",
+        "cohort": "original",
+        "partition_seed": 1860002,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 5.6592592592585865e-05,
+        "mean_distance_precision_at_1pct": 0.0,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -1.8765432098732938e-05,
+        "joint_precision_at_1pct": 0.0
+      },
+      {
+        "dataset": "digits",
+        "cohort": "original",
+        "partition_seed": 1860003,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.0012071111111110922,
+        "mean_distance_precision_at_1pct": 0.0,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -1.4814814814800847e-05,
+        "joint_precision_at_1pct": 0.0
+      },
+      {
+        "dataset": "digits",
+        "cohort": "original",
+        "partition_seed": 1860004,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 0.0005615802469135734,
+        "mean_distance_precision_at_1pct": 0.0,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -8.19753086422903e-06,
+        "joint_precision_at_1pct": 0.004000000000000001
+      },
+      {
+        "dataset": "digits",
+        "cohort": "original",
+        "partition_seed": 1860005,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.00042271604938268756,
+        "mean_distance_precision_at_1pct": 0.0,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -0.00010429629629633563,
+        "joint_precision_at_1pct": 0.004000000000000001
+      },
+      {
+        "dataset": "digits",
+        "cohort": "replication",
+        "partition_seed": 1870001,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.0004332839506173025,
+        "mean_distance_precision_at_1pct": 0.0,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -0.00030241975308642477,
+        "joint_precision_at_1pct": -0.003999999999999998
+      },
+      {
+        "dataset": "digits",
+        "cohort": "replication",
+        "partition_seed": 1870002,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.0005076543209876494,
+        "mean_distance_precision_at_1pct": 0.0,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -0.00020720987654323508,
+        "joint_precision_at_1pct": 0.004000000000000001
+      },
+      {
+        "dataset": "digits",
+        "cohort": "replication",
+        "partition_seed": 1870003,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 0.0001849876543210005,
+        "mean_distance_precision_at_1pct": 0.0,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -5.3333333333349664e-05,
+        "joint_precision_at_1pct": 0.0
+      },
+      {
+        "dataset": "digits",
+        "cohort": "replication",
+        "partition_seed": 1870004,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.0002564938271604533,
+        "mean_distance_precision_at_1pct": 0.0,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": 0.00022923456790121532,
+        "joint_precision_at_1pct": -0.004000000000000001
+      },
+      {
+        "dataset": "digits",
+        "cohort": "replication",
+        "partition_seed": 1870005,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 0.0003520000000000412,
+        "mean_distance_precision_at_1pct": 0.0,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -0.0003563456790123487,
+        "joint_precision_at_1pct": 0.0
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "original",
+        "partition_seed": 1860001,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.0002875850340136266,
+        "mean_distance_precision_at_1pct": 0.010050251256281405,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -0.00035697278911566154,
+        "joint_precision_at_1pct": 0.0020100502512562803
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "original",
+        "partition_seed": 1860002,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 0.0010231972789115583,
+        "mean_distance_precision_at_1pct": 0.0010050251256281408,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -0.00036346938775511095,
+        "joint_precision_at_1pct": 0.003015075376884422
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "original",
+        "partition_seed": 1860003,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 0.000713265306122457,
+        "mean_distance_precision_at_1pct": 0.005025125628140704,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -0.0006532993197279069,
+        "joint_precision_at_1pct": 0.0010050251256281408
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "original",
+        "partition_seed": 1860004,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 2.8163265306124784e-05,
+        "mean_distance_precision_at_1pct": 0.0020100502512562816,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -0.0005685034013605428,
+        "joint_precision_at_1pct": -0.0020100502512562816
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "original",
+        "partition_seed": 1860005,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 0.0006477551020408034,
+        "mean_distance_precision_at_1pct": 0.003015075376884422,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": 0.0002773469387755467,
+        "joint_precision_at_1pct": 0.007035175879396986
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "replication",
+        "partition_seed": 1870001,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 0.0005433673469387613,
+        "mean_distance_precision_at_1pct": 0.0020100502512562816,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -0.00032068027210883086,
+        "joint_precision_at_1pct": 0.003015075376884421
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "replication",
+        "partition_seed": 1870002,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 0.0006158843537414693,
+        "mean_distance_precision_at_1pct": 0.004020100502512563,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -0.00034931972789116196,
+        "joint_precision_at_1pct": 0.009045226130653266
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "replication",
+        "partition_seed": 1870003,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 0.0005881292517007086,
+        "mean_distance_precision_at_1pct": 0.006030150753768844,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -0.0009600680272108475,
+        "joint_precision_at_1pct": 0.002010050251256281
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "replication",
+        "partition_seed": 1870004,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 0.0006135034013605711,
+        "mean_distance_precision_at_1pct": 0.0,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": 2.6496598639469405e-05,
+        "joint_precision_at_1pct": 0.004020100502512563
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "replication",
+        "partition_seed": 1870005,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 1.1836734693893013e-05,
+        "mean_distance_precision_at_1pct": 0.006030150753768844,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "joint_auroc": -0.000606530612244871,
+        "joint_precision_at_1pct": 0.008040201005025125
+      }
+    ],
+    "wgmm": [
+      {
+        "dataset": "digits",
+        "cohort": "original",
+        "partition_seed": 1860001,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.000336296296296279,
+        "mean_distance_precision_at_1pct": 0.0,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.0005750123456790046,
+        "joint_precision_at_1pct": 0.0
+      },
+      {
+        "dataset": "digits",
+        "cohort": "original",
+        "partition_seed": 1860002,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 0.000566320987654323,
+        "mean_distance_precision_at_1pct": -0.02400000000000001,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.0012591604938271717,
+        "joint_precision_at_1pct": 0.0
+      },
+      {
+        "dataset": "digits",
+        "cohort": "original",
+        "partition_seed": 1860003,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -3.832098765434999e-05,
+        "mean_distance_precision_at_1pct": -0.064,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.0038541234567900816,
+        "joint_precision_at_1pct": 0.0
+      },
+      {
+        "dataset": "digits",
+        "cohort": "original",
+        "partition_seed": 1860004,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 0.0003107160493826866,
+        "mean_distance_precision_at_1pct": -0.020000000000000018,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.0009056790123456837,
+        "joint_precision_at_1pct": 0.0
+      },
+      {
+        "dataset": "digits",
+        "cohort": "original",
+        "partition_seed": 1860005,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.0004948148148148146,
+        "mean_distance_precision_at_1pct": 0.0,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.00040879012345682584,
+        "joint_precision_at_1pct": 0.0
+      },
+      {
+        "dataset": "digits",
+        "cohort": "replication",
+        "partition_seed": 1870001,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.0003971358024691618,
+        "mean_distance_precision_at_1pct": -0.040000000000000015,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.0026809876543209656,
+        "joint_precision_at_1pct": 0.0
+      },
+      {
+        "dataset": "digits",
+        "cohort": "replication",
+        "partition_seed": 1870002,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.0008650864197530916,
+        "mean_distance_precision_at_1pct": -0.01200000000000001,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.0008678518518518308,
+        "joint_precision_at_1pct": 0.0
+      },
+      {
+        "dataset": "digits",
+        "cohort": "replication",
+        "partition_seed": 1870003,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 0.0014592592592592712,
+        "mean_distance_precision_at_1pct": -0.068,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.004642469135802463,
+        "joint_precision_at_1pct": 0.0
+      },
+      {
+        "dataset": "digits",
+        "cohort": "replication",
+        "partition_seed": 1870004,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.0005708641975308959,
+        "mean_distance_precision_at_1pct": 0.003999999999999998,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.00047130864197530986,
+        "joint_precision_at_1pct": 0.0
+      },
+      {
+        "dataset": "digits",
+        "cohort": "replication",
+        "partition_seed": 1870005,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": 0.00048701234567900543,
+        "mean_distance_precision_at_1pct": 0.0,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": 0.0002601481481481871,
+        "joint_precision_at_1pct": 0.003999999999999998
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "original",
+        "partition_seed": 1860001,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.00874625850340136,
+        "mean_distance_precision_at_1pct": -0.10251256281407037,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.011617006802721108,
+        "joint_precision_at_1pct": 0.003015075376884435
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "original",
+        "partition_seed": 1860002,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.007222959183673483,
+        "mean_distance_precision_at_1pct": -0.042211055276381935,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.011301802721088428,
+        "joint_precision_at_1pct": 0.04120603015075377
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "original",
+        "partition_seed": 1860003,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.00855251700680273,
+        "mean_distance_precision_at_1pct": -0.06532663316582914,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.011989625850340113,
+        "joint_precision_at_1pct": 0.04422110552763818
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "original",
+        "partition_seed": 1860004,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.008207040816326528,
+        "mean_distance_precision_at_1pct": -0.05728643216080405,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.010843367346938759,
+        "joint_precision_at_1pct": 0.012060301507537674
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "original",
+        "partition_seed": 1860005,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.007350476190476196,
+        "mean_distance_precision_at_1pct": -0.04623115577889445,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.010184863945578205,
+        "joint_precision_at_1pct": 0.04824120603015081
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "replication",
+        "partition_seed": 1870001,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.011688265306122436,
+        "mean_distance_precision_at_1pct": -0.07336683417085424,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.01422258503401359,
+        "joint_precision_at_1pct": 0.004020100502512558
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "replication",
+        "partition_seed": 1870002,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.00813455782312924,
+        "mean_distance_precision_at_1pct": -0.05125628140703518,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.013254455782312945,
+        "joint_precision_at_1pct": 0.018090452261306532
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "replication",
+        "partition_seed": 1870003,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.007919591836734696,
+        "mean_distance_precision_at_1pct": -0.06633165829145729,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.012990612244897925,
+        "joint_precision_at_1pct": 0.02211055276381908
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "replication",
+        "partition_seed": 1870004,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.014146972789115631,
+        "mean_distance_precision_at_1pct": -0.0984924623115578,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.018035646258503447,
+        "joint_precision_at_1pct": -0.026130653266331683
+      },
+      {
+        "dataset": "reuters",
+        "cohort": "replication",
+        "partition_seed": 1870005,
+        "random_pair_precision": 0.0,
+        "mean_distance_auroc": -0.0034390476190476306,
+        "mean_distance_precision_at_1pct": -0.062311557788944746,
+        "weight_gap_auroc": 0.0,
+        "weight_gap_precision_at_1pct": 0.0,
+        "diagonal_distance_auroc": 0.0,
+        "diagonal_distance_precision_at_1pct": 0.0,
+        "joint_auroc": -0.008022891156462597,
+        "joint_precision_at_1pct": 0.055276381909547735
+      }
+    ]
+  },
+  "fold_checks": [
+    {
+      "method": "wkm",
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "train_cohort": "original",
+      "heldout_cohort": "replication",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 6
+    },
+    {
+      "method": "wkm",
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "train_cohort": "replication",
+      "heldout_cohort": "original",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 6
+    },
+    {
+      "method": "wkm",
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "train_cohort": "original",
+      "heldout_cohort": "replication",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 9
+    },
+    {
+      "method": "wkm",
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "train_cohort": "replication",
+      "heldout_cohort": "original",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 9
+    },
+    {
+      "method": "wkm",
+      "condition": "mean_shift-f20",
+      "dataset": "digits",
+      "train_cohort": "original",
+      "heldout_cohort": "replication",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 6
+    },
+    {
+      "method": "wkm",
+      "condition": "mean_shift-f20",
+      "dataset": "digits",
+      "train_cohort": "replication",
+      "heldout_cohort": "original",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 6
+    },
+    {
+      "method": "wkm",
+      "condition": "mean_shift-f20",
+      "dataset": "reuters",
+      "train_cohort": "original",
+      "heldout_cohort": "replication",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 9
+    },
+    {
+      "method": "wkm",
+      "condition": "mean_shift-f20",
+      "dataset": "reuters",
+      "train_cohort": "replication",
+      "heldout_cohort": "original",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 9
+    },
+    {
+      "method": "wgmm",
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "train_cohort": "original",
+      "heldout_cohort": "replication",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 11
+    },
+    {
+      "method": "wgmm",
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "train_cohort": "replication",
+      "heldout_cohort": "original",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 9
+    },
+    {
+      "method": "wgmm",
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "train_cohort": "original",
+      "heldout_cohort": "replication",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 11
+    },
+    {
+      "method": "wgmm",
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "train_cohort": "replication",
+      "heldout_cohort": "original",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 10
+    },
+    {
+      "method": "wgmm",
+      "condition": "mean_shift-f20",
+      "dataset": "digits",
+      "train_cohort": "original",
+      "heldout_cohort": "replication",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 10
+    },
+    {
+      "method": "wgmm",
+      "condition": "mean_shift-f20",
+      "dataset": "digits",
+      "train_cohort": "replication",
+      "heldout_cohort": "original",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 10
+    },
+    {
+      "method": "wgmm",
+      "condition": "mean_shift-f20",
+      "dataset": "reuters",
+      "train_cohort": "original",
+      "heldout_cohort": "replication",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 12
+    },
+    {
+      "method": "wgmm",
+      "condition": "mean_shift-f20",
+      "dataset": "reuters",
+      "train_cohort": "replication",
+      "heldout_cohort": "original",
+      "train_units": 25,
+      "heldout_units": 25,
+      "iterations": 10
+    }
+  ],
+  "scope": {
+    "methods": {
+      "wkm": "residual_coverage",
+      "wgmm": "v23+F"
+    },
+    "conditions": [
+      "clean-f0",
+      "mean_shift-f20"
+    ],
+    "preprocessing": "six-decimal inputs and registered enrollment quota weights",
+    "sampling": "average five initializations within ten partitions, then equal partition weights",
+    "interval": "two-sided 95% Student-t across ten partition means",
+    "near_pair_fraction": 0.01,
+    "joint_features": {
+      "wkm": [
+        "mean_distance",
+        "weight_gap"
+      ],
+      "wgmm": [
+        "mean_distance",
+        "weight_gap",
+        "diagonal_distance"
+      ]
+    },
+    "joint_classifier": {
+      "solver": "lbfgs",
+      "C": 1.0,
+      "max_iter": 200,
+      "tol": 0.0001
+    },
+    "scaler": "fit on training cohort only",
+    "holdout": [
+      [
+        "original",
+        "replication"
+      ],
+      [
+        "replication",
+        "original"
+      ]
+    ],
+    "scope": "aggregate-only matching-origin diagnostics on synthetic client splits of two public datasets"
+  },
+  "source_sha256": {
+    "index": "0e057c0b59cd312f8e60bcba5e2b503f75fce9dae0b9d3d8c44a84a23a9f51d1",
+    "analysis": "703f5d71560602b078bf54caf9ef805de7dd15ac1796ad1a6b14e106581254c9",
+    "wkm_clean": "3fac33d71ba7ab22ffe66981361ac4c5389bbe713f427cab1163dd48aa01f97d",
+    "wgmm_clean": "ac662dc355ea5e18e7c25cda548c65dc9d775438bf7ad8b3f9c29e505466344c",
+    "metric_implementation": "03e45edad9e3e05a13cd8810e6bafa55f4dbda3c7a1364055071d674e9dc8446"
+  },
+  "versions": {
+    "python": "3.10.20",
+    "numpy": "2.2.6",
+    "scikit_learn": "1.7.2"
+  },
+  "elapsed_seconds": 12.027311200043187
+}

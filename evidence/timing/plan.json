@@ -1,0 +1,564 @@
+{
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "builder": {
+    "function": "aggregate_records",
+    "kwargs": {
+      "sources": {
+        "secure_cosa_evidence_transport": "64b7dadc7dcbcdba31e4ddb8e18add22e75db1d2428dc2a157827397f3ef2d46",
+        "secure_cosa_wgmm_anonymous_flow_mask": "1bccf27767a39c9166403014e0452347da48701fa2bbab309e04ae6ac6cd534e",
+        "secure_cosa_wgmm_peer_cap_replay": "927e05eb87e3d389b662c71b94b12f35e05c886bd7f0c4340acec610ec9bec27",
+        "secure_cosa_wgmm_restart_pool_diagnostic": "14b1b9ad07e685fdd4f3b681f8507e80a5e8019f22575a95f21d25cc204a99eb",
+        "secure_cosa_wgmm_shared_variance_score": "6591e571aae5201fc066521f3f739924cec2b381add2265151f13544e3da35b4",
+        "secure_cosa_wkm_residual_coverage": "a81add73506c3c58cdaa7873244e4a88189eb1015052ea516f291c7a7165eda4"
+      },
+      "version": "paper-retained-residual-coverage-and-v23-v1"
+    },
+    "module": "experiments.secure_cosa_paper_protocol",
+    "source_sha256": "660078edcba447c06bf163716f0b8c6ddd48f9dd12eb01a7e148c2a31531ac2d"
+  },
+  "cases": [
+    {
+      "block": null,
+      "case_id": "digits-0.05-p1860001-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860001,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "digits-0.05-p1860001-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860001,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "digits-0.05-p1860002-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860002,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "digits-0.05-p1860002-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860002,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "digits-0.05-p1860003-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860003,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "digits-0.05-p1860003-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860003,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "digits-0.05-p1860004-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860004,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "digits-0.05-p1860004-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860004,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "digits-0.05-p1860005-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860005,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "digits-0.05-p1860005-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860005,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "gesture-0.05-p1860001-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "gesture",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860001,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "gesture-0.05-p1860001-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "gesture",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860001,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "gesture-0.05-p1860002-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "gesture",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860002,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "gesture-0.05-p1860002-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "gesture",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860002,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "gesture-0.05-p1860003-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "gesture",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860003,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "gesture-0.05-p1860003-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "gesture",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860003,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "gesture-0.05-p1860004-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "gesture",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860004,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "gesture-0.05-p1860004-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "gesture",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860004,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "gesture-0.05-p1860005-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "gesture",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860005,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "gesture-0.05-p1860005-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "gesture",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860005,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "reuters-0.05-p1860001-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860001,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "reuters-0.05-p1860001-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860001,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "reuters-0.05-p1860002-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860002,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "reuters-0.05-p1860002-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860002,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "reuters-0.05-p1860003-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860003,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "reuters-0.05-p1860003-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860003,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "reuters-0.05-p1860004-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860004,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "reuters-0.05-p1860004-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860004,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "reuters-0.05-p1860005-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860005,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "reuters-0.05-p1860005-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860005,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "usps-0.05-p1860001-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "usps",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860001,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "usps-0.05-p1860001-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "usps",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860001,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "usps-0.05-p1860002-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "usps",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860002,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "usps-0.05-p1860002-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "usps",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860002,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "usps-0.05-p1860003-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "usps",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860003,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "usps-0.05-p1860003-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "usps",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860003,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "usps-0.05-p1860004-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "usps",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860004,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "usps-0.05-p1860004-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "usps",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860004,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "usps-0.05-p1860005-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "usps",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860005,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "usps-0.05-p1860005-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "usps",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860005,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "letter-0.05-p1860001-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "letter",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860001,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "letter-0.05-p1860001-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "letter",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860001,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "letter-0.05-p1860002-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "letter",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860002,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "letter-0.05-p1860002-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "letter",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860002,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "letter-0.05-p1860003-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "letter",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860003,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "letter-0.05-p1860003-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "letter",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860003,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "letter-0.05-p1860004-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "letter",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860004,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "letter-0.05-p1860004-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "letter",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860004,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "letter-0.05-p1860005-i41-wkm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "letter",
+      "initialization": 41,
+      "method": "wkm",
+      "seed": 1860005,
+      "setting": "0.05"
+    },
+    {
+      "block": null,
+      "case_id": "letter-0.05-p1860005-i41-wgmm-clean-f0",
+      "condition": "clean-f0",
+      "dataset": "letter",
+      "initialization": 41,
+      "method": "wgmm",
+      "seed": 1860005,
+      "setting": "0.05"
+    }
+  ],
+  "driver_sha256": "f6e6f4dc8b9dae3d228a5c8958d94e459b79f5b4b3440a7eaebd58bf1a3af65f",
+  "environment": {
+    "executable": "[local path omitted]",
+    "packages": {
+      "cryptography": "50.0.2",
+      "gmpy2": "2.3.2",
+      "numpy": "2.2.6",
+      "psutil": "7.2.2",
+      "scikit-learn": "1.7.2",
+      "scipy": "1.15.3",
+      "threadpoolctl": "3.6.0"
+    },
+    "platform": "Windows-10-10.0.26200-SP0"
+  },
+  "frozen_formal_design_sha256": "abc1863b705bbd890cf111301a3739b0d394ff43de5fc6563dd7840a9365f9c8",
+  "original_transport_sha256": "2698575a31829ed55fc5e01d75929867d7738cad5140006d7f9a4371833e115c",
+  "scope": {
+    "affinity": "One live timing case at a time, BLAS threads 1, cores 0–5. Other same-machine activities may use separate logical cores; sampled machine load and observed child affinity are logged.",
+    "encrypted_wall": "Three application processes on one host. The frozen transport's wall timer includes process spawn, role setup, keys, signed application messages, audit/control and role teardown. Loading archives, reconstructing missing uploads and offline parity, scoring, serialization of this receipt and controller-side input setup are outside the timer.",
+    "phase_times": "Role timings are local wall measurements of named instrumented regions. Some regions include parsing, validation or serialization. Role times may overlap and do not constitute an additive decomposition of wall time.",
+    "plaintext_aggregate": "The observed aggregation callback and output validation only. The built-in second plaintext reference runs after the signed transport and is recorded separately.",
+    "plaintext_workflow": "Controller path from client-contiguous fitted summaries through six-decimal conversion, enrollment cap and archived permutation, then the same observer-enabled aggregation callback and output validation used by the arbiter. No signing, encryption, application IPC or scoring.",
+    "preparation": "Archived uploads used where available. Others reconstructed before timing with the archive's deterministic local fitting and read-only replay of the saved permutation, then checked against the archived clean input and model.",
+    "ratio": "Signed transport wall divided by observed in-process plain q6 workflow. The numerator includes audited 3-process IPC and spawn; it is not a comparison against a networked plaintext service.",
+    "selection": "One clean unit per each of five locked independent partitions, with initialization 41 fixed, at alpha=0.05. Both solver methods use their archived parameters."
+  },
+  "signed_Reuters_ablation_plan_sha256": "d7a1576a93b4da3b054c51bb210650580c8af410690036c9a5db8864dedd2200",
+  "source_sha256": {
+    "experiments/paper_overnight_frozen_signed.py": "e4822147705e2264c930342fb0c149f4ef6cd42c148569eb7a4be86a3257c437",
+    "experiments/secure_cosa_local_runtime.py": "8c12471209c1fe2eef7add04112bddea3711d703fd3eecce68f379d4ec0c4d5e",
+    "experiments/secure_cosa_paper_inputs.py": "ab9f1bec479fdca7f80ee530d6ffd6baa393487d7d64db29ae7ba3a767f0e6c7",
+    "experiments/secure_cosa_paper_main.py": "325cdd363d805d5a7d499a8270de33778604fefea9108778bab266c86e4e0d91",
+    "experiments/secure_cosa_paper_uploads.py": "9ddda51ef10aec564a97ce9ed13ff1aeb452ba7ea5bf848437a74eebbe060056",
+    "trisofic/crypto/fate_paillier.py": "9c0cbafaeadfb698be6eae88ebbb6354c538c97a09b65ca04af127290217ba07",
+    "trisofic/crypto/packing.py": "07243febcf3b179f4c15350aa105bf714c3da129dfc5b0801df3bb101be721fe"
+  }
+}

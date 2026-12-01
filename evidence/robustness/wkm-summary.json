@@ -1,0 +1,185 @@
+{
+  "development_inventory": {
+    "complete_paired_blocks": [],
+    "files_by_directory": {
+      "results\\paper_readiness_20261126\\wkm\\units\\reuters_wkm_graph_stability_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_added_subset_audit\\units": 25,
+      "results\\paper_readiness_20261126\\wkm_affected_boundary\\units\\reuters_wkm_affected_boundary_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_alternate_center_order\\units\\reuters_wkm_alternate_center_order_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_alternate_geometry\\units\\reuters_wkm_alternate_geometry_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_alternative_proposal\\units\\reuters_wkm_alternative_proposal_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_asymmetric_pinned_refit\\units\\reuters_wkm_asymmetric_pinned_refit_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_boundary_disagreement\\units": 25,
+      "results\\paper_readiness_20261126\\wkm_diffuse_pair\\units\\reuters_wkm_diffuse_pair_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_euclidean_corroboration\\units": 25,
+      "results\\paper_readiness_20261126\\wkm_first_weak_reserved\\units\\reuters_wkm_first_weak_reserved_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_first_weak_reserved_audit\\units": 8,
+      "results\\paper_readiness_20261126\\wkm_full_graph_audit\\units": 25,
+      "results\\paper_readiness_20261126\\wkm_joint_boundary\\units\\reuters_wkm_joint_boundary_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_joint_boundary_audit\\units": 25,
+      "results\\paper_readiness_20261126\\wkm_local_pair_hybrid\\units": 25,
+      "results\\paper_readiness_20261126\\wkm_mass_stability\\units\\reuters_wkm_mass_stability_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_multi_weak\\units\\reuters_wkm_multi_weak_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_multi_weak_audit\\units": 25,
+      "results\\paper_readiness_20261126\\wkm_pinned_boundary\\units\\reuters_wkm_pinned_boundary_pilot": 11,
+      "results\\paper_readiness_20261126\\wkm_pinned_spill_refit\\units\\reuters_wkm_pinned_spill_refit_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_pinned_strict\\units\\reuters_wkm_pinned_strict_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_projected_boundary_pilot\\units\\reuters_wkm_projected_boundary_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_proposal_path\\units\\reuters_wkm_proposal_path_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_proposal_pool_audit\\units": 25,
+      "results\\paper_readiness_20261126\\wkm_proposal_support_audit\\units": 25,
+      "results\\paper_readiness_20261126\\wkm_quota_boundary\\units\\reuters_wkm_quota_boundary_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_quota_boundary_audit\\units": 25,
+      "results\\paper_readiness_20261126\\wkm_quota_reference_audit\\units": 25,
+      "results\\paper_readiness_20261126\\wkm_reciprocal_guard\\units\\reuters_wkm_reciprocal_guard_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_soft_boundary\\units\\reuters_wkm_soft_boundary_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_stable_transfer\\units\\reuters_wkm_stable_transfer_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_supported_spill\\units\\reuters_wkm_supported_spill_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_supported_transfer\\units\\reuters_wkm_supported_transfer_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_third_boundary\\units\\reuters_wkm_third_boundary_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_third_boundary_audit\\units\\wkm_multi_weak": 10,
+      "results\\paper_readiness_20261126\\wkm_third_boundary_audit\\units\\wkm_wider_boundary": 5,
+      "results\\paper_readiness_20261126\\wkm_third_reserved\\units\\reuters_wkm_third_reserved_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_third_reserved_audit\\units": 4,
+      "results\\paper_readiness_20261126\\wkm_third_target_vote\\units\\reuters_wkm_third_target_vote_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_third_target_vote_audit\\units\\wkm_multi_weak": 10,
+      "results\\paper_readiness_20261126\\wkm_third_target_vote_audit\\units\\wkm_third_boundary": 6,
+      "results\\paper_readiness_20261126\\wkm_third_target_vote_audit\\units\\wkm_wider_boundary": 5,
+      "results\\paper_readiness_20261126\\wkm_three_weak_reserved\\units\\reuters_wkm_three_weak_reserved_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_wider_boundary\\units\\reuters_wkm_wider_boundary_pilot": 25,
+      "results\\paper_readiness_20261126\\wkm_wider_boundary_audit\\units": 10
+    },
+    "files_scanned": 994,
+    "paired_unit_files": []
+  },
+  "fresh_weight_recovery": {
+    "by_arm": {
+      "quota": 25,
+      "retained": 25
+    },
+    "check": "FIT and TEST prediction fingerprints vs own clean arm",
+    "units": 25
+  },
+  "frozen_configuration_changed": false,
+  "initializations_per_partition": 5,
+  "own_reference_missing_from_main": true,
+  "rows": 1392,
+  "signed_path_overlap": {
+    "clean-f0": {
+      "fallback_to_nonquota_incumbent": 4,
+      "same_quota_restart": 319,
+      "same_quota_restart_and_model_fingerprint": 319,
+      "signed": 325
+    },
+    "quota_reallocate-f20": {
+      "fallback_to_nonquota_incumbent": 52,
+      "same_quota_restart": 791,
+      "same_quota_restart_and_model_fingerprint": 791,
+      "signed": 975
+    }
+  },
+  "units": {
+    "archived_previous_only": 25,
+    "fresh_gap": 25,
+    "original": 375,
+    "replication": 375
+  },
+  "verdicts": {
+    "fresh_gap/common": {
+      "both_redistribution_thresholds_met": false,
+      "center_forgery_quota_delta": 0.0013218400945978815,
+      "clean": {
+        "ari": true,
+        "ecat_recall": true,
+        "vms": true
+      },
+      "neither_redistribution_threshold_met": true,
+      "partition_block": "fresh_gap",
+      "prediction_forgery_quota_delta_pp": -0.03018867924528323,
+      "recommendation": "frozen",
+      "redistribution_frozen_center_reduction": 0.03533182900366465,
+      "redistribution_frozen_prediction_gain_pp": -0.6301886792452838,
+      "reference": "common"
+    },
+    "fresh_gap/own": {
+      "both_redistribution_thresholds_met": false,
+      "center_forgery_quota_delta": 0.0013218400945978815,
+      "clean": {
+        "ari": true,
+        "ecat_recall": true,
+        "vms": true
+      },
+      "neither_redistribution_threshold_met": true,
+      "partition_block": "fresh_gap",
+      "prediction_forgery_quota_delta_pp": -0.03018867924528323,
+      "recommendation": "frozen",
+      "redistribution_frozen_center_reduction": 0.03533182900366465,
+      "redistribution_frozen_prediction_gain_pp": -0.6301886792452838,
+      "reference": "own"
+    },
+    "main_combined/common": {
+      "both_redistribution_thresholds_met": false,
+      "center_forgery_quota_delta": -0.002087928144204945,
+      "clean": {
+        "ari": true,
+        "ecat_recall": true,
+        "vms": true
+      },
+      "neither_redistribution_threshold_met": true,
+      "partition_block": "main_combined",
+      "prediction_forgery_quota_delta_pp": -0.9707547169811321,
+      "recommendation": "quota_only",
+      "redistribution_frozen_center_reduction": 0.08816703286779787,
+      "redistribution_frozen_prediction_gain_pp": 0.4405660377358493,
+      "reference": "common"
+    },
+    "main_plus_fresh/common": {
+      "both_redistribution_thresholds_met": false,
+      "center_forgery_quota_delta": -0.0009513387312706697,
+      "clean": {
+        "ari": true,
+        "ecat_recall": true,
+        "vms": true
+      },
+      "neither_redistribution_threshold_met": true,
+      "partition_block": "main_plus_fresh",
+      "prediction_forgery_quota_delta_pp": -0.6572327044025159,
+      "recommendation": "quota_only",
+      "redistribution_frozen_center_reduction": 0.07057206779829701,
+      "redistribution_frozen_prediction_gain_pp": 0.08364779874213829,
+      "reference": "common"
+    },
+    "original/common": {
+      "both_redistribution_thresholds_met": true,
+      "center_forgery_quota_delta": -0.002513084728468384,
+      "clean": {
+        "ari": true,
+        "ecat_recall": true,
+        "vms": true
+      },
+      "neither_redistribution_threshold_met": false,
+      "partition_block": "original",
+      "prediction_forgery_quota_delta_pp": 0.3207547169811317,
+      "recommendation": "frozen",
+      "redistribution_frozen_center_reduction": 0.14715528485601492,
+      "redistribution_frozen_prediction_gain_pp": 1.0188679245283019,
+      "reference": "common"
+    },
+    "replication/common": {
+      "both_redistribution_thresholds_met": false,
+      "center_forgery_quota_delta": -0.001662771559941506,
+      "clean": {
+        "ari": true,
+        "ecat_recall": true,
+        "vms": true
+      },
+      "neither_redistribution_threshold_met": true,
+      "partition_block": "replication",
+      "prediction_forgery_quota_delta_pp": -2.262264150943396,
+      "recommendation": "quota_only",
+      "redistribution_frozen_center_reduction": 0.029799631782238597,
+      "redistribution_frozen_prediction_gain_pp": -0.1377358490566033,
+      "reference": "common"
+    }
+  }
+}

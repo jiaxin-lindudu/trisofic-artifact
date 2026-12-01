@@ -1,0 +1,239 @@
+{
+  "local_fits": 0,
+  "methods": {
+    "wgmm": {
+      "clean_max_partition_metric_delta": {
+        "M2": 2.557002126970306e-15,
+        "ari": 0.0,
+        "cov": 0.0,
+        "low_support_recall": 0.0,
+        "vms": 0.0
+      },
+      "clean_paired_partition_means": {
+        "1860001": {
+          "M2": {
+            "archived": 1.2328635379965804e-05,
+            "signed": 1.2328635382171603e-05
+          },
+          "ari": {
+            "archived": 0.7611003494875898,
+            "signed": 0.7611003494875898
+          },
+          "cov": {
+            "archived": 3.492685734588735e-05,
+            "signed": 3.492685734588735e-05
+          },
+          "low_support_recall": {
+            "archived": 0.8674033149171271,
+            "signed": 0.8674033149171271
+          },
+          "vms": {
+            "archived": 0.7025445827563596,
+            "signed": 0.7025445827563596
+          }
+        },
+        "1860002": {
+          "M2": {
+            "archived": 0.0007833317103703269,
+            "signed": 0.0007833317103721288
+          },
+          "ari": {
+            "archived": 0.7625761374179639,
+            "signed": 0.7625761374179639
+          },
+          "cov": {
+            "archived": 0.0022002930850726953,
+            "signed": 0.0022002930850726953
+          },
+          "low_support_recall": {
+            "archived": 0.8895027624309392,
+            "signed": 0.8895027624309392
+          },
+          "vms": {
+            "archived": 0.7046897639573642,
+            "signed": 0.7046897639573642
+          }
+        },
+        "1860003": {
+          "M2": {
+            "archived": 6.680180696303498e-17,
+            "signed": 2.6238039339333408e-15
+          },
+          "ari": {
+            "archived": 0.7627070582902582,
+            "signed": 0.7627070582902582
+          },
+          "cov": {
+            "archived": 8.737110955167911e-17,
+            "signed": 8.737110955167911e-17
+          },
+          "low_support_recall": {
+            "archived": 0.8917127071823204,
+            "signed": 0.8917127071823204
+          },
+          "vms": {
+            "archived": 0.7048418255317236,
+            "signed": 0.7048418255317236
+          }
+        },
+        "1860004": {
+          "M2": {
+            "archived": 6.594159965595715e-17,
+            "signed": 2.555532876123835e-15
+          },
+          "ari": {
+            "archived": 0.7660622375558941,
+            "signed": 0.7660622375558941
+          },
+          "cov": {
+            "archived": 1.0169453145264738e-16,
+            "signed": 1.0169453145264738e-16
+          },
+          "low_support_recall": {
+            "archived": 0.8729281767955801,
+            "signed": 0.8729281767955801
+          },
+          "vms": {
+            "archived": 0.704443002824493,
+            "signed": 0.704443002824493
+          }
+        },
+        "1860005": {
+          "M2": {
+            "archived": 0.00010985918778905624,
+            "signed": 0.00010985918779094788
+          },
+          "ari": {
+            "archived": 0.767912589432903,
+            "signed": 0.767912589432903
+          },
+          "cov": {
+            "archived": 0.00030924785713278577,
+            "signed": 0.00030924785713278577
+          },
+          "low_support_recall": {
+            "archived": 0.8784530386740331,
+            "signed": 0.8784530386740331
+          },
+          "vms": {
+            "archived": 0.7085265639144789,
+            "signed": 0.7085265639144789
+          }
+        }
+      },
+      "condition_counts": {
+        "clean-f0": 25,
+        "mean_shift-f20": 25,
+        "weight-f20": 5
+      },
+      "errors_in_predictions": 0.0,
+      "exact_clean_archive_quantized_reference": true,
+      "exactly_equal_lloyd_traces": 55,
+      "max_parameter_error": {
+        "center_max_abs": 2.220446049250313e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0
+      },
+      "passed": true,
+      "verified": 55,
+      "weight_recovered": 5
+    },
+    "wkm": {
+      "clean_max_partition_metric_delta": {
+        "ari": 0.0,
+        "low_support_recall": 0.0,
+        "vms": 0.0
+      },
+      "clean_paired_partition_means": {
+        "1860001": {
+          "ari": {
+            "archived": 0.40438455371430154,
+            "signed": 0.40438455371430154
+          },
+          "low_support_recall": {
+            "archived": 0.0,
+            "signed": 0.0
+          },
+          "vms": {
+            "archived": 0.5015866368006845,
+            "signed": 0.5015866368006845
+          }
+        },
+        "1860002": {
+          "ari": {
+            "archived": 0.37687410372955793,
+            "signed": 0.37687410372955793
+          },
+          "low_support_recall": {
+            "archived": 0.0,
+            "signed": 0.0
+          },
+          "vms": {
+            "archived": 0.5049001748369242,
+            "signed": 0.5049001748369242
+          }
+        },
+        "1860003": {
+          "ari": {
+            "archived": 0.3392725948422225,
+            "signed": 0.3392725948422225
+          },
+          "low_support_recall": {
+            "archived": 0.0,
+            "signed": 0.0
+          },
+          "vms": {
+            "archived": 0.4924660808084958,
+            "signed": 0.4924660808084958
+          }
+        },
+        "1860004": {
+          "ari": {
+            "archived": 0.36152466640386377,
+            "signed": 0.36152466640386377
+          },
+          "low_support_recall": {
+            "archived": 0.0,
+            "signed": 0.0
+          },
+          "vms": {
+            "archived": 0.509058397985008,
+            "signed": 0.509058397985008
+          }
+        },
+        "1860005": {
+          "ari": {
+            "archived": 0.3661487436848659,
+            "signed": 0.3661487436848659
+          },
+          "low_support_recall": {
+            "archived": 0.0,
+            "signed": 0.0
+          },
+          "vms": {
+            "archived": 0.5118464281838688,
+            "signed": 0.5118464281838688
+          }
+        }
+      },
+      "condition_counts": {
+        "clean-f0": 25,
+        "mean_shift-f20": 25,
+        "weight-f20": 5
+      },
+      "errors_in_predictions": 0.0,
+      "exact_clean_archive_quantized_reference": true,
+      "exactly_equal_lloyd_traces": 55,
+      "max_parameter_error": {
+        "center_max_abs": 2.220446049250313e-16
+      },
+      "passed": true,
+      "verified": 55,
+      "weight_recovered": 5
+    }
+  },
+  "passed": true,
+  "plan_sha256": "d7a1576a93b4da3b054c51bb210650580c8af410690036c9a5db8864dedd2200",
+  "verified_rounds": 110,
+  "wire_review_sha256": "5595826b3631ccdd4eb7e1b37f5ede63ff539e835f3d7d22faae5489dbb24599"
+}

@@ -1,0 +1,638 @@
+{
+  "breakdown": [
+    {
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "maximum_errors": {
+        "center_max_abs": 3.3306690738754696e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 50,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 11.314998449990526,
+      "wire_bytes_median": 1959122.5
+    },
+    {
+      "condition": "covariance-f20",
+      "dataset": "digits",
+      "maximum_errors": {
+        "center_max_abs": 2.498001805406602e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 50,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 12.737755149952136,
+      "wire_bytes_median": 1959605.5
+    },
+    {
+      "condition": "clean-f0",
+      "dataset": "digits",
+      "maximum_errors": {
+        "center_max_abs": 2.220446049250313e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 50,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 7.6756995499599725,
+      "wire_bytes_median": 248138.0
+    },
+    {
+      "condition": "quota_reallocate-f20",
+      "dataset": "digits",
+      "maximum_errors": {
+        "center_max_abs": 3.3306690738754696e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 50,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 7.98469389998354,
+      "wire_bytes_median": 247764.5
+    },
+    {
+      "condition": "covariance-f20",
+      "dataset": "digits",
+      "maximum_errors": {
+        "center_max_abs": 3.3306690738754696e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 50,
+      "setting": "0.5",
+      "signed_wall_seconds_median": 11.865655600093305,
+      "wire_bytes_median": 2100652.0
+    },
+    {
+      "condition": "quota_reallocate-f20",
+      "dataset": "digits",
+      "maximum_errors": {
+        "center_max_abs": 3.3306690738754696e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 50,
+      "setting": "0.5",
+      "signed_wall_seconds_median": 7.786112399888225,
+      "wire_bytes_median": 248079.0
+    },
+    {
+      "condition": "covariance-f20",
+      "dataset": "digits",
+      "maximum_errors": {
+        "center_max_abs": 3.3306690738754696e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 50,
+      "setting": "iid",
+      "signed_wall_seconds_median": 11.222353149903938,
+      "wire_bytes_median": 2129826.0
+    },
+    {
+      "condition": "quota_reallocate-f20",
+      "dataset": "digits",
+      "maximum_errors": {
+        "center_max_abs": 2.220446049250313e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 50,
+      "setting": "iid",
+      "signed_wall_seconds_median": 7.686528900056146,
+      "wire_bytes_median": 248040.5
+    },
+    {
+      "condition": "clean-f0",
+      "dataset": "gesture",
+      "maximum_errors": {
+        "center_max_abs": 3.3306690738754696e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 18.754238999914378,
+      "wire_bytes_median": 1354045
+    },
+    {
+      "condition": "covariance-f20",
+      "dataset": "gesture",
+      "maximum_errors": {
+        "center_max_abs": 2.220446049250313e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 20.406223900150508,
+      "wire_bytes_median": 1354045
+    },
+    {
+      "condition": "clean-f0",
+      "dataset": "gesture",
+      "maximum_errors": {
+        "center_max_abs": 2.7755575615628914e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 11.60697069996968,
+      "wire_bytes_median": 590946
+    },
+    {
+      "condition": "quota_reallocate-f20",
+      "dataset": "gesture",
+      "maximum_errors": {
+        "center_max_abs": 2.220446049250313e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 11.997655499959365,
+      "wire_bytes_median": 590908
+    },
+    {
+      "condition": "covariance-f20",
+      "dataset": "gesture",
+      "maximum_errors": {
+        "center_max_abs": 2.7755575615628914e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.5",
+      "signed_wall_seconds_median": 19.874417700106278,
+      "wire_bytes_median": 1353426
+    },
+    {
+      "condition": "quota_reallocate-f20",
+      "dataset": "gesture",
+      "maximum_errors": {
+        "center_max_abs": 2.7755575615628914e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.5",
+      "signed_wall_seconds_median": 11.689403200056404,
+      "wire_bytes_median": 590983
+    },
+    {
+      "condition": "covariance-f20",
+      "dataset": "gesture",
+      "maximum_errors": {
+        "center_max_abs": 2.7755575615628914e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "iid",
+      "signed_wall_seconds_median": 19.043158799875528,
+      "wire_bytes_median": 1353315
+    },
+    {
+      "condition": "quota_reallocate-f20",
+      "dataset": "gesture",
+      "maximum_errors": {
+        "center_max_abs": 2.7755575615628914e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "iid",
+      "signed_wall_seconds_median": 11.499316700035706,
+      "wire_bytes_median": 591029
+    },
+    {
+      "condition": "clean-f0",
+      "dataset": "letter",
+      "maximum_errors": {
+        "center_max_abs": 2.7755575615628914e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 1,
+      "rounds": 75,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 157.3772883999627,
+      "wire_bytes_median": 11388926
+    },
+    {
+      "condition": "covariance-f20",
+      "dataset": "letter",
+      "maximum_errors": {
+        "center_max_abs": 3.3306690738754696e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 169.95720239984803,
+      "wire_bytes_median": 11388861
+    },
+    {
+      "condition": "clean-f0",
+      "dataset": "letter",
+      "maximum_errors": {
+        "center_max_abs": 2.220446049250313e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 74.80379029992037,
+      "wire_bytes_median": 5595036
+    },
+    {
+      "condition": "quota_reallocate-f20",
+      "dataset": "letter",
+      "maximum_errors": {
+        "center_max_abs": 2.220446049250313e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 80.91743650007993,
+      "wire_bytes_median": 5594877
+    },
+    {
+      "condition": "clean-f0",
+      "dataset": "letter",
+      "maximum_errors": {
+        "center_max_abs": 3.3306690738754696e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 25,
+      "setting": "0.5",
+      "signed_wall_seconds_median": 156.17346269986592,
+      "wire_bytes_median": 11390228
+    },
+    {
+      "condition": "covariance-f20",
+      "dataset": "letter",
+      "maximum_errors": {
+        "center_max_abs": 3.3306690738754696e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.5",
+      "signed_wall_seconds_median": 167.38735820003785,
+      "wire_bytes_median": 11390089
+    },
+    {
+      "condition": "clean-f0",
+      "dataset": "letter",
+      "maximum_errors": {
+        "center_max_abs": 2.498001805406602e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 25,
+      "setting": "0.5",
+      "signed_wall_seconds_median": 74.63639450003393,
+      "wire_bytes_median": 5594815
+    },
+    {
+      "condition": "quota_reallocate-f20",
+      "dataset": "letter",
+      "maximum_errors": {
+        "center_max_abs": 2.7755575615628914e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.5",
+      "signed_wall_seconds_median": 79.90019410010427,
+      "wire_bytes_median": 5594695
+    },
+    {
+      "condition": "covariance-f20",
+      "dataset": "letter",
+      "maximum_errors": {
+        "center_max_abs": 3.3306690738754696e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "iid",
+      "signed_wall_seconds_median": 156.2621049999725,
+      "wire_bytes_median": 11391057
+    },
+    {
+      "condition": "quota_reallocate-f20",
+      "dataset": "letter",
+      "maximum_errors": {
+        "center_max_abs": 2.220446049250313e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "iid",
+      "signed_wall_seconds_median": 74.37102720001712,
+      "wire_bytes_median": 5594665
+    },
+    {
+      "condition": "covariance-f20",
+      "dataset": "reuters",
+      "maximum_errors": {
+        "center_max_abs": 2.42861286636753e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 50,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 34.89739345002454,
+      "wire_bytes_median": 4744539.5
+    },
+    {
+      "condition": "quota_reallocate-f20",
+      "dataset": "reuters",
+      "maximum_errors": {
+        "center_max_abs": 2.220446049250313e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 50,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 17.187280250014737,
+      "wire_bytes_median": 911691.0
+    },
+    {
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "maximum_errors": {
+        "center_max_abs": 1.9081958235744878e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 25,
+      "setting": "0.5",
+      "signed_wall_seconds_median": 38.770581600023434,
+      "wire_bytes_median": 4744853
+    },
+    {
+      "condition": "covariance-f20",
+      "dataset": "reuters",
+      "maximum_errors": {
+        "center_max_abs": 2.0079424234431542e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 50,
+      "setting": "0.5",
+      "signed_wall_seconds_median": 42.013320500031114,
+      "wire_bytes_median": 4744778.5
+    },
+    {
+      "condition": "clean-f0",
+      "dataset": "reuters",
+      "maximum_errors": {
+        "center_max_abs": 1.968911145233676e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 25,
+      "setting": "0.5",
+      "signed_wall_seconds_median": 16.070846900111064,
+      "wire_bytes_median": 912092
+    },
+    {
+      "condition": "quota_reallocate-f20",
+      "dataset": "reuters",
+      "maximum_errors": {
+        "center_max_abs": 2.220446049250313e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 50,
+      "setting": "0.5",
+      "signed_wall_seconds_median": 16.90105930005666,
+      "wire_bytes_median": 911673.5
+    },
+    {
+      "condition": "covariance-f20",
+      "dataset": "reuters",
+      "maximum_errors": {
+        "center_max_abs": 1.6653345369377348e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 50,
+      "setting": "iid",
+      "signed_wall_seconds_median": 49.298235449939966,
+      "wire_bytes_median": 4744517.0
+    },
+    {
+      "condition": "quota_reallocate-f20",
+      "dataset": "reuters",
+      "maximum_errors": {
+        "center_max_abs": 2.220446049250313e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 50,
+      "setting": "iid",
+      "signed_wall_seconds_median": 15.433317299932241,
+      "wire_bytes_median": 911659.0
+    },
+    {
+      "condition": "clean-f0",
+      "dataset": "usps",
+      "maximum_errors": {
+        "center_max_abs": 8.881784197001252e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 68.98808959987946,
+      "wire_bytes_median": 11652883
+    },
+    {
+      "condition": "covariance-f20",
+      "dataset": "usps",
+      "maximum_errors": {
+        "center_max_abs": 4.440892098500626e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 74.09876889991574,
+      "wire_bytes_median": 11651598
+    },
+    {
+      "condition": "clean-f0",
+      "dataset": "usps",
+      "maximum_errors": {
+        "center_max_abs": 8.881784197001252e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 30.96508840005845,
+      "wire_bytes_median": 2190483
+    },
+    {
+      "condition": "quota_reallocate-f20",
+      "dataset": "usps",
+      "maximum_errors": {
+        "center_max_abs": 8.881784197001252e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.05",
+      "signed_wall_seconds_median": 33.48152419994585,
+      "wire_bytes_median": 2190067
+    },
+    {
+      "condition": "covariance-f20",
+      "dataset": "usps",
+      "maximum_errors": {
+        "center_max_abs": 4.440892098500626e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.5",
+      "signed_wall_seconds_median": 75.34786510001868,
+      "wire_bytes_median": 11622910
+    },
+    {
+      "condition": "quota_reallocate-f20",
+      "dataset": "usps",
+      "maximum_errors": {
+        "center_max_abs": 8.881784197001252e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "0.5",
+      "signed_wall_seconds_median": 32.363211899995804,
+      "wire_bytes_median": 2190196
+    },
+    {
+      "condition": "covariance-f20",
+      "dataset": "usps",
+      "maximum_errors": {
+        "center_max_abs": 8.881784197001252e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wgmm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "iid",
+      "signed_wall_seconds_median": 72.25541680003516,
+      "wire_bytes_median": 11673664
+    },
+    {
+      "condition": "quota_reallocate-f20",
+      "dataset": "usps",
+      "maximum_errors": {
+        "center_max_abs": 8.881784197001252e-16,
+        "prediction_disagreement": 0.0
+      },
+      "method": "wkm",
+      "reused_prior": 0,
+      "rounds": 75,
+      "setting": "iid",
+      "signed_wall_seconds_median": 31.048445099964738,
+      "wire_bytes_median": 2190202
+    }
+  ],
+  "complete_blocks": 52,
+  "plan_sha256": "7400458648a782eab91e1653fb3bb3d8cd0fc7f33deb9dafb56ba2c3556e512c",
+  "rounds_verified": 2600,
+  "wall_seconds_this_invocation": 48623.507283900166
+}

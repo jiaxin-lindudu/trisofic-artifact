@@ -1,0 +1,46 @@
+{
+  "methods": {
+    "wgmm": {
+      "application_wire_bytes_median": 4745402,
+      "center_max_abs": 1.6653345369377348e-16,
+      "covariance_max_abs": 0.0,
+      "elapsed_seconds_median": 32.041681700153276,
+      "mixture_weight_max_abs": 0.0,
+      "observed_capped_client_counts": [
+        10
+      ],
+      "prediction_disagreement_max": 0.0,
+      "processed_total_range": [
+        8480.0,
+        8480.0
+      ],
+      "reported_total_range": [
+        14042.0,
+        33050.0
+      ],
+      "rounds": 5
+    },
+    "wkm": {
+      "application_wire_bytes_median": 911938,
+      "center_max_abs": 1.6653345369377348e-16,
+      "covariance_max_abs": null,
+      "elapsed_seconds_median": 15.376411500154063,
+      "mixture_weight_max_abs": null,
+      "observed_capped_client_counts": [
+        10
+      ],
+      "prediction_disagreement_max": 0.0,
+      "processed_total_range": [
+        8480.0,
+        8480.0
+      ],
+      "reported_total_range": [
+        14042.0,
+        33050.0
+      ],
+      "rounds": 5
+    }
+  },
+  "plan_sha256": "38bcf3228ecd506777ce0f37a7b00521a7ffa83e13a21b92e27430464ab3d4af",
+  "verified_rounds": 10
+}

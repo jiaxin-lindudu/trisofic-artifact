@@ -1,0 +1,90 @@
+{
+  "kind": "retrospective_supplement_only",
+  "dataset": "Reuters",
+  "alpha": 0.05,
+  "clean_partition_mean_count": 5,
+  "continuous_m2_absolute_tolerance": 1e-12,
+  "original_strict_passed": false,
+  "supplemental_passed": true,
+  "new_sessions": 0,
+  "new_client_fits": 0,
+  "pinned_sources": {
+    "admission.json": "7e46567990a715f3be7f864786d01d1dddc141ea7e08ce6293f191ce96830834",
+    "summary.json": "24f9973e8afdb2fc2d90c156fdf1f708d284248e792a0f0ee1206385eb5fe459"
+  },
+  "method_checks": {
+    "wkm": {
+      "discrete_exact": true,
+      "partition_absolute_differences": {
+        "1860001": {
+          "ari": 0.0,
+          "low_support_recall": 0.0,
+          "vms": 0.0
+        },
+        "1860002": {
+          "ari": 0.0,
+          "low_support_recall": 0.0,
+          "vms": 0.0
+        },
+        "1860003": {
+          "ari": 0.0,
+          "low_support_recall": 0.0,
+          "vms": 0.0
+        },
+        "1860004": {
+          "ari": 0.0,
+          "low_support_recall": 0.0,
+          "vms": 0.0
+        },
+        "1860005": {
+          "ari": 0.0,
+          "low_support_recall": 0.0,
+          "vms": 0.0
+        }
+      }
+    },
+    "wgmm": {
+      "discrete_exact": true,
+      "partition_absolute_differences": {
+        "1860001": {
+          "M2": 2.2057991555263917e-15,
+          "ari": 0.0,
+          "cov": 0.0,
+          "low_support_recall": 0.0,
+          "vms": 0.0
+        },
+        "1860002": {
+          "M2": 1.8019440106709084e-15,
+          "ari": 0.0,
+          "cov": 0.0,
+          "low_support_recall": 0.0,
+          "vms": 0.0
+        },
+        "1860003": {
+          "M2": 2.557002126970306e-15,
+          "ari": 0.0,
+          "cov": 0.0,
+          "low_support_recall": 0.0,
+          "vms": 0.0
+        },
+        "1860004": {
+          "M2": 2.489591276467878e-15,
+          "ari": 0.0,
+          "cov": 0.0,
+          "low_support_recall": 0.0,
+          "vms": 0.0
+        },
+        "1860005": {
+          "M2": 1.8916346353897717e-15,
+          "ari": 0.0,
+          "cov": 0.0,
+          "low_support_recall": 0.0,
+          "vms": 0.0
+        }
+      },
+      "relative_covariance_error_exact": true,
+      "anchored_second_moment_max_absolute_difference": 2.557002126970306e-15,
+      "anchored_second_moment_within_tolerance": true
+    }
+  }
+}

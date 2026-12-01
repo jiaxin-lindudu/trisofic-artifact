@@ -1,0 +1,392 @@
+{
+  "cases": [
+    {
+      "actual_wire_bytes": 5595789,
+      "condition": "weight-f20",
+      "elapsed_s": 70.86086170002818,
+      "invocation_id": "evidence-9948e9f3fc382fa26c5b382ce85b4475",
+      "iteration_checks": {
+        "center_and_aggregate_statistics_sha256_equal": true,
+        "checked_statistics": [
+          "centers_new",
+          "cluster_mass",
+          "weighted_first_moment",
+          "labels"
+        ],
+        "inner_solver_updates_are_not_federated_rounds": true,
+        "lloyd_update_steps": 253,
+        "network_aggregation_rounds": 1,
+        "restart_calls": 10,
+        "restarts": [
+          {
+            "complete_update_chain_sha256": "78f938348ed951c2c360daebb8eb7222700cbd06cf696479c2c5b746c8c02329",
+            "final_centers_sha256": "6717604620907fe2bb43e5be9a7df3215ab43cc72a7ff1313f96e65678ccd3d6",
+            "final_inertia": 0.10383688890435135,
+            "final_labels_sha256": "f74605e6ef059ba14c970e76bd05d89163e385fdf3e3c6fc7a06c844c3de331d",
+            "reported_iterations": 14,
+            "restart": 0,
+            "update_steps": 14
+          },
+          {
+            "complete_update_chain_sha256": "588ebe91d46617a540af8fcf95bea380817d7f8eeb3aefaabf39355d3194daa8",
+            "final_centers_sha256": "8d868498ee4e10b73e70fb77b930edeba2820193cbba604225d55425ad00ac66",
+            "final_inertia": 0.10593273465998447,
+            "final_labels_sha256": "5017a4efd65614a4abb474954cb217b736a8a746e94d491d32ca66db46772da3",
+            "reported_iterations": 30,
+            "restart": 1,
+            "update_steps": 30
+          },
+          {
+            "complete_update_chain_sha256": "8b56b2db29e32e67534d17af3f9729d733a6a4a34480271b5375e8071c222ebd",
+            "final_centers_sha256": "fc6b5d83169721f250dc0f72541083c53b1d40cec5b713d484b040670c960206",
+            "final_inertia": 0.10358209692272165,
+            "final_labels_sha256": "b4d96500eb1567a4e7aea151452c66b269aa62bfc719566c4b5e825d246d27ea",
+            "reported_iterations": 21,
+            "restart": 2,
+            "update_steps": 21
+          },
+          {
+            "complete_update_chain_sha256": "15160042cad4b6d9e0f79b20fe68c8924394c88e7d54f46a1f168deb5d90f5f5",
+            "final_centers_sha256": "e2bedb60e55850cb40c88693e92eb11fe76db9fe9ed54af50c70a3270f1cecef",
+            "final_inertia": 0.10424626854119404,
+            "final_labels_sha256": "02e22757dc3ad4038cd780b5f9f1f4a9a6667a541ec8e8cd6c7a2b0be3ab731e",
+            "reported_iterations": 16,
+            "restart": 3,
+            "update_steps": 16
+          },
+          {
+            "complete_update_chain_sha256": "dc0651718e519e175fda462c6a46a2190fcd5c472c06b707b92cafea976bf649",
+            "final_centers_sha256": "7acfb049343c2cd1fbe414368735b93a3a13472f89f9beed5efac8ff87c3b607",
+            "final_inertia": 0.10453197685931846,
+            "final_labels_sha256": "3e58c167f75cca49a9ab92881bf8c2a152b6385e6878c267ac98c03101f721bb",
+            "reported_iterations": 44,
+            "restart": 4,
+            "update_steps": 44
+          },
+          {
+            "complete_update_chain_sha256": "cf1a2ee6aa3e3d4315eab70e73f6995af85ea3679f10e219c6f9d47f036474d2",
+            "final_centers_sha256": "f6895ce6a6a99875f8854b5838c76ca6527ff3d91f44cb9c012621a6093bf96d",
+            "final_inertia": 0.10382198279670868,
+            "final_labels_sha256": "c476b35bd12d62e27f9c471331f532a78345347ee550e23c317ab486e5fc0440",
+            "reported_iterations": 25,
+            "restart": 5,
+            "update_steps": 25
+          },
+          {
+            "complete_update_chain_sha256": "2d087529da72c0676215db59ac0bc687ed5e2bcbd9058b820210ec9b75d875ba",
+            "final_centers_sha256": "e1e441818345eb1954710dd62c11d266abf88cbd996fc4ca6a30d0a0c6783085",
+            "final_inertia": 0.10286142817622616,
+            "final_labels_sha256": "8b7852cd5c20cf46f1280ba14120c588e001512ba2e1b903fc62e547f78c53a6",
+            "reported_iterations": 36,
+            "restart": 6,
+            "update_steps": 36
+          },
+          {
+            "complete_update_chain_sha256": "aaf637ab0e2a641bfe2942f7bfd9f34466899cbd9fd74353abf1ae4ade8e8a69",
+            "final_centers_sha256": "9a0916162b48cad1cb47b0cd865bf63f39bae134332e691e25ae551c929e07f5",
+            "final_inertia": 0.10514236908418177,
+            "final_labels_sha256": "dad891fbf41ecda81745567d7ceb42d3c9eb7ce02ded4d8a3c1dc3b63ee69c07",
+            "reported_iterations": 19,
+            "restart": 7,
+            "update_steps": 19
+          },
+          {
+            "complete_update_chain_sha256": "f490adb80d5d24683b72313de03f22d2b8e790e914444669353b8927430f68a6",
+            "final_centers_sha256": "9bead3a9ab75912ab39640b41cce7fd86d2fe031663f4f9bfc8fbb0dc993cb84",
+            "final_inertia": 0.10447166527925168,
+            "final_labels_sha256": "6d060fde925d712b5530bfe842d57dc4beac4a91ed2ea295460c8cc4d0d6c1ee",
+            "reported_iterations": 21,
+            "restart": 8,
+            "update_steps": 21
+          },
+          {
+            "complete_update_chain_sha256": "60fa07601a32483c409e37d6e4472adbfb7c81316419a165d4063bc1b20a43fb",
+            "final_centers_sha256": "de499bfe9e7614f702b75bbcf998336518763fe082a6de7cef7de9a247a59a3a",
+            "final_inertia": 0.10332039633629432,
+            "final_labels_sha256": "d5bf64f1f6cdcf831cf24a4cef1927cfc025b383d3446ad13ad1dbc057c07164",
+            "reported_iterations": 27,
+            "restart": 9,
+            "update_steps": 27
+          }
+        ],
+        "wire_scope": "Hashes only on evaluator audit channel; intermediate centers are not published to clients/verifier."
+      },
+      "job_id": "letter-0.05-p1860003-i45-wkm",
+      "method": "wkm",
+      "native_q6_test_vs_float": 0.398,
+      "quantization": {
+        "covariance_input_max_abs": null,
+        "half_quantum_bound": 5e-07,
+        "mean_input_max_abs": 4.954954954672353e-07,
+        "model_scope": "Cipher versus quantized same-callback reference. Native raw CoSA model quantization comparison is a separate experiment."
+      },
+      "receipt": "letter-0.05-p1860003-i45-wkm-weight-f20.json",
+      "retained_q6_test_vs_q12": 0.0,
+      "signed_q6_vs_clear_q6": {
+        "center_max_abs": 2.220446049250313e-16,
+        "prediction_disagreement": 0.0
+      }
+    },
+    {
+      "actual_wire_bytes": 11389053,
+      "condition": "mean_shift-f20",
+      "elapsed_s": 190.93155300011858,
+      "invocation_id": "evidence-4312db99c57b412de2c7b0397c04e8cf",
+      "iteration_checks": {
+        "center_and_aggregate_statistics_sha256_equal": true,
+        "checked_statistics": [
+          "centers_new",
+          "cluster_mass",
+          "weighted_first_moment",
+          "labels"
+        ],
+        "inner_solver_updates_are_not_federated_rounds": true,
+        "lloyd_update_steps": 257,
+        "network_aggregation_rounds": 1,
+        "restart_calls": 10,
+        "restarts": [
+          {
+            "complete_update_chain_sha256": "944261ef8bba9da8729cbc862a01810faecb2c4994515d6654dd38af0a52929e",
+            "final_centers_sha256": "54808774bea05165bed90953f335e4adbf4c4b86e3aa6a2e8a1b08212303ac61",
+            "final_inertia": 0.0847002944039896,
+            "final_labels_sha256": "2f1eb48b5f5a8b870349f200328323a76f41967262204053542a87bd5ca1a217",
+            "reported_iterations": 19,
+            "restart": 0,
+            "update_steps": 19
+          },
+          {
+            "complete_update_chain_sha256": "fb0081a6aa60b33f36d1ba3c2b3d88680f72fafc4586856c2fa5ed61c861dcae",
+            "final_centers_sha256": "e881cf17377583913c342acbeafe7b77d15507081dfba9365b07266e41254f68",
+            "final_inertia": 0.08190943735078741,
+            "final_labels_sha256": "295a8fb3595025f5e83cb9c84e34a39d0e26bef742148cf42c885441ff004ddc",
+            "reported_iterations": 28,
+            "restart": 1,
+            "update_steps": 28
+          },
+          {
+            "complete_update_chain_sha256": "d85267ddd9b8e423f81921055187c334850d863adae9e5816e4ee34890e6817a",
+            "final_centers_sha256": "bfbf924526170c340fd65ad5fc05f4b9cccc803c5df9259dab92de6e993f75cf",
+            "final_inertia": 0.08338678977914908,
+            "final_labels_sha256": "054829cb938c797b351004d31c2da530433558ae9df73fe894840013a4342f92",
+            "reported_iterations": 28,
+            "restart": 2,
+            "update_steps": 28
+          },
+          {
+            "complete_update_chain_sha256": "1f216d69c9f1dcb2667137c0920da55002f58cabf5c7a59e5e0804ba01176596",
+            "final_centers_sha256": "7e87bfdddc04d771d20669f1f5d96e8b87167ee1a41cac422fe421f5726839fd",
+            "final_inertia": 0.08311895991667487,
+            "final_labels_sha256": "3fc964b7a3c56b76f58bf1569ba49e25066ba6ecfdc7b56cf75657d7a349e489",
+            "reported_iterations": 33,
+            "restart": 3,
+            "update_steps": 33
+          },
+          {
+            "complete_update_chain_sha256": "df841402782a2aacb4c5230ece2b18ab73a70d324dfb237dd7596f5f65fa5596",
+            "final_centers_sha256": "69aa005c26a2511b38acad3a1bc05c111f640c18acd145173399b921f8f17121",
+            "final_inertia": 0.0832106443027779,
+            "final_labels_sha256": "1893916e37a078264789f16103a84906575907cc8c6e60969387d3b2f8b41fbc",
+            "reported_iterations": 28,
+            "restart": 4,
+            "update_steps": 28
+          },
+          {
+            "complete_update_chain_sha256": "f8e3b82105515e164a01c28abdeb39f1707cf7dddb3e4177f34548d6e497bccb",
+            "final_centers_sha256": "1fea8f32c152fc01361532e178b2ce891f7737cd84020eeb5af37a5f10d6e724",
+            "final_inertia": 0.08331075427052397,
+            "final_labels_sha256": "3426b408e249aa42c57917b1d9a95e5b2f3b2bb749ba05ca8ff6fe539a17ee1e",
+            "reported_iterations": 21,
+            "restart": 5,
+            "update_steps": 21
+          },
+          {
+            "complete_update_chain_sha256": "12e78564ffd717255e44f4aff59d471640d4ab7d1078d1aa0fc077d976587e80",
+            "final_centers_sha256": "a15dcb0893b8cc11ffe529d10acb78644784c8bb5cc0ce0af29981cdd982bd66",
+            "final_inertia": 0.08211276161121438,
+            "final_labels_sha256": "cf7ac0caf0649a3f5a72c68d756905d8b477df5e09859b9116a41755763cc0ef",
+            "reported_iterations": 43,
+            "restart": 6,
+            "update_steps": 43
+          },
+          {
+            "complete_update_chain_sha256": "b73929c47b53153a71ec743c61ea09e499b3cc4f198fabea0a8b612f0fd95aff",
+            "final_centers_sha256": "0a7a3d5b3d79a14581d9af2a4cbc57af4085ac5a1176fcc319ee3fe846406894",
+            "final_inertia": 0.08335514752000109,
+            "final_labels_sha256": "dccd17eac206286407c0f0bca2ce2cf5915da0b5c05a6ca4153c47e37c75f02b",
+            "reported_iterations": 18,
+            "restart": 7,
+            "update_steps": 18
+          },
+          {
+            "complete_update_chain_sha256": "020a4b9e9d7b76f8df9d487763958c1e6a16916b8c4de5553ab90bdd89a42c91",
+            "final_centers_sha256": "366e963202c1fad971d713c6bd84d4b055daeb3f8c2b45d2005ae9522022c682",
+            "final_inertia": 0.08311901402422772,
+            "final_labels_sha256": "1005a33a505ee7edae679e3b12c3379c11c9c16a9b0d174f5f70cc6cae89fa4e",
+            "reported_iterations": 25,
+            "restart": 8,
+            "update_steps": 25
+          },
+          {
+            "complete_update_chain_sha256": "10ab7a8f49ea7f7c61404b65006898d03f438d47b39a3dd125190913c30e3da7",
+            "final_centers_sha256": "66869cac4e8b3aaef45d33a82b26fcebe9a6742930e5745c04424e2cc7466688",
+            "final_inertia": 0.0820723624489052,
+            "final_labels_sha256": "b3696c48ff486b0c1a32a4630dd11e5bbeb9d5eb4eb46f3a2eb11afaac715ece",
+            "reported_iterations": 14,
+            "restart": 9,
+            "update_steps": 14
+          }
+        ],
+        "wire_scope": "Hashes only on evaluator audit channel; intermediate centers are not published to clients/verifier."
+      },
+      "job_id": "letter-0.05-p1870003-i45-wgmm",
+      "method": "wgmm",
+      "native_q6_test_vs_float": 0.37375,
+      "quantization": {
+        "covariance_input_max_abs": 4.999867357175988e-07,
+        "half_quantum_bound": 5e-07,
+        "mean_input_max_abs": 4.999999994037552e-07,
+        "model_scope": "Cipher versus quantized same-callback reference. Native raw CoSA model quantization comparison is a separate experiment."
+      },
+      "receipt": "letter-0.05-p1870003-i45-wgmm-mean_shift-f20.json",
+      "retained_q6_test_vs_q12": 0.0,
+      "signed_q6_vs_clear_q6": {
+        "center_max_abs": 2.220446049250313e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      }
+    },
+    {
+      "actual_wire_bytes": 11388975,
+      "condition": "clean-f0",
+      "elapsed_s": 190.36441670008935,
+      "invocation_id": "evidence-d28dce31a1d09803a34dab551314c5ff",
+      "iteration_checks": {
+        "center_and_aggregate_statistics_sha256_equal": true,
+        "checked_statistics": [
+          "centers_new",
+          "cluster_mass",
+          "weighted_first_moment",
+          "labels"
+        ],
+        "inner_solver_updates_are_not_federated_rounds": true,
+        "lloyd_update_steps": 214,
+        "network_aggregation_rounds": 1,
+        "restart_calls": 10,
+        "restarts": [
+          {
+            "complete_update_chain_sha256": "08c1d1221f599c5f8391148a6b5fd1db8ee77825b0370c91a4491bd21a17d2d9",
+            "final_centers_sha256": "362522d1a26bb3c31cdabd50da667926845db081a8de77725e5e9051c05cdb47",
+            "final_inertia": 0.0821119480009433,
+            "final_labels_sha256": "6fe3674a18b38f9eb66331b4b29aee49e74296d9b42eefde20368f72aa273a3a",
+            "reported_iterations": 18,
+            "restart": 0,
+            "update_steps": 18
+          },
+          {
+            "complete_update_chain_sha256": "25e6855ad8e1606295958c9a41acd3194ea1a63a5df8eff8dc0162c0fa2a8482",
+            "final_centers_sha256": "e6d030f3339f49bac5967e86fe2fe2a700c41d481880544902653f458bdb2810",
+            "final_inertia": 0.08323635432866368,
+            "final_labels_sha256": "5a410da63ae836c1937735fb87fcce03769b1c3d18a33ffb91f50c837f815066",
+            "reported_iterations": 17,
+            "restart": 1,
+            "update_steps": 17
+          },
+          {
+            "complete_update_chain_sha256": "78121ea1c0f383a4f11892aa3427af07d8e6f9f246ff31917c8872eab20e2dbe",
+            "final_centers_sha256": "cfcfcac56075a2fc1d6932d53097e4faad6b8a63b78f6adb57ae00f5e1a0d53d",
+            "final_inertia": 0.08349035242324697,
+            "final_labels_sha256": "7794a63fe3768fde02e83062d8c825ad2223f2dc90e7732098abb8b20f16cdf9",
+            "reported_iterations": 20,
+            "restart": 2,
+            "update_steps": 20
+          },
+          {
+            "complete_update_chain_sha256": "b52f045bb6e4b176630d79e1a73eea94dd2e4da71b36ba78adc7b4a2f959a2ed",
+            "final_centers_sha256": "9d4b0d99c084b7e7032d91541ac79af65d1a3a2113c2c45147c67c22f66ecff0",
+            "final_inertia": 0.08239630390301543,
+            "final_labels_sha256": "aeeb418aa85a3c5739e76c1676f1344440236ab3a004a86ab7c2bf6fcb215c68",
+            "reported_iterations": 32,
+            "restart": 3,
+            "update_steps": 32
+          },
+          {
+            "complete_update_chain_sha256": "b1ad04d19c2cfa9623b5b36f547c5bfd600cda9724c3abfb200ed10869fa9199",
+            "final_centers_sha256": "99f8d8df1b05c4727f2346b7bb60140d8010d3bdb338a3d69c1e5b5f30f16248",
+            "final_inertia": 0.08546953202235252,
+            "final_labels_sha256": "ca2a7ec29fd0be022c31c508c21e26557ba02adb6fb1fc6905498326075bc525",
+            "reported_iterations": 18,
+            "restart": 4,
+            "update_steps": 18
+          },
+          {
+            "complete_update_chain_sha256": "3cbcc3ab59527171366626e91dfd362f93d2bb10c7d031c03cfe2dc51f9aae7b",
+            "final_centers_sha256": "7b002e2d4577dad385e042887680f41d2f8ef78bdc982b26bb7bc30a1939708d",
+            "final_inertia": 0.08449515578530671,
+            "final_labels_sha256": "668d1f9644bf4e43673487f44e47e1c5c0b026b8af66e088d80266410c776b48",
+            "reported_iterations": 22,
+            "restart": 5,
+            "update_steps": 22
+          },
+          {
+            "complete_update_chain_sha256": "e5c62a3f657ce2f3ce8b4cd5ab6643ac36235c71580eda926eb935d2557f1962",
+            "final_centers_sha256": "d40fdd48c9751a932ad2c5a09e8222af97d59d363479398826e4ce7b452bc8a9",
+            "final_inertia": 0.08357072782707245,
+            "final_labels_sha256": "76c68ca0c76b3b80ceb64020bbefcb13769af740de788ad490263d1bb4284a6d",
+            "reported_iterations": 20,
+            "restart": 6,
+            "update_steps": 20
+          },
+          {
+            "complete_update_chain_sha256": "e57d1671e19222c87c50810153023ceab8caffb3ce6148f2e24c1103fe4f0d3f",
+            "final_centers_sha256": "e3995ced331e60de527669f78ad7d47e3f380540c5678f6381fc62a07648133b",
+            "final_inertia": 0.08410732378517882,
+            "final_labels_sha256": "a7fa3c2bcf18714f31494eb79e378bb80598c1d72d9727945475712bc855a30a",
+            "reported_iterations": 25,
+            "restart": 7,
+            "update_steps": 25
+          },
+          {
+            "complete_update_chain_sha256": "5673d6b72e653445115c749dbe982f8bbb1a13485368179c54687ef30e01c9e0",
+            "final_centers_sha256": "14a00b25dbc1965e6487cec1f044021a1b0cbfb22f680af9b01818fe54617f84",
+            "final_inertia": 0.08418313010504506,
+            "final_labels_sha256": "2335c03057c837d9cb7d6443d203a325fb373731880c15c89aa0b4d84e64b8da",
+            "reported_iterations": 22,
+            "restart": 8,
+            "update_steps": 22
+          },
+          {
+            "complete_update_chain_sha256": "21d6b289965c102bf24e8b8d73585ffe896700a5d859a4758f979537e9b2d154",
+            "final_centers_sha256": "6ece711d8a6c02c7dc0e090256565035191b3520375c999b866bd69f8a566089",
+            "final_inertia": 0.08407582430030745,
+            "final_labels_sha256": "8033ae29fb7b740812098e5034b645fe18397884e44b57e0731b1257d4587863",
+            "reported_iterations": 20,
+            "restart": 9,
+            "update_steps": 20
+          }
+        ],
+        "wire_scope": "Hashes only on evaluator audit channel; intermediate centers are not published to clients/verifier."
+      },
+      "job_id": "letter-0.05-p1870013-i42-wgmm",
+      "method": "wgmm",
+      "native_q6_test_vs_float": 0.32575,
+      "quantization": {
+        "covariance_input_max_abs": 4.999868209133382e-07,
+        "half_quantum_bound": 5e-07,
+        "mean_input_max_abs": 4.999999642096853e-07,
+        "model_scope": "Cipher versus quantized same-callback reference. Native raw CoSA model quantization comparison is a separate experiment."
+      },
+      "receipt": "letter-0.05-p1870013-i42-wgmm-clean-f0.json",
+      "retained_q6_test_vs_q12": 0.0,
+      "signed_q6_vs_clear_q6": {
+        "center_max_abs": 1.6653345369377348e-16,
+        "covariance_max_abs": 0.0,
+        "mixture_weight_max_abs": 0.0,
+        "prediction_disagreement": 0.0
+      }
+    }
+  ],
+  "plan_sha256": "9849be540a847fdae4e1e16224453041564e6d3d47cca16b2bf46657ba0ea3ab",
+  "scope": "Three preselected native precision tails from the archived Letter pilot",
+  "verified_rounds": 3
+}
