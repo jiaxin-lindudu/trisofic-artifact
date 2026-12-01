@@ -1,0 +1,37 @@
+{
+  "runs": [
+    {
+      "arbiter_result_bytes": 1510368,
+      "archived_signed_frames": 105,
+      "dual_publication_bytes": 3026478,
+      "max_offset_residual": 0.0,
+      "missing_result_rejected": true,
+      "original_publication_bytes": 1516035
+    },
+    {
+      "arbiter_result_bytes": 1204760,
+      "archived_signed_frames": 105,
+      "dual_publication_bytes": 2415924,
+      "max_offset_residual": 1.734723475976807e-18,
+      "missing_result_rejected": true,
+      "original_publication_bytes": 1211089
+    },
+    {
+      "arbiter_result_bytes": 10672,
+      "archived_signed_frames": 105,
+      "dual_publication_bytes": 27102,
+      "max_offset_residual": 2.7755575615628914e-17,
+      "missing_result_rejected": true,
+      "original_publication_bytes": 16355
+    },
+    {
+      "arbiter_result_bytes": 10776,
+      "archived_signed_frames": 105,
+      "dual_publication_bytes": 27192,
+      "max_offset_residual": 4.336808689942018e-19,
+      "missing_result_rejected": true,
+      "original_publication_bytes": 16341
+    }
+  ],
+  "verified": 4
+}

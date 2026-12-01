@@ -9,6 +9,7 @@ from pathlib import Path
 from statistics import mean, median
 
 from experiments.paper_ablation_wire_verify import reverify
+from supplemental_evidence import verify_supplements
 
 
 ROOT = Path(__file__).resolve().parent
@@ -102,3 +103,4 @@ if __name__ == "__main__":
     robustness()
     client_local()
     wire()
+    verify_supplements(ROOT / "supplements")

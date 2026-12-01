@@ -1,0 +1,13 @@
+{
+  "application_frames": 424,
+  "fit_and_test_matches": 4,
+  "initialization": 41,
+  "initialization_count": 1,
+  "max_center_error": 4.440892098500626e-16,
+  "partition": 1860001,
+  "partition_count": 1,
+  "passed": true,
+  "rejection_checks_passed": 12,
+  "signed_frames": 420,
+  "wire_sessions": 4
+}

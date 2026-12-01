@@ -24,3 +24,7 @@ The check validates the file hashes, recomputes Table 2B timing and traffic medi
 | Table 4B | `evidence/client-local/` has the two datasets' matched scores, four arms, paired intervals and plan. It uses Reuters and USPS at α = 0.05, seeds 1860001–1860005 and 1870001–1870005, crossed with initializations 41–45. |
 
 The timing archive records Windows and the original package versions in its plan. The verifier was checked with Python 3.10.20 and `cryptography` 50.0.2. Offline reporting and verification use archived records. Re-running local FIT, distributed timing, or pairwise classifier training from scratch would require the original data preparation and input archives. This package distributes benchmark ciphertexts, public verification keys and global fitted outputs. It omits original datasets, client-level plaintext summary archives, private keys, local paths and machine logs. Exported metrics and configuration fields retain their recorded values, with machine-specific path references removed.
+
+## Supplementary checks
+
+The [supplementary collection](supplements/) includes the matched Reuters IPC pair records, USPS pilot counts, refitted jitter classifier estimates, external k-FED audit, and dual-signature replay summaries. The offline checker also validates these exports. The archived runners document the original measurement procedures.

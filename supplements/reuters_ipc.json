@@ -1,0 +1,71 @@
+{
+  "all_pass": true,
+  "cells": [
+    {
+      "method": "wkm",
+      "n": 5,
+      "paired_ratio_median": 5.649128681143455,
+      "paired_ratios": [
+        5.649128681143455,
+        5.701100253685335,
+        5.8362656697401265,
+        5.4766391250447315,
+        5.6031767369915135
+      ],
+      "signed_clear_q6": {
+        "publication_fanout_bytes": 820850,
+        "publication_last_accept_sec": 0.3207628,
+        "publication_last_receive_sec": 0.31753,
+        "publication_send_sec": 0.3219808,
+        "round_application_bytes": 1539501,
+        "round_to_last_receipt_ack_sec": 1.1701629,
+        "setup_sec": 9.72272309998516
+      },
+      "signed_paillier": {
+        "publication_fanout_bytes": 821350,
+        "publication_last_accept_sec": 0.3572726,
+        "publication_last_receive_sec": 0.3533608,
+        "publication_send_sec": 0.3537868,
+        "round_application_bytes": 2046232,
+        "round_to_last_receipt_ack_sec": 6.6104008,
+        "setup_sec": 9.887527899991255
+      }
+    },
+    {
+      "method": "wgmm",
+      "n": 5,
+      "paired_ratio_median": 2.169910036525389,
+      "paired_ratios": [
+        2.483939522547165,
+        2.169910036525389,
+        2.1037080289174273,
+        2.258001883659228,
+        2.0302218978978983
+      ],
+      "signed_clear_q6": {
+        "publication_fanout_bytes": 75795600,
+        "publication_last_accept_sec": 3.7210735,
+        "publication_last_receive_sec": 0.6434321,
+        "publication_send_sec": 0.6666936,
+        "round_application_bytes": 78173836,
+        "round_to_last_receipt_ack_sec": 8.5820636,
+        "setup_sec": 11.52572739997413
+      },
+      "signed_paillier": {
+        "publication_fanout_bytes": 75795450,
+        "publication_last_accept_sec": 3.7514625,
+        "publication_last_receive_sec": 0.6559389,
+        "publication_send_sec": 0.6569267,
+        "round_application_bytes": 79354090,
+        "round_to_last_receipt_ack_sec": 18.2674712,
+        "setup_sec": 11.84876510000322
+      }
+    }
+  ],
+  "client_count": 50,
+  "completed_pairs": 10,
+  "initialization": 41,
+  "logical_cpu_count": 6,
+  "max_center_error": 1.942890293094024e-16,
+  "planned_pairs": 10
+}

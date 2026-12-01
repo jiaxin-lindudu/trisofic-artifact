@@ -1,0 +1,117 @@
+{
+  "evidence": {
+    "encrypted_rounds": 0,
+    "matched_affine_views": 150,
+    "receipt_digest_matches": 150,
+    "reconstructed_units": 150
+  },
+  "reference_paper": "https://proceedings.mlr.press/v139/dennis21a.html",
+  "settings": {
+    "digits": {
+      "mean_distance_auroc": {
+        "ci95": [
+          0.4283040434591069,
+          0.44865058617052267
+        ],
+        "mean": 0.4384773148148148,
+        "n_partitions": 10
+      },
+      "mean_distance_precision_at_1pct": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n_partitions": 10
+      },
+      "random_pair_precision": {
+        "ci95": [
+          0.0769230769230769,
+          0.07692307692307693
+        ],
+        "mean": 0.07692307692307691,
+        "n_partitions": 10
+      },
+      "top_1pct_minus_random": {
+        "ci95": [
+          -0.07692307692307693,
+          -0.0769230769230769
+        ],
+        "mean": -0.07692307692307691,
+        "n_partitions": 10
+      }
+    },
+    "reuters": {
+      "mean_distance_auroc": {
+        "ci95": [
+          0.48639486452223013,
+          0.4924519926206269
+        ],
+        "mean": 0.4894234285714285,
+        "n_partitions": 10
+      },
+      "mean_distance_precision_at_1pct": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n_partitions": 10
+      },
+      "random_pair_precision": {
+        "ci95": [
+          0.010101010101010098,
+          0.010101010101010102
+        ],
+        "mean": 0.0101010101010101,
+        "n_partitions": 10
+      },
+      "top_1pct_minus_random": {
+        "ci95": [
+          -0.010101010101010102,
+          -0.010101010101010098
+        ],
+        "mean": -0.0101010101010101,
+        "n_partitions": 10
+      }
+    },
+    "usps": {
+      "mean_distance_auroc": {
+        "ci95": [
+          0.6466799581752324,
+          0.6808954295798698
+        ],
+        "mean": 0.6637876938775511,
+        "n_partitions": 10
+      },
+      "mean_distance_precision_at_1pct": {
+        "ci95": [
+          0.005942441045324766,
+          0.015364091617991819
+        ],
+        "mean": 0.010653266331658293,
+        "n_partitions": 10
+      },
+      "random_pair_precision": {
+        "ci95": [
+          0.01507537688442211,
+          0.015075376884422113
+        ],
+        "mean": 0.015075376884422112,
+        "n_partitions": 10
+      },
+      "top_1pct_minus_random": {
+        "ci95": [
+          -0.009132935839097345,
+          0.00028871473356970826
+        ],
+        "mean": -0.004422110552763818,
+        "n_partitions": 10
+      }
+    }
+  },
+  "upstream": {
+    "commit": "39879fcd8edf58f6a6aa48a8abcc99c9c08779e6",
+    "repository": "https://github.com/metastableB/kfed"
+  }
+}
