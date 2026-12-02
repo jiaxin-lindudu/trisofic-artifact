@@ -15,8 +15,9 @@ for var in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS",
     os.environ[var] = "1"
 sys.dont_write_bytecode = True
 
-PROJECT = Path(__file__).resolve().parents[3]
-sys.path[:0] = [str(PROJECT), str(PROJECT / "drafts/arbiter-view-audit")]
+PROJECT = Path(os.environ.get("TRISOFIC_WORKSPACE", Path.cwd())).resolve()
+AUDIT_HELPERS = Path(os.environ.get("TRISOFIC_AUDIT_HELPERS", PROJECT / "analysis" / "arbiter_view"))
+sys.path[:0] = [str(PROJECT), str(AUDIT_HELPERS)]
 
 import numpy as np
 import scipy

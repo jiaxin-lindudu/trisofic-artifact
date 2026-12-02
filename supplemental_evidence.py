@@ -5,6 +5,11 @@ from math import isclose
 from pathlib import Path
 from statistics import median
 
+from supplemental_dual_replay import verify_dual_replays
+from supplemental_efdpc import verify_efdpc
+from supplemental_partition_stats import verify_partition_summaries
+from supplemental_wan import verify_wan
+
 
 def require(condition, detail):
     if not condition:
@@ -41,6 +46,7 @@ def verify_reuters_ipc(record, pairs):
         "publication_last_receive_sec", "publication_last_accept_sec",
     )
     expected = {"wkm": ("6.610", "1.170", "5.65"), "wgmm": ("18.267", "8.582", "2.17")}
+    expected_pre = {"wkm": ("6.267", "0.854", "7.26"), "wgmm": ("14.586", "4.740", "3.09")}
     setup = []
     for method, cell in cells.items():
         ratios = cell["paired_ratios"]
@@ -63,6 +69,19 @@ def verify_reuters_ipc(record, pairs):
             f"{ratio:.2f}",
         )
         require(actual == expected[method], (method, "Reuters IPC round timing"))
+        # Use the whole recorded publication-to-verification interval, including fan-out.
+        pre_verification = {
+            arm: [row[arm][round_sec] - row[arm]["publication_last_accept_sec"] for row in records]
+            for arm in arms
+        }
+        before_encrypted, before_clear = (pre_verification[arm] for arm in arms)
+        require(all(value > 0 for value in before_encrypted + before_clear), "Reuters IPC interval ordering")
+        pre_ratio = median(enc / clr for enc, clr in zip(before_encrypted, before_clear))
+        actual_pre = (f"{median(before_encrypted):.3f}", f"{median(before_clear):.3f}", f"{pre_ratio:.2f}")
+        require(actual_pre == expected_pre[method], (method, "Reuters IPC paired pre-verification timing"))
+        if method == "wgmm":
+            shares = [median(row[arm]["publication_last_accept_sec"] / row[arm][round_sec] for row in records) for arm in arms]
+            require(tuple(f"{100 * share:.1f}" for share in shares) == ("20.2", "44.8"), "WGMM verification shares")
     require((f"{min(setup):.1f}", f"{max(setup):.1f}") == ("9.7", "11.8"), "Reuters IPC setup")
     wgmm = cells["wgmm"]
     encrypted, clear = wgmm["signed_paillier"], wgmm["signed_clear_q6"]
@@ -70,7 +89,7 @@ def verify_reuters_ipc(record, pairs):
     for arm, expected_time in ((encrypted, ("0.656", "3.751")), (clear, ("0.643", "3.721"))):
         actual_time = (f'{arm["publication_last_receive_sec"]:.3f}', f'{arm["publication_last_accept_sec"]:.3f}')
         require(actual_time == expected_time, "WGMM publication timing")
-    print("Reuters IPC: 10 matched pairs, paired ratios, setup, and both publication timing paths checked.")
+    print("Reuters IPC: 10 matched pairs, full-round and pre-verification ratios (WKM 7.26x, WGMM 3.09x), setup, and publication timings checked.")
 
 
 def verify_usps_pilot(record):
@@ -138,25 +157,13 @@ def verify_kfed(record):
     print("k-FED audit: 150 matched units, nearest-tail shares and random references, and USPS AUROC checked.")
 
 
-def verify_dual_signature(record):
-    runs = record["runs"]
-    require(len(runs) == record["verified"] == 4, "Dual-signature replay count")
-    require(all(run["missing_result_rejected"] is True for run in runs), "Dual-signature omission rejections")
-    require(all(run["archived_signed_frames"] == 105 for run in runs), "Dual-signature archive frame counts")
-    max_residual = max(run["max_offset_residual"] for run in runs)
-    require(f"{max_residual:.2e}" == "2.78e-17", "Dual-signature maximum translation residual")
-    ratios = [run["dual_publication_bytes"] / run["original_publication_bytes"] for run in runs]
-    require((f"{min(ratios):.2f}", f"{max(ratios):.2f}") == ("1.66", "2.00"), "Dual-signature payload ratios")
-    print("Dual signatures: archived replay and rejection counts, common-offset residual, and payload ratios checked.")
-
-
-def verify_supplements(directory: Path):
-    """Validate public supplementary numbers against the published rounding."""
+def verify_supplements(directory: Path, wire_dir: Path) -> None:
+    """Recompute archived metrics and replay retained signatures offline."""
     verify_reuters_ipc(read_record(directory, "reuters_ipc.json"), read_record(directory, "reuters_ipc_pairs.json"))
-    for filename, verify in (
-        ("usps_signed.json", verify_usps_pilot),
-        ("jitter_classifiers.json", verify_jitter),
-        ("kfed_audit.json", verify_kfed),
-        ("dual_signature.json", verify_dual_signature),
-    ):
-        verify(read_record(directory, filename))
+    verify_usps_pilot(read_record(directory, "usps_signed.json"))
+    verify_jitter(read_record(directory, "jitter_classifiers.json"))
+    verify_kfed(read_record(directory, "kfed_audit.json"))
+    verify_partition_summaries(directory)
+    verify_wan(directory)
+    verify_efdpc(directory)
+    verify_dual_replays(wire_dir, read_record(directory, "dual_signature.json"))

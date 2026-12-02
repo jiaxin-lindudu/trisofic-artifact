@@ -1,0 +1,382 @@
+[
+  {
+    "archive_validation_passed": true,
+    "initialization": 41,
+    "method": "wkm",
+    "partition": 1860001,
+    "signed_clear_q6": {
+      "client_verify_max_sec": 0.0320507,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.5265566588595902e-16
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 820550,
+      "publication_last_ack_sec": 0.562870228,
+      "publication_send_sec": 0.001052753,
+      "round_application_bytes": 1540197,
+      "round_to_last_receipt_ack_sec": 1.873977555,
+      "setup_sec": 7.608321800013073,
+      "test_predictions_equal": true
+    },
+    "signed_paillier": {
+      "client_verify_max_sec": 0.0098485,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.5092094240998222e-16
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 819800,
+      "publication_last_ack_sec": 0.531265102,
+      "publication_send_sec": 0.001051183,
+      "round_application_bytes": 2044644,
+      "round_to_last_receipt_ack_sec": 8.733706612,
+      "setup_sec": 7.34440399997402,
+      "test_predictions_equal": true
+    }
+  },
+  {
+    "archive_validation_passed": true,
+    "initialization": 41,
+    "method": "wkm",
+    "partition": 1860002,
+    "signed_clear_q6": {
+      "client_verify_max_sec": 0.0042099,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.3704315460216776e-16
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 820200,
+      "publication_last_ack_sec": 0.607205892,
+      "publication_send_sec": 0.001062897,
+      "round_application_bytes": 1539428,
+      "round_to_last_receipt_ack_sec": 1.989176755,
+      "setup_sec": 7.161648800014518,
+      "test_predictions_equal": true
+    },
+    "signed_paillier": {
+      "client_verify_max_sec": 0.0083107,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.3877787807814457e-16
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 820000,
+      "publication_last_ack_sec": 0.471180557,
+      "publication_send_sec": 0.001124394,
+      "round_application_bytes": 2044805,
+      "round_to_last_receipt_ack_sec": 8.495284945,
+      "setup_sec": 7.184834200015757,
+      "test_predictions_equal": true
+    }
+  },
+  {
+    "archive_validation_passed": true,
+    "initialization": 41,
+    "method": "wkm",
+    "partition": 1860003,
+    "signed_clear_q6": {
+      "client_verify_max_sec": 0.0043439,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.5265566588595902e-16
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 819650,
+      "publication_last_ack_sec": 0.532161663,
+      "publication_send_sec": 0.001061221,
+      "round_application_bytes": 1539250,
+      "round_to_last_receipt_ack_sec": 1.913399845,
+      "setup_sec": 7.296915100014303,
+      "test_predictions_equal": true
+    },
+    "signed_paillier": {
+      "client_verify_max_sec": 0.0361141,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.8041124150158794e-16
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 820650,
+      "publication_last_ack_sec": 0.44706258,
+      "publication_send_sec": 0.001042432,
+      "round_application_bytes": 2045520,
+      "round_to_last_receipt_ack_sec": 8.514599336,
+      "setup_sec": 7.338830599968787,
+      "test_predictions_equal": true
+    }
+  },
+  {
+    "archive_validation_passed": true,
+    "initialization": 41,
+    "method": "wkm",
+    "partition": 1860004,
+    "signed_clear_q6": {
+      "client_verify_max_sec": 0.0043449,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.6653345369377348e-16
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 821650,
+      "publication_last_ack_sec": 0.650771681,
+      "publication_send_sec": 0.001049722,
+      "round_application_bytes": 1540353,
+      "round_to_last_receipt_ack_sec": 2.080408272,
+      "setup_sec": 7.372353799990378,
+      "test_predictions_equal": true
+    },
+    "signed_paillier": {
+      "client_verify_max_sec": 0.0046994,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.6653345369377348e-16
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 821750,
+      "publication_last_ack_sec": 0.542343233,
+      "publication_send_sec": 0.001080279,
+      "round_application_bytes": 2046594,
+      "round_to_last_receipt_ack_sec": 8.606528517,
+      "setup_sec": 7.27505509997718,
+      "test_predictions_equal": true
+    }
+  },
+  {
+    "archive_validation_passed": true,
+    "initialization": 41,
+    "method": "wkm",
+    "partition": 1860005,
+    "signed_clear_q6": {
+      "client_verify_max_sec": 0.0039458,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.5265566588595902e-16
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 821700,
+      "publication_last_ack_sec": 0.759251426,
+      "publication_send_sec": 0.001036437,
+      "round_application_bytes": 1545880,
+      "round_to_last_receipt_ack_sec": 2.143871282,
+      "setup_sec": 7.356047800043598,
+      "test_predictions_equal": true
+    },
+    "signed_paillier": {
+      "client_verify_max_sec": 0.0047916,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.4051260155412137e-16
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 822200,
+      "publication_last_ack_sec": 0.700563959,
+      "publication_send_sec": 0.001034114,
+      "round_application_bytes": 2047104,
+      "round_to_last_receipt_ack_sec": 8.886059874,
+      "setup_sec": 7.267141500022262,
+      "test_predictions_equal": true
+    }
+  },
+  {
+    "archive_validation_passed": true,
+    "initialization": 41,
+    "method": "wgmm",
+    "partition": 1860001,
+    "signed_clear_q6": {
+      "client_verify_max_sec": 0.7805911,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.5092094240998222e-16,
+        "covariance": 0.0,
+        "mixture_weight": 0.0
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 75802200,
+      "publication_last_ack_sec": 29.786292647,
+      "publication_send_sec": 0.035667031,
+      "round_application_bytes": 78182946,
+      "round_to_last_receipt_ack_sec": 45.376392418,
+      "setup_sec": 24.778599500015844,
+      "test_predictions_equal": true
+    },
+    "signed_paillier": {
+      "client_verify_max_sec": 0.6657583,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.457167719820518e-16,
+        "covariance": 0.0,
+        "mixture_weight": 0.0
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 75801750,
+      "publication_last_ack_sec": 22.446258834,
+      "publication_send_sec": 0.034767224,
+      "round_application_bytes": 79360587,
+      "round_to_last_receipt_ack_sec": 45.850732489,
+      "setup_sec": 25.920861599966884,
+      "test_predictions_equal": true
+    }
+  },
+  {
+    "archive_validation_passed": true,
+    "initialization": 41,
+    "method": "wgmm",
+    "partition": 1860002,
+    "signed_clear_q6": {
+      "client_verify_max_sec": 0.721727,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.5092094240998222e-16,
+        "covariance": 0.0,
+        "mixture_weight": 0.0
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 75821800,
+      "publication_last_ack_sec": 23.174152657,
+      "publication_send_sec": 0.036436417,
+      "round_application_bytes": 78202770,
+      "round_to_last_receipt_ack_sec": 32.306699861,
+      "setup_sec": 25.244352000008803,
+      "test_predictions_equal": true
+    },
+    "signed_paillier": {
+      "client_verify_max_sec": 0.9894901,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.3183898417423734e-16,
+        "covariance": 0.0,
+        "mixture_weight": 0.0
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 75823150,
+      "publication_last_ack_sec": 18.88545312,
+      "publication_send_sec": 0.035297678,
+      "round_application_bytes": 79382348,
+      "round_to_last_receipt_ack_sec": 40.593589105,
+      "setup_sec": 25.09119190002093,
+      "test_predictions_equal": true
+    }
+  },
+  {
+    "archive_validation_passed": true,
+    "initialization": 41,
+    "method": "wgmm",
+    "partition": 1860003,
+    "signed_clear_q6": {
+      "client_verify_max_sec": 0.6675191,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.457167719820518e-16,
+        "covariance": 0.0,
+        "mixture_weight": 0.0
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 75796800,
+      "publication_last_ack_sec": 21.401270317,
+      "publication_send_sec": 0.035609253,
+      "round_application_bytes": 78177501,
+      "round_to_last_receipt_ack_sec": 28.448520672,
+      "setup_sec": 25.083309500012547,
+      "test_predictions_equal": true
+    },
+    "signed_paillier": {
+      "client_verify_max_sec": 0.6577449,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.457167719820518e-16,
+        "covariance": 0.0,
+        "mixture_weight": 0.0
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 75796400,
+      "publication_last_ack_sec": 20.833193615,
+      "publication_send_sec": 0.036255599,
+      "round_application_bytes": 79355140,
+      "round_to_last_receipt_ack_sec": 40.81377995,
+      "setup_sec": 26.162627000012435,
+      "test_predictions_equal": true
+    }
+  },
+  {
+    "archive_validation_passed": true,
+    "initialization": 41,
+    "method": "wgmm",
+    "partition": 1860004,
+    "signed_clear_q6": {
+      "client_verify_max_sec": 0.854982,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.491862189340054e-16,
+        "covariance": 0.0,
+        "mixture_weight": 0.0
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 75749050,
+      "publication_last_ack_sec": 54.160214183,
+      "publication_send_sec": 0.040449078,
+      "round_application_bytes": 78127718,
+      "round_to_last_receipt_ack_sec": 69.797614275,
+      "setup_sec": 26.712232400022913,
+      "test_predictions_equal": true
+    },
+    "signed_paillier": {
+      "client_verify_max_sec": 0.9558644,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.3877787807814457e-16,
+        "covariance": 0.0,
+        "mixture_weight": 0.0
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 75748400,
+      "publication_last_ack_sec": 32.387436533,
+      "publication_send_sec": 0.034768264,
+      "round_application_bytes": 79306158,
+      "round_to_last_receipt_ack_sec": 62.346815171,
+      "setup_sec": 25.052335800020956,
+      "test_predictions_equal": true
+    }
+  },
+  {
+    "archive_validation_passed": true,
+    "initialization": 41,
+    "method": "wgmm",
+    "partition": 1860005,
+    "signed_clear_q6": {
+      "client_verify_max_sec": 0.7131298,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 2.237793284010081e-16,
+        "covariance": 0.0,
+        "mixture_weight": 0.0
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 75782150,
+      "publication_last_ack_sec": 145.668046968,
+      "publication_send_sec": 0.035354349,
+      "round_application_bytes": 78165144,
+      "round_to_last_receipt_ack_sec": 190.660644711,
+      "setup_sec": 24.090234100003727,
+      "test_predictions_equal": true
+    },
+    "signed_paillier": {
+      "client_verify_max_sec": 0.8609022,
+      "fit_predictions_equal": true,
+      "max_abs_errors": {
+        "center": 1.5959455978986625e-16,
+        "covariance": 0.0,
+        "mixture_weight": 0.0
+      },
+      "publication_copies": 50,
+      "publication_fanout_bytes": 75781850,
+      "publication_last_ack_sec": 25.15891432,
+      "publication_send_sec": 0.03533836,
+      "round_application_bytes": 79340216,
+      "round_to_last_receipt_ack_sec": 60.941074815,
+      "setup_sec": 24.42789140000241,
+      "test_predictions_equal": true
+    }
+  }
+]

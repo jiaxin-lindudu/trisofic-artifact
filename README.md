@@ -27,4 +27,4 @@ The timing archive records Windows and the original package versions in its plan
 
 ## Supplementary checks
 
-The [supplementary collection](supplements/) includes the matched Reuters IPC pair records, USPS pilot counts, refitted jitter classifier estimates, external k-FED audit, and dual-signature replay summaries. The offline checker also validates these exports. The archived runners document the original measurement procedures.
+The [seven supplementary studies](supplements/) cover matched Reuters IPC, a USPS pilot, jitter classifiers, a k-FED audit, dual-signature replay, relayed three-host Reuters, and an eFDPC center audit. The checker recomputes paired timing and partition statistics, checks the pilot counts, and verifies dual signatures against the four saved Reuters transcripts. The reference runners require the research workspace and prepared datasets.

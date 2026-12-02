@@ -103,4 +103,4 @@ if __name__ == "__main__":
     robustness()
     client_local()
     wire()
-    verify_supplements(ROOT / "supplements")
+    verify_supplements(ROOT / "supplements", ROOT / "fixtures/wire")

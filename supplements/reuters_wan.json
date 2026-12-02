@@ -1,0 +1,129 @@
+{
+  "alpha": 0.05,
+  "clients": 50,
+  "dataset": "Reuters",
+  "initialization": 41,
+  "measurements": {
+    "cells": [
+      {
+        "client_verify_max_sec": 0.0361141,
+        "method": "wkm",
+        "n": 5,
+        "paired_ratio_median": 4.270754181922863,
+        "paired_ratio_range": [
+          4.136942076627158,
+          4.660518258982029
+        ],
+        "paired_ratios": [
+          4.660518258982029,
+          4.270754181922863,
+          4.449984334560244,
+          4.136942076627158,
+          4.1448663213167665
+        ],
+        "pooled_setup_median_sec": 7.317872849991545,
+        "pre_publication_paired_ratio_median": 5.840800566574548,
+        "pre_publication_paired_ratio_range": [
+          5.640723897783894,
+          6.256117513101199
+        ],
+        "publication_last_ack_range_sec": [
+          0.44706258,
+          0.759251426
+        ],
+        "signed_clear_q6": {
+          "client_verify_max_sec": 0.0043439,
+          "publication_fanout_bytes": 820550,
+          "publication_last_ack_sec": 0.607205892,
+          "publication_send_sec": 0.001052753,
+          "round_application_bytes": 1540197,
+          "round_to_last_receipt_ack_sec": 1.989176755,
+          "setup_sec": 7.356047800043598
+        },
+        "signed_paillier": {
+          "client_verify_max_sec": 0.0083107,
+          "publication_fanout_bytes": 820650,
+          "publication_last_ack_sec": 0.531265102,
+          "publication_send_sec": 0.001051183,
+          "round_application_bytes": 2045520,
+          "round_to_last_receipt_ack_sec": 8.606528517,
+          "setup_sec": 7.27505509997718
+        }
+      },
+      {
+        "client_verify_max_sec": 0.9894901,
+        "method": "wgmm",
+        "n": 5,
+        "paired_ratio_median": 1.010453454885317,
+        "paired_ratio_range": [
+          0.3196311168850467,
+          1.4346538584753303
+        ],
+        "paired_ratios": [
+          1.010453454885317,
+          1.2565068323182018,
+          1.4346538584753303,
+          0.8932513785550875,
+          0.3196311168850467
+        ],
+        "pooled_setup_median_sec": 25.08725070001674,
+        "pre_publication_paired_ratio_median": 1.9158797793584013,
+        "pre_publication_paired_ratio_range": [
+          0.7952899430121708,
+          2.8352315198826226
+        ],
+        "publication_last_ack_range_sec": [
+          18.88545312,
+          145.668046968
+        ],
+        "signed_clear_q6": {
+          "client_verify_max_sec": 0.721727,
+          "publication_fanout_bytes": 75796800,
+          "publication_last_ack_sec": 29.786292647,
+          "publication_send_sec": 0.035667031,
+          "round_application_bytes": 78177501,
+          "round_to_last_receipt_ack_sec": 45.376392418,
+          "setup_sec": 25.083309500012547
+        },
+        "signed_paillier": {
+          "client_verify_max_sec": 0.8609022,
+          "publication_fanout_bytes": 75796400,
+          "publication_last_ack_sec": 22.446258834,
+          "publication_send_sec": 0.035297678,
+          "round_application_bytes": 79355140,
+          "round_to_last_receipt_ack_sec": 45.850732489,
+          "setup_sec": 25.09119190002093
+        }
+      }
+    ],
+    "completed_pairs": 10,
+    "max_center_deviation": 2.237793284010081e-16,
+    "max_wgmm_covariance_deviation": 0.0,
+    "max_wgmm_mixture_weight_deviation": 0.0,
+    "slow_cleartext_wgmm_round": {
+      "partition": 1860005,
+      "publication_last_ack_sec": 145.668046968,
+      "round_to_last_receipt_ack_sec": 190.660644711
+    }
+  },
+  "source_sha256": {
+    "frozen_plan": "19de95a59e8cdc5cd082682ee024ab819ed05a58f6dfb5c2964dd18058463a4d",
+    "run_summary": "faeddb94174ca0b7ad3d2fcea8ac3bd6f2d61687e53af00ba71abf49be422aeb"
+  },
+  "topology": {
+    "arbiter_os": "Linux",
+    "controller_os": "Windows",
+    "hosts": 3,
+    "logical_cpus": {
+      "arbiter": 2,
+      "controller_clients": 10,
+      "verifier": 2
+    },
+    "round_clock": "verifier monotonic",
+    "setup_in_round": false,
+    "ssh_overhead_in_application_bytes": false,
+    "transport": "SSH-forwarded TCP",
+    "verifier_arbiter_controller_relay": true,
+    "verifier_os": "Linux"
+  }
+}

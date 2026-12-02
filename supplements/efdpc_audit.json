@@ -1,0 +1,310 @@
+{
+  "condition": "clean only",
+  "counts": {
+    "digits": {
+      "affine_view_matches": 50,
+      "native_q6_nearest_tail_matches": 50,
+      "nonfinite_preencode_supports": 0,
+      "pre_filter_peaks": 5000,
+      "units": 50
+    },
+    "reuters": {
+      "affine_view_matches": 50,
+      "native_q6_nearest_tail_matches": 50,
+      "nonfinite_preencode_supports": 5076,
+      "pre_filter_peaks": 10000,
+      "units": 50
+    },
+    "usps": {
+      "affine_view_matches": 50,
+      "native_q6_nearest_tail_matches": 50,
+      "nonfinite_preencode_supports": 4880,
+      "pre_filter_peaks": 24792,
+      "units": 50
+    }
+  },
+  "initializations_per_partition": 5,
+  "matched_units": 150,
+  "observation": "Reconstructed peak centers before support filtering or server grouping",
+  "partitions_per_dataset": 10,
+  "settings": {
+    "digits": {
+      "eFDPC_minus_kfed_lift": {
+        "ci95": [
+          -0.013986013986013984,
+          -0.013986013986013984
+        ],
+        "mean": -0.013986013986013984,
+        "n_partitions": 10
+      },
+      "eFDPC_minus_wgmm_lift": {
+        "ci95": [
+          -0.440676727261742,
+          -0.27452327273825805
+        ],
+        "mean": -0.35760000000000003,
+        "n_partitions": 10
+      },
+      "eFDPC_minus_wkm_lift": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n_partitions": 10
+      },
+      "matched_q6.mean_distance_auroc": {
+        "ci95": [
+          0.4960815187569284,
+          0.5158790738356641
+        ],
+        "mean": 0.5059802962962963,
+        "n_partitions": 10
+      },
+      "matched_q6.mean_distance_precision_at_1pct": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n_partitions": 10
+      },
+      "matched_q6.random_pair_precision": {
+        "ci95": [
+          0.09090909090909091,
+          0.09090909090909091
+        ],
+        "mean": 0.09090909090909091,
+        "n_partitions": 10
+      },
+      "matched_q6.top_1pct_minus_random": {
+        "ci95": [
+          -0.09090909090909091,
+          -0.09090909090909091
+        ],
+        "mean": -0.09090909090909091,
+        "n_partitions": 10
+      },
+      "native.mean_distance_auroc": {
+        "ci95": [
+          0.49608165775046403,
+          0.5158790138544742
+        ],
+        "mean": 0.5059803358024691,
+        "n_partitions": 10
+      },
+      "native.mean_distance_precision_at_1pct": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n_partitions": 10
+      },
+      "native.random_pair_precision": {
+        "ci95": [
+          0.09090909090909091,
+          0.09090909090909091
+        ],
+        "mean": 0.09090909090909091,
+        "n_partitions": 10
+      },
+      "native.top_1pct_minus_random": {
+        "ci95": [
+          -0.09090909090909091,
+          -0.09090909090909091
+        ],
+        "mean": -0.09090909090909091,
+        "n_partitions": 10
+      }
+    },
+    "reuters": {
+      "eFDPC_minus_kfed_lift": {
+        "ci95": [
+          -0.0010797254544026315,
+          0.007010388872503239
+        ],
+        "mean": 0.002965331709050304,
+        "n_partitions": 10
+      },
+      "eFDPC_minus_wgmm_lift": {
+        "ci95": [
+          -0.7571751669163757,
+          -0.644633878309755
+        ],
+        "mean": -0.7009045226130654,
+        "n_partitions": 10
+      },
+      "eFDPC_minus_wkm_lift": {
+        "ci95": [
+          0.0005638110488465904,
+          0.007476389956178536
+        ],
+        "mean": 0.004020100502512563,
+        "n_partitions": 10
+      },
+      "matched_q6.mean_distance_auroc": {
+        "ci95": [
+          0.5214851547718429,
+          0.5320831581533272
+        ],
+        "mean": 0.526784156462585,
+        "n_partitions": 10
+      },
+      "matched_q6.mean_distance_precision_at_1pct": {
+        "ci95": [
+          0.003894641329009377,
+          0.011984755655915249
+        ],
+        "mean": 0.007939698492462312,
+        "n_partitions": 10
+      },
+      "matched_q6.random_pair_precision": {
+        "ci95": [
+          0.01507537688442211,
+          0.015075376884422113
+        ],
+        "mean": 0.015075376884422112,
+        "n_partitions": 10
+      },
+      "matched_q6.top_1pct_minus_random": {
+        "ci95": [
+          -0.011180735555412734,
+          -0.003090621228506862
+        ],
+        "mean": -0.007135678391959797,
+        "n_partitions": 10
+      },
+      "native.mean_distance_auroc": {
+        "ci95": [
+          0.5214851176319747,
+          0.5320833109394539
+        ],
+        "mean": 0.5267842142857143,
+        "n_partitions": 10
+      },
+      "native.mean_distance_precision_at_1pct": {
+        "ci95": [
+          0.003894641329009377,
+          0.011984755655915249
+        ],
+        "mean": 0.007939698492462312,
+        "n_partitions": 10
+      },
+      "native.random_pair_precision": {
+        "ci95": [
+          0.01507537688442211,
+          0.015075376884422113
+        ],
+        "mean": 0.015075376884422112,
+        "n_partitions": 10
+      },
+      "native.top_1pct_minus_random": {
+        "ci95": [
+          -0.011180735555412734,
+          -0.003090621228506862
+        ],
+        "mean": -0.007135678391959797,
+        "n_partitions": 10
+      }
+    },
+    "usps": {
+      "eFDPC_minus_kfed_lift": {
+        "ci95": [
+          0.06687232333669055,
+          0.09237593533336325
+        ],
+        "mean": 0.0796241293350269,
+        "n_partitions": 10
+      },
+      "eFDPC_minus_wgmm_lift": {
+        "ci95": [
+          -0.9229233105907036,
+          -0.8905664884105297
+        ],
+        "mean": -0.9067448995006167,
+        "n_partitions": 10
+      },
+      "eFDPC_minus_wkm_lift": {
+        "ci95": [
+          0.026837154143623216,
+          0.052619796940249305
+        ],
+        "mean": 0.03972847554193626,
+        "n_partitions": 10
+      },
+      "matched_q6.mean_distance_auroc": {
+        "ci95": [
+          0.633585899687796,
+          0.6574238922058236
+        ],
+        "mean": 0.6455048959468098,
+        "n_partitions": 10
+      },
+      "matched_q6.mean_distance_precision_at_1pct": {
+        "ci95": [
+          0.07710854386185209,
+          0.10944719292854374
+        ],
+        "mean": 0.09327786839519792,
+        "n_partitions": 10
+      },
+      "matched_q6.random_pair_precision": {
+        "ci95": [
+          0.01805194807038179,
+          0.018099751155487932
+        ],
+        "mean": 0.01807584961293486,
+        "n_partitions": 10
+      },
+      "matched_q6.top_1pct_minus_random": {
+        "ci95": [
+          0.05902278676419506,
+          0.09138125080033108
+        ],
+        "mean": 0.07520201878226307,
+        "n_partitions": 10
+      },
+      "native.mean_distance_auroc": {
+        "ci95": [
+          0.6335858965361183,
+          0.6574238919761402
+        ],
+        "mean": 0.6455048942561292,
+        "n_partitions": 10
+      },
+      "native.mean_distance_precision_at_1pct": {
+        "ci95": [
+          0.07710854386185209,
+          0.10944719292854374
+        ],
+        "mean": 0.09327786839519792,
+        "n_partitions": 10
+      },
+      "native.random_pair_precision": {
+        "ci95": [
+          0.01805194807038179,
+          0.018099751155487932
+        ],
+        "mean": 0.01807584961293486,
+        "n_partitions": 10
+      },
+      "native.top_1pct_minus_random": {
+        "ci95": [
+          0.05902278676419506,
+          0.09138125080033108
+        ],
+        "mean": 0.07520201878226307,
+        "n_partitions": 10
+      }
+    }
+  },
+  "source_summary_sha256": "45f0e67db9e39063e055f4ed40418b8f782144506a1c34db17881f8237aeb15f",
+  "upstream": {
+    "author_rounds": 1,
+    "commit": "0c2d97b16ce323f2a763fafb13e46aaf3add7391",
+    "device": "cpu",
+    "shufflers": 3,
+    "upstream": "https://github.com/mihaozbot/eFDPC"
+  }
+}

@@ -1,0 +1,728 @@
+{
+  "digits": [
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 0,
+        "pre_filter_peaks": 500,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5175928888888889,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "native": {
+        "mean_distance_auroc": 0.5175930864197531,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "reference_lifts": {
+        "kfed": -0.07692307692307693,
+        "wgmm": 0.21709090909090908,
+        "wkm": -0.09090909090909091
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 0,
+        "pre_filter_peaks": 500,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.4864183703703704,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "native": {
+        "mean_distance_auroc": 0.48641846913580244,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "reference_lifts": {
+        "kfed": -0.07692307692307693,
+        "wgmm": 0.40509090909090906,
+        "wkm": -0.09090909090909091
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 0,
+        "pre_filter_peaks": 500,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5113515061728395,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "native": {
+        "mean_distance_auroc": 0.5113517037037038,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "reference_lifts": {
+        "kfed": -0.07692307692307693,
+        "wgmm": 0.26509090909090915,
+        "wkm": -0.09090909090909091
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 0,
+        "pre_filter_peaks": 500,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.48276553086419755,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "native": {
+        "mean_distance_auroc": 0.4827661234567901,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "reference_lifts": {
+        "kfed": -0.07692307692307693,
+        "wgmm": 0.40909090909090906,
+        "wkm": -0.09090909090909091
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 0,
+        "pre_filter_peaks": 500,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5017237530864198,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "native": {
+        "mean_distance_auroc": 0.5017237530864198,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "reference_lifts": {
+        "kfed": -0.07692307692307693,
+        "wgmm": 0.21709090909090908,
+        "wkm": -0.09090909090909091
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 0,
+        "pre_filter_peaks": 500,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5174684444444444,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "native": {
+        "mean_distance_auroc": 0.5174684444444444,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "reference_lifts": {
+        "kfed": -0.07692307692307693,
+        "wgmm": 0.4410909090909091,
+        "wkm": -0.09090909090909091
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 0,
+        "pre_filter_peaks": 500,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5208960987654321,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "native": {
+        "mean_distance_auroc": 0.5208956049382716,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "reference_lifts": {
+        "kfed": -0.07692307692307693,
+        "wgmm": 0.2490909090909091,
+        "wkm": -0.09090909090909091
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 0,
+        "pre_filter_peaks": 500,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5081291851851851,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "native": {
+        "mean_distance_auroc": 0.5081293827160493,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "reference_lifts": {
+        "kfed": -0.07692307692307693,
+        "wgmm": 0.22909090909090904,
+        "wkm": -0.09090909090909091
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 0,
+        "pre_filter_peaks": 500,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.49533372839506173,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "native": {
+        "mean_distance_auroc": 0.49533343209876546,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "reference_lifts": {
+        "kfed": -0.07692307692307693,
+        "wgmm": 0.10909090909090907,
+        "wkm": -0.09090909090909091
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 0,
+        "pre_filter_peaks": 500,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5181234567901235,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "native": {
+        "mean_distance_auroc": 0.5181233580246913,
+        "mean_distance_precision_at_1pct": 0.0,
+        "random_pair_precision": 0.09090909090909091
+      },
+      "reference_lifts": {
+        "kfed": -0.07692307692307693,
+        "wgmm": 0.1250909090909091,
+        "wkm": -0.09090909090909091
+      }
+    }
+  ],
+  "reuters": [
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 520,
+        "pre_filter_peaks": 1000,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5416043537414966,
+        "mean_distance_precision_at_1pct": 0.020100502512562814,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "native": {
+        "mean_distance_auroc": 0.5416045238095238,
+        "mean_distance_precision_at_1pct": 0.020100502512562814,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "reference_lifts": {
+        "kfed": -0.010101010101010102,
+        "wgmm": 0.7165829145728644,
+        "wkm": -0.008040201005025125
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 536,
+        "pre_filter_peaks": 1000,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5296642517006803,
+        "mean_distance_precision_at_1pct": 0.009045226130653266,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "native": {
+        "mean_distance_auroc": 0.5296643537414966,
+        "mean_distance_precision_at_1pct": 0.009045226130653266,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "reference_lifts": {
+        "kfed": -0.010101010101010102,
+        "wgmm": 0.6653266331658292,
+        "wkm": -0.01507537688442211
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 520,
+        "pre_filter_peaks": 1000,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5319248299319728,
+        "mean_distance_precision_at_1pct": 0.0020100502512562816,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "native": {
+        "mean_distance_auroc": 0.5319249659863945,
+        "mean_distance_precision_at_1pct": 0.0020100502512562816,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "reference_lifts": {
+        "kfed": -0.010101010101010102,
+        "wgmm": 0.6814070351758794,
+        "wkm": -0.012060301507537688
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 560,
+        "pre_filter_peaks": 1000,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5243765986394557,
+        "mean_distance_precision_at_1pct": 0.01306532663316583,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "native": {
+        "mean_distance_auroc": 0.524376768707483,
+        "mean_distance_precision_at_1pct": 0.01306532663316583,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "reference_lifts": {
+        "kfed": -0.010101010101010102,
+        "wgmm": 0.6160804020100503,
+        "wkm": -0.0070351758793969835
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 528,
+        "pre_filter_peaks": 1000,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5191634353741497,
+        "mean_distance_precision_at_1pct": 0.006030150753768844,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "native": {
+        "mean_distance_auroc": 0.5191633673469388,
+        "mean_distance_precision_at_1pct": 0.006030150753768844,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "reference_lifts": {
+        "kfed": -0.010101010101010102,
+        "wgmm": 0.6532663316582914,
+        "wkm": -0.014070351758793969
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 408,
+        "pre_filter_peaks": 1000,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5312747959183673,
+        "mean_distance_precision_at_1pct": 0.003015075376884422,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "native": {
+        "mean_distance_auroc": 0.5312751020408163,
+        "mean_distance_precision_at_1pct": 0.003015075376884422,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "reference_lifts": {
+        "kfed": -0.010101010101010102,
+        "wgmm": 0.7829145728643215,
+        "wkm": -0.013065326633165827
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 464,
+        "pre_filter_peaks": 1000,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5234377551020408,
+        "mean_distance_precision_at_1pct": 0.0020100502512562816,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "native": {
+        "mean_distance_auroc": 0.5234378571428572,
+        "mean_distance_precision_at_1pct": 0.0020100502512562816,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "reference_lifts": {
+        "kfed": -0.010101010101010102,
+        "wgmm": 0.7497487437185929,
+        "wkm": -0.01507537688442211
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 508,
+        "pre_filter_peaks": 1000,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5162255782312926,
+        "mean_distance_precision_at_1pct": 0.006030150753768844,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "native": {
+        "mean_distance_auroc": 0.5162251700680273,
+        "mean_distance_precision_at_1pct": 0.006030150753768844,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "reference_lifts": {
+        "kfed": -0.010101010101010102,
+        "wgmm": 0.7256281407035177,
+        "wkm": -0.011055276381909547
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 440,
+        "pre_filter_peaks": 1000,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.5287581972789115,
+        "mean_distance_precision_at_1pct": 0.007035175879396985,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "native": {
+        "mean_distance_auroc": 0.528758231292517,
+        "mean_distance_precision_at_1pct": 0.007035175879396985,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "reference_lifts": {
+        "kfed": -0.010101010101010102,
+        "wgmm": 0.7969849246231155,
+        "wkm": -0.01507537688442211
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 592,
+        "pre_filter_peaks": 1000,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.521411768707483,
+        "mean_distance_precision_at_1pct": 0.011055276381909548,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "native": {
+        "mean_distance_auroc": 0.5214118027210884,
+        "mean_distance_precision_at_1pct": 0.011055276381909548,
+        "random_pair_precision": 0.01507537688442211
+      },
+      "reference_lifts": {
+        "kfed": -0.010101010101010102,
+        "wgmm": 0.5497487437185931,
+        "wkm": -0.0010050251256281395
+      }
+    }
+  ],
+  "usps": [
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 480,
+        "pre_filter_peaks": 2463,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.6585468704629236,
+        "mean_distance_precision_at_1pct": 0.07281665397074516,
+        "random_pair_precision": 0.01812285567030221
+      },
+      "native": {
+        "mean_distance_auroc": 0.6585468693156888,
+        "mean_distance_precision_at_1pct": 0.07281665397074516,
+        "random_pair_precision": 0.01812285567030221
+      },
+      "reference_lifts": {
+        "kfed": -0.012060301507537688,
+        "wgmm": 0.9819432094734161,
+        "wkm": 0.04286136375314732
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 490,
+        "pre_filter_peaks": 2478,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.6230950206507844,
+        "mean_distance_precision_at_1pct": 0.09249575854749228,
+        "random_pair_precision": 0.018096994497673616
+      },
+      "native": {
+        "mean_distance_auroc": 0.6230950094304827,
+        "mean_distance_precision_at_1pct": 0.09249575854749228,
+        "random_pair_precision": 0.018096994497673616
+      },
+      "reference_lifts": {
+        "kfed": -0.006030150753768844,
+        "wgmm": 0.981943668315743,
+        "wkm": 0.03148315862494219
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 390,
+        "pre_filter_peaks": 2445,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.6496858475056114,
+        "mean_distance_precision_at_1pct": 0.05079401309051888,
+        "random_pair_precision": 0.018114178062903604
+      },
+      "native": {
+        "mean_distance_auroc": 0.6496858518522507,
+        "mean_distance_precision_at_1pct": 0.05079401309051888,
+        "random_pair_precision": 0.018114178062903604
+      },
+      "reference_lifts": {
+        "kfed": -0.014070351758793969,
+        "wgmm": 0.9819475380835899,
+        "wkm": 0.020425466317249886
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 500,
+        "pre_filter_peaks": 2474,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.6396299049874048,
+        "mean_distance_precision_at_1pct": 0.11454679091816762,
+        "random_pair_precision": 0.018104689492728154
+      },
+      "native": {
+        "mean_distance_auroc": 0.6396298982011765,
+        "mean_distance_precision_at_1pct": 0.11454679091816762,
+        "random_pair_precision": 0.018104689492728154
+      },
+      "reference_lifts": {
+        "kfed": 0.0050251256281407045,
+        "wgmm": 0.9819428403338004,
+        "wkm": 0.046387004778788335
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 420,
+        "pre_filter_peaks": 2497,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.6674603723386482,
+        "mean_distance_precision_at_1pct": 0.10104946675743136,
+        "random_pair_precision": 0.018036072144288578
+      },
+      "native": {
+        "mean_distance_auroc": 0.6674603642867087,
+        "mean_distance_precision_at_1pct": 0.10104946675743136,
+        "random_pair_precision": 0.018036072144288578
+      },
+      "reference_lifts": {
+        "kfed": 0.0050251256281407045,
+        "wgmm": 0.9819470243931524,
+        "wkm": 0.04334213298391655
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 370,
+        "pre_filter_peaks": 2481,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.6415337972667263,
+        "mean_distance_precision_at_1pct": 0.09520599415523986,
+        "random_pair_precision": 0.018082508046765935
+      },
+      "native": {
+        "mean_distance_auroc": 0.6415337972358712,
+        "mean_distance_precision_at_1pct": 0.09520599415523986,
+        "random_pair_precision": 0.018082508046765935
+      },
+      "reference_lifts": {
+        "kfed": -0.008040201005025125,
+        "wgmm": 0.9819426160328484,
+        "wkm": 0.04173956888135244
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 530,
+        "pre_filter_peaks": 2482,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.6657627488338328,
+        "mean_distance_precision_at_1pct": 0.10486689001894486,
+        "random_pair_precision": 0.018074388454605596
+      },
+      "native": {
+        "mean_distance_auroc": 0.6657627570232475,
+        "mean_distance_precision_at_1pct": 0.10486689001894486,
+        "random_pair_precision": 0.018074388454605596
+      },
+      "reference_lifts": {
+        "kfed": -0.005025125628140703,
+        "wgmm": 0.9819497381257284,
+        "wkm": 0.03388700477878835
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 670,
+        "pre_filter_peaks": 2486,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.6567669313455309,
+        "mean_distance_precision_at_1pct": 0.10294598898593096,
+        "random_pair_precision": 0.018048467458080343
+      },
+      "native": {
+        "mean_distance_auroc": 0.6567669306388376,
+        "mean_distance_precision_at_1pct": 0.10294598898593096,
+        "random_pair_precision": 0.018048467458080343
+      },
+      "reference_lifts": {
+        "kfed": 0.0,
+        "wgmm": 0.9819543792017809,
+        "wkm": 0.04318187657366014
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 480,
+        "pre_filter_peaks": 2493,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.6259243669114539,
+        "mean_distance_precision_at_1pct": 0.07106812741882149,
+        "random_pair_precision": 0.01803595519768224
+      },
+      "native": {
+        "mean_distance_auroc": 0.625924363897024,
+        "mean_distance_precision_at_1pct": 0.07106812741882149,
+        "random_pair_precision": 0.01803595519768224
+      },
+      "reference_lifts": {
+        "kfed": -0.008040201005025125,
+        "wgmm": 0.9819464857436688,
+        "wkm": 0.014976748368531943
+      }
+    },
+    {
+      "counts": {
+        "affine_view_matches": 5,
+        "native_q6_nearest_tail_matches": 5,
+        "nonfinite_preencode_supports": 550,
+        "pre_filter_peaks": 2493,
+        "units": 5
+      },
+      "matched_q6": {
+        "mean_distance_auroc": 0.6266430991651821,
+        "mean_distance_precision_at_1pct": 0.1269890000886868,
+        "random_pair_precision": 0.01804238710431833
+      },
+      "native": {
+        "mean_distance_auroc": 0.6266431006800043,
+        "mean_distance_precision_at_1pct": 0.1269890000886868,
+        "random_pair_precision": 0.01804238710431833
+      },
+      "reference_lifts": {
+        "kfed": -0.0010050251256281395,
+        "wgmm": 0.9819516831250693,
+        "wkm": 0.03645110734289092
+      }
+    }
+  ]
+}

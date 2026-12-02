@@ -12,9 +12,12 @@ for variable in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS",
                  "BLIS_NUM_THREADS", "NUMEXPR_NUM_THREADS"):
     os.environ[variable] = "1"
 sys.dont_write_bytecode = True
-PROJECT = Path(__file__).absolute().parents[3]
-sys.path[:0] = [str(PROJECT), str(PROJECT / "drafts/arbiter-view-audit"),
-                str(PROJECT / "drafts/dmkd_ab_20261127/b")]
+PROJECT = Path(os.environ.get("TRISOFIC_WORKSPACE", Path.cwd())).resolve()
+AUDIT_HELPERS = Path(os.environ.get("TRISOFIC_AUDIT_HELPERS", PROJECT / "analysis" / "arbiter_view"))
+LOCAL_TRANSFORM_HELPERS = Path(os.environ.get(
+    "TRISOFIC_LOCAL_TRANSFORM_HELPERS", PROJECT / "analysis" / "local_transform"
+))
+sys.path[:0] = [str(PROJECT), str(AUDIT_HELPERS), str(LOCAL_TRANSFORM_HELPERS)]
 
 import audit_wgmm_mean_sensitivity as prior
 import audit_local_wgmm as table4b
