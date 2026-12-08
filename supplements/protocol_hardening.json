@@ -1,0 +1,425 @@
+{
+  "schema": "trisofic.ifipsec2027.p0p1.protocol_audit.v1",
+  "version": "secure-cosa-verified-hardened-v2",
+  "adversarial_tests": {
+    "test_1_mitm_key_substitution": {
+      "passed": true,
+      "error": "Arbiter Step 1 key offer failed client verification (possible verifier MITM)"
+    },
+    "test_2_tampered_arbiter_result": {
+      "passed": true,
+      "error": "MessageError: Signature authentication failed"
+    },
+    "test_3_range_25_attack": {
+      "passed": true,
+      "details": {
+        "legacy_32": {
+          "verifier_issued_all_receipts": true,
+          "arbiter_aborted": false,
+          "error": null
+        },
+        "hardened_17": {
+          "verifier_issued_all_receipts": true,
+          "arbiter_aborted": true,
+          "error": "Blinded batch cannot be safely decoded"
+        },
+        "hardened_20": {
+          "verifier_issued_all_receipts": true,
+          "arbiter_aborted": true,
+          "error": "Blinded batch cannot be safely decoded"
+        }
+      }
+    },
+    "test_4_malformed_slot_unattributed_dos": {
+      "passed": true,
+      "details": {
+        "range_35": {
+          "legacy_32": {
+            "verifier_issued_all_receipts": true,
+            "arbiter_aborted": true,
+            "error": "Blinded batch cannot be safely decoded"
+          },
+          "hardened_17": {
+            "verifier_issued_all_receipts": true,
+            "arbiter_aborted": true,
+            "error": "Blinded batch cannot be safely decoded"
+          },
+          "hardened_20": {
+            "verifier_issued_all_receipts": true,
+            "arbiter_aborted": true,
+            "error": "Blinded batch cannot be safely decoded"
+          }
+        },
+        "last_slot_carry": {
+          "legacy_32": {
+            "verifier_issued_all_receipts": true,
+            "arbiter_aborted": true,
+            "error": "Blinded batch cannot be safely decoded"
+          },
+          "hardened_17": {
+            "verifier_issued_all_receipts": true,
+            "arbiter_aborted": true,
+            "error": "Blinded batch cannot be safely decoded"
+          },
+          "hardened_20": {
+            "verifier_issued_all_receipts": true,
+            "arbiter_aborted": true,
+            "error": "Blinded batch cannot be safely decoded"
+          }
+        },
+        "interior_slot_wrap": {
+          "legacy_32": {
+            "verifier_issued_all_receipts": true,
+            "arbiter_aborted": false,
+            "error": null
+          },
+          "hardened_17": {
+            "verifier_issued_all_receipts": true,
+            "arbiter_aborted": false,
+            "error": null
+          },
+          "hardened_20": {
+            "verifier_issued_all_receipts": true,
+            "arbiter_aborted": false,
+            "error": null
+          }
+        }
+      }
+    }
+  },
+  "publication_modes": {
+    "dual_full_json": {
+      "pub_mode": "dual_full_json",
+      "n_clients": 50,
+      "ciphertexts": 800,
+      "setup_to_clients_bytes": 342150,
+      "arbiter_key_offer_bytes": 984,
+      "client_to_verifier_bytes": 852289,
+      "receipts_to_clients_bytes": 22500,
+      "verifier_to_arbiter_bytes": 833354,
+      "arbiter_to_verifier_bytes": 1510506,
+      "pre_publication_bytes": 3561783,
+      "publication_frame_single_bytes": 2020167,
+      "publication_to_clients_bytes": 101008350,
+      "total_payload_bytes": 104570133
+    },
+    "dual_upper_f64_b64": {
+      "pub_mode": "dual_upper_f64_b64",
+      "n_clients": 50,
+      "ciphertexts": 800,
+      "setup_to_clients_bytes": 342150,
+      "arbiter_key_offer_bytes": 984,
+      "client_to_verifier_bytes": 852289,
+      "receipts_to_clients_bytes": 22500,
+      "verifier_to_arbiter_bytes": 833354,
+      "arbiter_to_verifier_bytes": 358322,
+      "pre_publication_bytes": 2409599,
+      "publication_frame_single_bytes": 483927,
+      "publication_to_clients_bytes": 24196350,
+      "total_payload_bytes": 26605949
+    },
+    "dual_centers_only": {
+      "pub_mode": "dual_centers_only",
+      "n_clients": 50,
+      "ciphertexts": 800,
+      "setup_to_clients_bytes": 342150,
+      "arbiter_key_offer_bytes": 984,
+      "client_to_verifier_bytes": 852289,
+      "receipts_to_clients_bytes": 22500,
+      "verifier_to_arbiter_bytes": 833354,
+      "arbiter_to_verifier_bytes": 10820,
+      "pre_publication_bytes": 2062097,
+      "publication_frame_single_bytes": 20590,
+      "publication_to_clients_bytes": 1029500,
+      "total_payload_bytes": 3091597
+    },
+    "legacy_double_json": {
+      "pub_mode": "legacy_double_json",
+      "n_clients": 50,
+      "ciphertexts": 800,
+      "setup_to_clients_bytes": 342150,
+      "arbiter_key_offer_bytes": 984,
+      "client_to_verifier_bytes": 852289,
+      "receipts_to_clients_bytes": 22500,
+      "verifier_to_arbiter_bytes": 833354,
+      "arbiter_to_verifier_bytes": 1510506,
+      "pre_publication_bytes": 3561783,
+      "publication_frame_single_bytes": 3530179,
+      "publication_to_clients_bytes": 176508950,
+      "total_payload_bytes": 180070733
+    }
+  },
+  "publication_parity": {
+    "dual_full_json": {
+      "center_max_abs": 1.43982048506075e-16,
+      "covariance_max_abs": 0.0,
+      "weight_max_abs": 0.0
+    },
+    "dual_upper_f64_b64": {
+      "center_max_abs": 1.43982048506075e-16,
+      "covariance_max_abs": 5.421010862427522e-20,
+      "weight_max_abs": 0.0
+    },
+    "dual_centers_only": {
+      "center_max_abs": 1.43982048506075e-16,
+      "covariance_max_abs": null,
+      "weight_max_abs": 0.0
+    },
+    "legacy_double_json": {
+      "center_max_abs": 1.43982048506075e-16,
+      "covariance_max_abs": 0.0,
+      "weight_max_abs": 0.0
+    }
+  },
+  "shift_b_recovery_means": {
+    "reuters_0.05_wkm": {
+      "fit_mean_linf": {},
+      "b_mean_linf": {},
+      "b_mean_rmse": {},
+      "b_minmax_linf": {},
+      "b_minmax_rmse": {},
+      "b_min_linf": {},
+      "b_min_rmse": {}
+    },
+    "reuters_0.05_wgmm": {
+      "fit_mean_linf": {},
+      "b_mean_linf": {},
+      "b_mean_rmse": {},
+      "b_minmax_linf": {},
+      "b_minmax_rmse": {},
+      "b_min_linf": {},
+      "b_min_rmse": {}
+    },
+    "usps_0.05_wkm": {
+      "fit_mean_linf": {},
+      "b_mean_linf": {},
+      "b_mean_rmse": {},
+      "b_minmax_linf": {},
+      "b_minmax_rmse": {},
+      "b_min_linf": {},
+      "b_min_rmse": {}
+    },
+    "usps_0.05_wgmm": {
+      "fit_mean_linf": {},
+      "b_mean_linf": {},
+      "b_mean_rmse": {},
+      "b_minmax_linf": {},
+      "b_minmax_rmse": {},
+      "b_min_linf": {},
+      "b_min_rmse": {}
+    },
+    "digits_0.5_wkm": {
+      "fit_mean_linf": {},
+      "b_mean_linf": {},
+      "b_mean_rmse": {},
+      "b_minmax_linf": {},
+      "b_minmax_rmse": {},
+      "b_min_linf": {},
+      "b_min_rmse": {}
+    },
+    "digits_0.5_wgmm": {
+      "fit_mean_linf": {},
+      "b_mean_linf": {},
+      "b_mean_rmse": {},
+      "b_minmax_linf": {},
+      "b_minmax_rmse": {},
+      "b_min_linf": {},
+      "b_min_rmse": {}
+    },
+    "digits_0.05_wkm": {
+      "fit_mean_linf": {},
+      "b_mean_linf": {},
+      "b_mean_rmse": {},
+      "b_minmax_linf": {},
+      "b_minmax_rmse": {},
+      "b_min_linf": {},
+      "b_min_rmse": {}
+    },
+    "digits_0.05_wgmm": {
+      "fit_mean_linf": {},
+      "b_mean_linf": {},
+      "b_mean_rmse": {},
+      "b_minmax_linf": {},
+      "b_minmax_rmse": {},
+      "b_min_linf": {},
+      "b_min_rmse": {}
+    },
+    "gesture_0.05_wkm": {
+      "fit_mean_linf": {},
+      "b_mean_linf": {},
+      "b_mean_rmse": {},
+      "b_minmax_linf": {},
+      "b_minmax_rmse": {},
+      "b_min_linf": {},
+      "b_min_rmse": {}
+    },
+    "gesture_0.05_wgmm": {
+      "fit_mean_linf": {},
+      "b_mean_linf": {},
+      "b_mean_rmse": {},
+      "b_minmax_linf": {},
+      "b_minmax_rmse": {},
+      "b_min_linf": {},
+      "b_min_rmse": {}
+    },
+    "letter_0.05_wkm": {
+      "fit_mean_linf": {},
+      "b_mean_linf": {},
+      "b_mean_rmse": {},
+      "b_minmax_linf": {},
+      "b_minmax_rmse": {},
+      "b_min_linf": {},
+      "b_min_rmse": {}
+    },
+    "letter_0.05_wgmm": {
+      "fit_mean_linf": {},
+      "b_mean_linf": {},
+      "b_mean_rmse": {},
+      "b_minmax_linf": {},
+      "b_minmax_rmse": {},
+      "b_min_linf": {},
+      "b_min_rmse": {}
+    }
+  },
+  "third_guard_attempt": {
+    "status": "tested_and_rolled_back",
+    "guard_bits": 3,
+    "reason": "A third guard bit still permits interior-slot carry wrap; the v2 two-guard decoder is retained.",
+    "test4_interior_slot_wrap": {
+      "legacy_32": {
+        "verifier_issued_all_receipts": true,
+        "arbiter_aborted": false,
+        "error": null
+      },
+      "hardened_17": {
+        "verifier_issued_all_receipts": true,
+        "arbiter_aborted": false,
+        "error": null
+      },
+      "hardened_20": {
+        "verifier_issued_all_receipts": true,
+        "arbiter_aborted": false,
+        "error": null
+      }
+    },
+    "test1_rejected": true,
+    "test2_rejected": true,
+    "test3_range25_aborted": true,
+    "publication_mb_two_guard": {
+      "dual_full_json": 101.01,
+      "dual_upper_f64_b64": 24.2,
+      "dual_centers_only": 1.03,
+      "legacy_double_json": 176.51
+    },
+    "publication_mb_three_guard_attempt": {
+      "dual_full_json": 100.97,
+      "dual_upper_f64_b64": 24.2,
+      "dual_centers_only": 1.02,
+      "legacy_double_json": 176.45
+    },
+    "source": "results/ifipsec2027_p0p1_revision_20261208/protocol_audit/summary_3guard_attempt.json"
+  },
+  "decode_boundary_controls": {
+    "source": "results/ifipsec2027_p0p1_revision_20261208/robust_controls/summary.json#strategic_forgery.reuters_0.05_wgmm",
+    "reuters_0.05_wgmm": {
+      "slack_2x_inflate": {
+        "ari": {
+          "mean": 0.7403370493707409,
+          "ci95": [
+            0.673893484048779,
+            0.8067806146927027
+          ],
+          "n_valid": 5
+        },
+        "lsr": {
+          "mean": 70.29834254143648,
+          "ci95": [
+            21.480196570906713,
+            119.11648851196625
+          ],
+          "n_valid": 5
+        },
+        "center_shift": {
+          "mean": 0.050959236224613326,
+          "ci95": [
+            -0.01735097979089898,
+            0.11926945224012564
+          ],
+          "n_valid": 5
+        }
+      },
+      "boundary_16": {
+        "ari": {
+          "mean": 0.6839282140777063,
+          "ci95": [
+            0.6602702608317628,
+            0.7075861673236499
+          ],
+          "n_valid": 5
+        },
+        "lsr": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_valid": 5
+        },
+        "center_shift": {
+          "mean": 45.26152288162217,
+          "ci95": [
+            45.24889248931105,
+            45.274153273933294
+          ],
+          "n_valid": 5
+        }
+      },
+      "boundary_31": {
+        "ari": {
+          "mean": 0.6839356554659125,
+          "ci95": [
+            0.6602726629275261,
+            0.707598648004299
+          ],
+          "n_valid": 5
+        },
+        "lsr": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_valid": 5
+        },
+        "center_shift": {
+          "mean": 87.68790561652995,
+          "ci95": [
+            87.67524684600306,
+            87.70056438705683
+          ],
+          "n_valid": 5
+        }
+      }
+    }
+  },
+  "fixed_prior_summary": {
+    "source": "results/ifipsec2027_p0p1_revision_20261208/wgmm_prior_sweep/summary.json#reuters_*_fixed_public_prior_bgm",
+    "reuters": {
+      "alpha_0.05": {
+        "strongest_precision_1pct": 0.02323516306236883,
+        "coverage_1pct": 1.16,
+        "ari": 0.7642
+      },
+      "alpha_0.5": {
+        "strongest_precision_1pct": 0.02571428571428571,
+        "coverage_1pct": 0.08,
+        "ari": 0.6508
+      },
+      "iid": {
+        "strongest_precision_1pct": 0.0,
+        "coverage_1pct": 0.0,
+        "ari": 0.1309
+      }
+    }
+  }
+}

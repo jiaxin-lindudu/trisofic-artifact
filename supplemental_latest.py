@@ -5,6 +5,8 @@ from math import isclose
 from pathlib import Path
 from statistics import mean, stdev
 
+from supplemental_revision_checks import verify_revision_supplements
+
 
 T_DF4_95 = 2.7764451051977987  # Two-sided 95% Student-t critical value, df=4.
 
@@ -279,3 +281,4 @@ def verify_latest_supplements(directory: Path) -> None:
     verify_timing_decomposition(_read(directory, "timing_decomposition.json"))
     verify_prior_ablation_and_confirm(_read(directory, "prior_ablation_and_confirm.json"))
     verify_boundary_closures(_read(directory, "boundary_closures.json"))
+    verify_revision_supplements(directory)
