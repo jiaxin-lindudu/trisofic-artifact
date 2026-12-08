@@ -1,0 +1,589 @@
+{
+  "schema": "trisofic.boundary_closures.v1",
+  "independent_calibration": {
+    "plan_sha256": "1aacda70daa88563ad657c05a9755d9fd8e4f2131c1422ec7ef4a2155a576c52",
+    "calibration_lock_sha256": "1f94d3a8c32c0c567435a4c9b52843846c50d0a4909aa6a4181c867466fb05ab",
+    "by_pair": {
+      "reuters/wkm": {
+        "calibrated_thresholds": {
+          "0.01": 3.5150657511624637,
+          "0.05": 3.4316136231025083,
+          "0.1": 2.5896376814674285,
+          "0.5": -2.9126400382218463
+        },
+        "auc_macro": 0.944,
+        "operating_point_0_05": {
+          "original": {
+            "fp": 5,
+            "fn": 10,
+            "tn": 20,
+            "tp": 15
+          },
+          "calibrated": {
+            "fp": 4,
+            "fn": 20,
+            "tn": 21,
+            "tp": 5
+          },
+          "per_partition": {
+            "2061206201": {
+              "original": {
+                "fp": 0,
+                "fn": 0,
+                "tn": 5,
+                "tp": 5
+              },
+              "calibrated": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              }
+            },
+            "2061206202": {
+              "original": {
+                "fp": 0,
+                "fn": 4,
+                "tn": 5,
+                "tp": 1
+              },
+              "calibrated": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              }
+            },
+            "2061206203": {
+              "original": {
+                "fp": 5,
+                "fn": 0,
+                "tn": 0,
+                "tp": 5
+              },
+              "calibrated": {
+                "fp": 4,
+                "fn": 0,
+                "tn": 1,
+                "tp": 5
+              }
+            },
+            "2061206204": {
+              "original": {
+                "fp": 0,
+                "fn": 4,
+                "tn": 5,
+                "tp": 1
+              },
+              "calibrated": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              }
+            },
+            "2061206205": {
+              "original": {
+                "fp": 0,
+                "fn": 2,
+                "tn": 5,
+                "tp": 3
+              },
+              "calibrated": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              }
+            }
+          },
+          "delta_fp_rate_cal_minus_original": {
+            "mean": -0.04,
+            "ci95": [
+              -0.15105780420791196,
+              0.07105780420791194
+            ],
+            "per_partition": [
+              0.0,
+              0.0,
+              -0.2,
+              0.0,
+              0.0
+            ]
+          },
+          "delta_fn_rate_cal_minus_original": {
+            "mean": 0.4,
+            "ci95": [
+              -0.09666559928150659,
+              0.8966655992815067
+            ],
+            "per_partition": [
+              1.0,
+              0.2,
+              0.0,
+              0.2,
+              0.6
+            ]
+          },
+          "transition_counts": {
+            "honest_recovered": 1,
+            "honest_newly_rejected": 0,
+            "forgeries_newly_detected": 0,
+            "forgeries_newly_missed": 10
+          }
+        },
+        "empirical_max_tp_at_1_fp": 4
+      },
+      "reuters/wgmm": {
+        "calibrated_thresholds": {
+          "0.01": 5.689202643030348,
+          "0.05": 5.497807597240945,
+          "0.1": 4.873827421567946,
+          "0.5": -0.15632506756893466
+        },
+        "auc_macro": 0.952,
+        "operating_point_0_05": {
+          "original": {
+            "fp": 23,
+            "fn": 0,
+            "tn": 2,
+            "tp": 25
+          },
+          "calibrated": {
+            "fp": 6,
+            "fn": 10,
+            "tn": 19,
+            "tp": 15
+          },
+          "per_partition": {
+            "2061206201": {
+              "original": {
+                "fp": 5,
+                "fn": 0,
+                "tn": 0,
+                "tp": 5
+              },
+              "calibrated": {
+                "fp": 5,
+                "fn": 0,
+                "tn": 0,
+                "tp": 5
+              }
+            },
+            "2061206202": {
+              "original": {
+                "fp": 5,
+                "fn": 0,
+                "tn": 0,
+                "tp": 5
+              },
+              "calibrated": {
+                "fp": 0,
+                "fn": 2,
+                "tn": 5,
+                "tp": 3
+              }
+            },
+            "2061206203": {
+              "original": {
+                "fp": 4,
+                "fn": 0,
+                "tn": 1,
+                "tp": 5
+              },
+              "calibrated": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              }
+            },
+            "2061206204": {
+              "original": {
+                "fp": 5,
+                "fn": 0,
+                "tn": 0,
+                "tp": 5
+              },
+              "calibrated": {
+                "fp": 0,
+                "fn": 1,
+                "tn": 5,
+                "tp": 4
+              }
+            },
+            "2061206205": {
+              "original": {
+                "fp": 4,
+                "fn": 0,
+                "tn": 1,
+                "tp": 5
+              },
+              "calibrated": {
+                "fp": 1,
+                "fn": 2,
+                "tn": 4,
+                "tp": 3
+              }
+            }
+          },
+          "delta_fp_rate_cal_minus_original": {
+            "mean": -0.6799999999999999,
+            "ci95": [
+              -1.1949538535858164,
+              -0.16504614641418347
+            ],
+            "per_partition": [
+              0.0,
+              -1.0,
+              -0.8,
+              -1.0,
+              -0.6
+            ]
+          },
+          "delta_fn_rate_cal_minus_original": {
+            "mean": 0.4,
+            "ci95": [
+              -0.06458812707703887,
+              0.8645881270770389
+            ],
+            "per_partition": [
+              0.0,
+              0.4,
+              1.0,
+              0.2,
+              0.4
+            ]
+          },
+          "transition_counts": {
+            "honest_recovered": 17,
+            "honest_newly_rejected": 0,
+            "forgeries_newly_detected": 0,
+            "forgeries_newly_missed": 10
+          }
+        },
+        "empirical_max_tp_at_1_fp": 6
+      },
+      "digits/wkm": {
+        "calibrated_thresholds": {
+          "0.01": 2.522570879048105,
+          "0.05": 2.3371505859561466,
+          "0.1": 2.3165903854564456,
+          "0.5": -0.9561320921562679
+        },
+        "auc_macro": 0.72,
+        "operating_point_0_05": {
+          "original": {
+            "fp": 0,
+            "fn": 23,
+            "tn": 25,
+            "tp": 2
+          },
+          "calibrated": {
+            "fp": 0,
+            "fn": 25,
+            "tn": 25,
+            "tp": 0
+          },
+          "per_partition": {
+            "2061206201": {
+              "original": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              },
+              "calibrated": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              }
+            },
+            "2061206202": {
+              "original": {
+                "fp": 0,
+                "fn": 3,
+                "tn": 5,
+                "tp": 2
+              },
+              "calibrated": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              }
+            },
+            "2061206203": {
+              "original": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              },
+              "calibrated": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              }
+            },
+            "2061206204": {
+              "original": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              },
+              "calibrated": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              }
+            },
+            "2061206205": {
+              "original": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              },
+              "calibrated": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              }
+            }
+          },
+          "delta_fp_rate_cal_minus_original": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "per_partition": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "delta_fn_rate_cal_minus_original": {
+            "mean": 0.08,
+            "ci95": [
+              -0.14211560841582388,
+              0.3021156084158239
+            ],
+            "per_partition": [
+              0.0,
+              0.4,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "transition_counts": {
+            "honest_recovered": 0,
+            "honest_newly_rejected": 0,
+            "forgeries_newly_detected": 0,
+            "forgeries_newly_missed": 2
+          }
+        },
+        "empirical_max_tp_at_1_fp": 4
+      },
+      "digits/wgmm": {
+        "calibrated_thresholds": {
+          "0.01": 3.394098241224781,
+          "0.05": 1.7655691502398327,
+          "0.1": 1.6276723751399815,
+          "0.5": -1.548354778923022
+        },
+        "auc_macro": 0.8320000000000001,
+        "operating_point_0_05": {
+          "original": {
+            "fp": 6,
+            "fn": 15,
+            "tn": 19,
+            "tp": 10
+          },
+          "calibrated": {
+            "fp": 2,
+            "fn": 21,
+            "tn": 23,
+            "tp": 4
+          },
+          "per_partition": {
+            "2061206201": {
+              "original": {
+                "fp": 2,
+                "fn": 1,
+                "tn": 3,
+                "tp": 4
+              },
+              "calibrated": {
+                "fp": 1,
+                "fn": 3,
+                "tn": 4,
+                "tp": 2
+              }
+            },
+            "2061206202": {
+              "original": {
+                "fp": 3,
+                "fn": 1,
+                "tn": 2,
+                "tp": 4
+              },
+              "calibrated": {
+                "fp": 1,
+                "fn": 3,
+                "tn": 4,
+                "tp": 2
+              }
+            },
+            "2061206203": {
+              "original": {
+                "fp": 1,
+                "fn": 4,
+                "tn": 4,
+                "tp": 1
+              },
+              "calibrated": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              }
+            },
+            "2061206204": {
+              "original": {
+                "fp": 0,
+                "fn": 4,
+                "tn": 5,
+                "tp": 1
+              },
+              "calibrated": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              }
+            },
+            "2061206205": {
+              "original": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              },
+              "calibrated": {
+                "fp": 0,
+                "fn": 5,
+                "tn": 5,
+                "tp": 0
+              }
+            }
+          },
+          "delta_fp_rate_cal_minus_original": {
+            "mean": -0.16,
+            "ci95": [
+              -0.36777012673671394,
+              0.047770126736713936
+            ],
+            "per_partition": [
+              -0.2,
+              -0.4,
+              -0.2,
+              0.0,
+              0.0
+            ]
+          },
+          "delta_fn_rate_cal_minus_original": {
+            "mean": 0.24,
+            "ci95": [
+              0.03222987326328605,
+              0.4477701267367139
+            ],
+            "per_partition": [
+              0.4,
+              0.4,
+              0.2,
+              0.2,
+              0.0
+            ]
+          },
+          "transition_counts": {
+            "honest_recovered": 4,
+            "honest_newly_rejected": 0,
+            "forgeries_newly_detected": 0,
+            "forgeries_newly_missed": 6
+          }
+        },
+        "empirical_max_tp_at_1_fp": 4
+      }
+    }
+  },
+  "execution_credential_receipt": {
+    "plan_sha256": "21bf3fa2953a8ad0edf0d42d524bf271464ddf7a0fd356a75b6d1be7395309f0",
+    "reuters_fit_samples": 448,
+    "methods": {
+      "wkm": {
+        "clean": {
+          "native_accepted": true,
+          "credential_accepted": true,
+          "reason": "accepted"
+        },
+        "center": {
+          "native_accepted": true,
+          "credential_accepted": false,
+          "reason": "credential_upload_digest_mismatch"
+        },
+        "weight": {
+          "native_accepted": true,
+          "credential_accepted": false,
+          "reason": "credential_public_mass_mismatch"
+        }
+      },
+      "wgmm": {
+        "clean": {
+          "native_accepted": true,
+          "credential_accepted": true,
+          "reason": "accepted"
+        },
+        "center": {
+          "native_accepted": true,
+          "credential_accepted": false,
+          "reason": "credential_upload_digest_mismatch"
+        },
+        "weight": {
+          "native_accepted": true,
+          "credential_accepted": false,
+          "reason": "credential_public_mass_mismatch"
+        },
+        "variance": {
+          "native_accepted": true,
+          "credential_accepted": false,
+          "reason": "credential_upload_digest_mismatch"
+        }
+      }
+    }
+  },
+  "wgmm_anonymous_flow_closure": {
+    "total_pools": 130,
+    "raw_outside_majority_triggers": 977,
+    "cost_eligible_triggers_above_2pct": 199,
+    "harmful_merges_blocked_tp": 156,
+    "false_vetoes_fv": 43,
+    "blocked_share_pct": 78.39195979899498,
+    "dedup_anonymous_feature_auroc_range": [
+      0.504,
+      0.655
+    ],
+    "reuters_clean_honest_ecat_max_pos_share": 0.9608,
+    "single_client_shifted_max_pos_share": 0.98,
+    "boundary_gap": 0.019
+  }
+}

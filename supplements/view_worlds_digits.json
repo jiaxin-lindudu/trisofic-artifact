@@ -1,0 +1,239 @@
+{
+  "version": "trisofic-view-worlds-1",
+  "config_sha256": "f6a7f71cf4fd00490e8445d3c540becc2b336b77442d4ea99fd3b6065a2a201b",
+  "runner_sha256": "541fbae10dbe3003d89117d4461bd50933750f9bcbcadb5ff53bd9a27a76fd39",
+  "analytic": {
+    "beta": 0.25,
+    "v": 0.015625,
+    "V": 0.0625,
+    "fixed_group_variance_separation": 0.01171875,
+    "one_world_lower_bound": 0.005859375,
+    "q6_grid_exact": true,
+    "sharp_fixed_group_variance_separation_over_reported_domain": 4.0,
+    "upper_endpoint_witness": "At the same mean 1/2, one latent record has constant samples; the other has two equally weighted samples 1/2 +/- 4. The four equal record weights are fixed. The coordinate moments 0 and 16 are exact on q6. This is the public moment domain, not bounded Digits pixels or an attained Digits maximum.",
+    "center_difference_in_variance_only_witness": 0,
+    "scope": "Empirical second moments, one fixed group, one admissible varying record. The analytic target is the genuine ordinary covariance; frozen F is not asserted to return that target. Identical views imply identical predictions for any fixed prediction panel."
+  },
+  "method_results": {
+    "wkm": {
+      "pairs": 25,
+      "distinct_truthful_center_sets": 25,
+      "different_counterfactual_component_counts": 0,
+      "truthful_target_difference": {
+        "matched_mean_center_distance": {
+          "mean": 0.35610414542123875,
+          "paired_partition_means": [
+            0.29730901640560753,
+            0.32430205061795536,
+            0.33570544033446703,
+            0.3916808263917383,
+            0.4315233933564257
+          ],
+          "t95": [
+            0.28855571013144243,
+            0.42365258071103506
+          ],
+          "min_pair": 0.23120254915882285,
+          "max_pair": 0.5458357163118619,
+          "max_abs_pair": 0.5458357163118619
+        },
+        "maximum_matched_center_distance": {
+          "mean": 1.2392488248397302,
+          "paired_partition_means": [
+            0.8841140479156605,
+            0.9912106481239349,
+            0.9108626977073753,
+            1.3485700962988623,
+            2.0614866341528186
+          ],
+          "t95": [
+            0.6235577239669554,
+            1.854939925712505
+          ],
+          "min_pair": 0.48074589061205936,
+          "max_pair": 2.0971255599947853,
+          "max_abs_pair": 2.0971255599947853
+        },
+        "test_ari_delta": {
+          "mean": -0.03718220252288586,
+          "paired_partition_means": [
+            -0.022908947958470028,
+            -0.04339887902446393,
+            -0.02683051599720059,
+            0.005808127655285045,
+            -0.09858079728957977
+          ],
+          "t95": [
+            -0.08514116787268514,
+            0.010776762826913415
+          ],
+          "min_pair": -0.15549477435874393,
+          "max_pair": 0.06397196288804752,
+          "max_abs_pair": 0.15549477435874393
+        },
+        "low_support_recall_delta": {
+          "mean": -0.04228571428571428,
+          "paired_partition_means": [
+            -0.040000000000000036,
+            -0.0514285714285714,
+            -0.03238095238095236,
+            -0.03809523809523814,
+            -0.049523809523809484
+          ],
+          "t95": [
+            -0.052235905318328106,
+            -0.032335523253100455
+          ],
+          "min_pair": -0.2571428571428571,
+          "max_pair": 0.14285714285714302,
+          "max_abs_pair": 0.2571428571428571
+        }
+      },
+      "max_abs_output_difference": {
+        "matched_mean_center_distance": 0.0,
+        "maximum_matched_center_distance": 0.0,
+        "test_ari_delta": 0.0,
+        "low_support_recall_delta": 0.0
+      },
+      "auc_measured": 0.5
+    },
+    "wgmm": {
+      "pairs": 25,
+      "distinct_truthful_center_sets": 25,
+      "different_counterfactual_component_counts": 0,
+      "truthful_target_difference": {
+        "matched_mean_center_distance": {
+          "mean": 0.3291566144267778,
+          "paired_partition_means": [
+            0.28684859358837733,
+            0.3263600573771084,
+            0.3953699252444516,
+            0.25395442592351614,
+            0.38325007000043576
+          ],
+          "t95": [
+            0.25372242760137753,
+            0.40459080125217806
+          ],
+          "min_pair": 0.1507842425194826,
+          "max_pair": 0.5624130518528642,
+          "max_abs_pair": 0.5624130518528642
+        },
+        "maximum_matched_center_distance": {
+          "mean": 1.4367268476924355,
+          "paired_partition_means": [
+            0.9653179970068846,
+            1.4289264205346042,
+            1.6024106301721646,
+            0.9478737220542491,
+            2.2391054686942753
+          ],
+          "t95": [
+            0.7760358425492577,
+            2.0974178528356133
+          ],
+          "min_pair": 0.4166460596290273,
+          "max_pair": 2.7230137158148193,
+          "max_abs_pair": 2.7230137158148193
+        },
+        "test_ari_delta": {
+          "mean": -0.013399983891244851,
+          "paired_partition_means": [
+            5.190279653015662e-05,
+            -0.003550414700524129,
+            0.0016921206973787184,
+            -0.032816405982273956,
+            -0.032377122267335044
+          ],
+          "t95": [
+            -0.03528700299977727,
+            0.008487035217287572
+          ],
+          "min_pair": -0.0965724234056281,
+          "max_pair": 0.08870695663260131,
+          "max_abs_pair": 0.0965724234056281
+        },
+        "low_support_recall_delta": {
+          "mean": -0.01603174603174604,
+          "paired_partition_means": [
+            -0.007619047619047703,
+            0.01523809523809525,
+            -0.03634920634920633,
+            0.009523809523809535,
+            -0.06095238095238094
+          ],
+          "t95": [
+            -0.05594079293150353,
+            0.023877300868011455
+          ],
+          "min_pair": -0.22857142857142843,
+          "max_pair": 0.10476190476190483,
+          "max_abs_pair": 0.22857142857142843
+        }
+      },
+      "max_abs_output_difference": {
+        "matched_mean_center_distance": 0.0,
+        "maximum_matched_center_distance": 0.0,
+        "test_ari_delta": 0.0,
+        "low_support_recall_delta": 0.0
+      },
+      "auc_measured": 0.5
+    }
+  },
+  "archived_wire": [
+    {
+      "case": "reuters-0.05-p1860001-i41-wgmm-clean-f0",
+      "signed_frames": 105,
+      "raw_frame_count": 106,
+      "captured_client_uploads_count_and_digest": [
+        50,
+        "c9b3337fe41b73f499f9dc55fc052358d63eee9c5238b041d9e37bd5e6c76c21"
+      ],
+      "captured_arbiter_batch_count_and_digest": [
+        1,
+        "f6f176fe7fe7c7ee90a474d1c0d1977b792d782dc86a98d10a2a1ee3948e3398"
+      ]
+    },
+    {
+      "case": "reuters-0.05-p1860001-i41-wgmm-mean_shift-f20",
+      "signed_frames": 105,
+      "raw_frame_count": 106,
+      "captured_client_uploads_count_and_digest": [
+        50,
+        "cf13e92ff882f31bd3171a31a8f86c9a0cd536247ef4cb9771363607ba5819ea"
+      ],
+      "captured_arbiter_batch_count_and_digest": [
+        1,
+        "ba6470ad13447c0b343a0b40a19343f6e13009c36cd9db47d5c5f789d5cd59da"
+      ]
+    },
+    {
+      "case": "reuters-0.05-p1860001-i41-wkm-clean-f0",
+      "signed_frames": 105,
+      "raw_frame_count": 106,
+      "captured_client_uploads_count_and_digest": [
+        50,
+        "db73a5c4de105a7e6f605a23be2bf99cf0e06095a8b1de71a3350bd6917d8bba"
+      ],
+      "captured_arbiter_batch_count_and_digest": [
+        1,
+        "6805e200a1b57513f0907453f1862feb2c1301bbbb28816fad7cbbe15050b052"
+      ]
+    },
+    {
+      "case": "reuters-0.05-p1860001-i41-wkm-mean_shift-f20",
+      "signed_frames": 105,
+      "raw_frame_count": 106,
+      "captured_client_uploads_count_and_digest": [
+        50,
+        "8cabf9a0ae63ac7bb2355d7e5d5cdb0f0a9bab1777fbb96d33d83b1dfa489222"
+      ],
+      "captured_arbiter_batch_count_and_digest": [
+        1,
+        "56eb4baf35031323cc28be50076dec69232ac719cfb2b09f8ccb81f2891a8126"
+      ]
+    }
+  ],
+  "new_signed_sessions": 0,
+  "delta_threshold": null
+}

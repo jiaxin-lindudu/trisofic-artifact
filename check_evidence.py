@@ -85,7 +85,7 @@ def client_local():
                 value = mean(mean(case["arms"][arm][metric] for case in g) for g in blocks)
                 expected = summary["by_dataset"][dataset][arm]["metrics"][metric]["mean"]
                 require(isclose(value, expected, abs_tol=1e-12), (dataset, arm, metric, value, expected))
-    print("Table 4B: 8 sets of nine metrics match the archived partition means.")
+    print("Table 5B: 8 sets of nine metrics match the archived partition means.")
 
 
 def wire():

@@ -1,0 +1,2342 @@
+{
+  "schema": "ifipsec2027.e2.disjoint.v1",
+  "valid": true,
+  "plan_sha256": "392ea60c2f7b65dfdb26d5ee98e74d2795d64e5352f6e3a85d9528515f6da2d4",
+  "pool_manifest_sha256": "6d9398f653c59d6f435b7774c9b7b291fa04d118246fc00f4f5459310b883d3b",
+  "e1_sha256": "edd596a3ca2a51b4b840a08fe3083b19bf66f7c2b669321a463ff04d82c52757",
+  "units_file_sha256": {
+    "reuters-wkm.json": "043e7643f855a2ed821ec3f7cf3aa240df5825dd0c4e6d8cfb1da1e778df927b",
+    "reuters-wgmm.json": "3cd0e23088fba6375bb18cb2da2505d667e3b80ec08cb54c8a66f07f3bf472b6",
+    "usps-wkm.json": "eff28d15dfe8b531e38dac9554db0c3130f9c46f035909daf924b3969fa3fb54",
+    "usps-wgmm.json": "4997f0c6887635ac3d8d8bdfa5467fb155c05c68b27e8093926a610824b0bb23",
+    "mnist-wkm.json": "8027618aac00df85075dd633513c0f5750987fdc4995a7ca236ca6026e1c4c85",
+    "mnist-wgmm.json": "e41fb8aa25d55f5b79406a77a8e7841a520ee1eda24436cb0aa95c8f2c4fcfdc",
+    "mnist-kfed.json": "ac63dbc550067279d27a336c17fefd5fc10fd8b4474326d3956e15f6755862b7"
+  },
+  "summarizer_sha256": "9d85280b9f80d322b9261c0888d28596ee17d955fd3b63c431cec2c49d8d4a5d",
+  "counts": {
+    "unit_files": 7,
+    "rows": 4400,
+    "metric_cells": 176,
+    "n_bases": 2,
+    "n_pool_partitions_per_cell": 5,
+    "n_starts_per_partition": 5
+  },
+  "overall_gate": "failed_observed_gate",
+  "paper": {
+    "reuters": {
+      "A": {
+        "n_samples": 5300,
+        "test_pool": "A",
+        "joint_train_pool": "B",
+        "exposure_class": "uneven",
+        "wkm_mean": {
+          "precision": {
+            "mean": 0.008040201005025126,
+            "ci95": [
+              0.003048586941894406,
+              0.013031815068155848
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 0.003015075376884422,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 0.009045226130653266,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 0.010050251256281407,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 0.01306532663316583,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 0.005025125628140704,
+                "n_valid_starts": 5
+              }
+            ]
+          }
+        },
+        "wgmm_mean": {
+          "precision": {
+            "mean": 0.6269346733668342,
+            "ci95": [
+              0.5359899856352609,
+              0.7178793610984074
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 0.6,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 0.6271356783919598,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 0.5226130653266332,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 0.6673366834170854,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 0.7175879396984924,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "chance_precision": {
+            "mean": 0.01507537688442211,
+            "ci95": [
+              0.01507537688442211,
+              0.01507537688442211
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 0.01507537688442211,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 0.01507537688442211,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 0.01507537688442211,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 0.01507537688442211,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 0.01507537688442211,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "true_pair_recall": {
+            "mean": 0.41586666666666666,
+            "ci95": [
+              0.35554002380472305,
+              0.4761933095286103
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 0.398,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 0.416,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 0.3466666666666667,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 0.44266666666666665,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 0.476,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "n_covered_ge1": {
+            "mean": 22.0,
+            "ci95": [
+              18.696146984231536,
+              25.303853015768464
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 20.6,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 22.6,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 18.2,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 23.6,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 25,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "gini_all": {
+            "mean": 0.5830965598650224,
+            "ci95": [
+              0.5227936741205749,
+              0.6433994456094699
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 0.6013502170059294,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 0.5826075285114479,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 0.6524077179161907,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 0.5554666875403114,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 0.5236506483512325,
+                "n_valid_starts": 5
+              }
+            ]
+          }
+        },
+        "wgmm_joint": {
+          "mean": 0.40100502512562813,
+          "ci95": [
+            0.355281663203483,
+            0.4467283870477733
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2860001,
+              "mean": 0.3678391959798995,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860002,
+              "mean": 0.40904522613065325,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860003,
+              "mean": 0.36180904522613067,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860004,
+              "mean": 0.45125628140703516,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860005,
+              "mean": 0.41507537688442214,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "wgmm_mean_minus_chance": {
+          "mean": 0.6118592964824121,
+          "ci95": [
+            0.5209146087508388,
+            0.7028039842139854
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2860001,
+              "mean": 0.5849246231155779,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860002,
+              "mean": 0.6120603015075378,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860003,
+              "mean": 0.507537688442211,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860004,
+              "mean": 0.6522613065326633,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860005,
+              "mean": 0.7025125628140704,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "wgmm_minus_wkm_mean": {
+          "mean": 0.6188944723618091,
+          "ci95": [
+            0.5272037053497763,
+            0.7105852393738418
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2860001,
+              "mean": 0.5969849246231156,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860002,
+              "mean": 0.6180904522613065,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860003,
+              "mean": 0.5125628140703518,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860004,
+              "mean": 0.6542713567839196,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860005,
+              "mean": 0.7125628140703517,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "ref4a_joint": {
+          "mean": 0.47256281407035167,
+          "ci95": [
+            0.432278988610015,
+            0.5128466395306883
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "joint_minus_ref4a": {
+          "mean": -0.07155778894472353,
+          "ci95": [
+            -0.11728115086686872,
+            -0.025834427022578356
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2860001,
+              "mean": -0.10472361809045218,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860002,
+              "mean": -0.0635175879396984,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860003,
+              "mean": -0.11075376884422103,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860004,
+              "mean": -0.02130653266331648,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860005,
+              "mean": -0.057487437185929545,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "gate": {
+          "mean_lift_lower_above_20pp": true,
+          "wgmm_minus_wkm_lower_above_zero": true,
+          "training_free_pair": true,
+          "joint_vs_historical": "pass"
+        }
+      },
+      "B": {
+        "n_samples": 5300,
+        "test_pool": "B",
+        "joint_train_pool": "A",
+        "exposure_class": "uneven",
+        "wkm_mean": {
+          "precision": {
+            "mean": 0.010452261306532663,
+            "ci95": [
+              0.002679114481310099,
+              0.018225408131755227
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 0.01507537688442211,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 0.01407035175879397,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 0.01507537688442211,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 0.007035175879396985,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 0.0010050251256281408,
+                "n_valid_starts": 5
+              }
+            ]
+          }
+        },
+        "wgmm_mean": {
+          "precision": {
+            "mean": 0.5632160804020101,
+            "ci95": [
+              0.4221461211042483,
+              0.7042860396997719
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 0.4814070351758794,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 0.5768844221105528,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 0.4311557788944724,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 0.6030150753768844,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 0.7236180904522613,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "chance_precision": {
+            "mean": 0.01507537688442211,
+            "ci95": [
+              0.01507537688442211,
+              0.01507537688442211
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 0.01507537688442211,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 0.01507537688442211,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 0.01507537688442211,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 0.01507537688442211,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 0.01507537688442211,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "true_pair_recall": {
+            "mean": 0.3736,
+            "ci95": [
+              0.280023593665818,
+              0.46717640633418195
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 0.3193333333333333,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 0.38266666666666665,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 0.28600000000000003,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 0.4,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 0.48,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "n_covered_ge1": {
+            "mean": 20.0,
+            "ci95": [
+              15.155918791648281,
+              24.844081208351717
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 16.4,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 20.4,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 16.2,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 21.4,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 25.6,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "gini_all": {
+            "mean": 0.6251739182373158,
+            "ci95": [
+              0.532060785255405,
+              0.7182870512192266
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 0.6805334220152977,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 0.6156636966636967,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 0.711272825885314,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 0.599331228585977,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 0.5190684180362938,
+                "n_valid_starts": 5
+              }
+            ]
+          }
+        },
+        "wgmm_joint": {
+          "mean": 0.3642211055276382,
+          "ci95": [
+            0.3103830709638907,
+            0.41805914009138573
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2870001,
+              "mean": 0.33869346733668343,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870002,
+              "mean": 0.33969849246231154,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870003,
+              "mean": 0.37386934673366834,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870004,
+              "mean": 0.3326633165829146,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870005,
+              "mean": 0.43618090452261304,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "wgmm_mean_minus_chance": {
+          "mean": 0.5481407035175879,
+          "ci95": [
+            0.40707074421982614,
+            0.6892106628153497
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2870001,
+              "mean": 0.4663316582914573,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870002,
+              "mean": 0.5618090452261307,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870003,
+              "mean": 0.41608040201005025,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870004,
+              "mean": 0.5879396984924623,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870005,
+              "mean": 0.7085427135678393,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "wgmm_minus_wkm_mean": {
+          "mean": 0.5527638190954773,
+          "ci95": [
+            0.40458085942770217,
+            0.7009467787632525
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2870001,
+              "mean": 0.4663316582914573,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870002,
+              "mean": 0.5628140703517588,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870003,
+              "mean": 0.41608040201005025,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870004,
+              "mean": 0.5959798994974874,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870005,
+              "mean": 0.7226130653266332,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "ref4a_joint": {
+          "mean": 0.47256281407035167,
+          "ci95": [
+            0.432278988610015,
+            0.5128466395306883
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "joint_minus_ref4a": {
+          "mean": -0.10834170854271347,
+          "ci95": [
+            -0.162179743106461,
+            -0.05450367397896595
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2870001,
+              "mean": -0.13386934673366824,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870002,
+              "mean": -0.1328643216080401,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870003,
+              "mean": -0.09869346733668333,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870004,
+              "mean": -0.13989949748743707,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870005,
+              "mean": -0.03638190954773861,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "gate": {
+          "mean_lift_lower_above_20pp": true,
+          "wgmm_minus_wkm_lower_above_zero": true,
+          "training_free_pair": true,
+          "joint_vs_historical": "drop_over_10pp"
+        }
+      }
+    },
+    "usps": {
+      "A": {
+        "n_samples": 4649,
+        "test_pool": "A",
+        "joint_train_pool": "B",
+        "exposure_class": "uneven",
+        "wkm_mean": {
+          "precision": {
+            "mean": 0.062371794871794874,
+            "ci95": [
+              0.045662181038445215,
+              0.07908140870514453
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 0.060897435897435896,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 0.055608974358974356,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 0.060897435897435896,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 0.04951923076923077,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 0.08493589743589744,
+                "n_valid_starts": 5
+              }
+            ]
+          }
+        },
+        "wgmm_mean": {
+          "precision": {
+            "mean": 0.9818859180567046,
+            "ci95": [
+              0.9503621735336995,
+              1.0134096625797098
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 0.9940397350993379,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 0.9853211009174312,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 0.9946088976033199,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 0.9372660964007078,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 0.9981937602627258,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "chance_precision": {
+            "mean": 0.018049586808584747,
+            "ci95": [
+              0.018041257809649915,
+              0.01805791580751958
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 0.018042887585928785,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 0.018046418953337154,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 0.01806041727915737,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 0.01805101657962686,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 0.018047193644873574,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "true_pair_recall": {
+            "mean": 0.544189037472518,
+            "ci95": [
+              0.5266777722782158,
+              0.5617003026668203
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 0.5511372674379462,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 0.546228429199628,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 0.5508853087359535,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 0.5193866046865491,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 0.5533075773025135,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "n_covered_ge1": {
+            "mean": 29.4,
+            "ci95": [
+              28.71991261934174,
+              30.080087380658256
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 30,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 29.2,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 29.8,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 28.6,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 29.4,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "gini_all": {
+            "mean": 0.4522394729863128,
+            "ci95": [
+              0.42565562562734155,
+              0.478823320345284
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 0.4338756772684952,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 0.44557975145728973,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 0.45314764952853226,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 0.4883839367381797,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 0.44021034993906694,
+                "n_valid_starts": 5
+              }
+            ]
+          }
+        },
+        "wgmm_joint": {
+          "mean": 0.9192005588516432,
+          "ci95": [
+            0.891866961936533,
+            0.9465341557667534
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2860001,
+              "mean": 0.9318400013661002,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860002,
+              "mean": 0.9209694121422574,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860003,
+              "mean": 0.9454589983182422,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860004,
+              "mean": 0.8874845908599365,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860005,
+              "mean": 0.9102497915716795,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "wgmm_mean_minus_chance": {
+          "mean": 0.9638363312481197,
+          "ci95": [
+            0.9323118846630984,
+            0.995360777833141
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2860001,
+              "mean": 0.9759968475134091,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860002,
+              "mean": 0.967274681964094,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860003,
+              "mean": 0.9765484803241625,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860004,
+              "mean": 0.919215079821081,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860005,
+              "mean": 0.9801465666178522,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "wgmm_minus_wkm_mean": {
+          "mean": 0.9195141231849097,
+          "ci95": [
+            0.8951541570893033,
+            0.943874089280516
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2860001,
+              "mean": 0.933142299201902,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860002,
+              "mean": 0.9297121265584568,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860003,
+              "mean": 0.933711461705884,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860004,
+              "mean": 0.887746865631477,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860005,
+              "mean": 0.9132578628268283,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "ref4a_joint": {
+          "mean": 0.9899562829053579,
+          "ci95": [
+            0.9785339522137474,
+            1.0013786135969682
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "joint_minus_ref4a": {
+          "mean": -0.0707557240537147,
+          "ci95": [
+            -0.09808932096882488,
+            -0.043422127138604535
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2860001,
+              "mean": -0.05811628153925767,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860002,
+              "mean": -0.06898687076310048,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860003,
+              "mean": -0.04449728458711562,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860004,
+              "mean": -0.10247169204542136,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860005,
+              "mean": -0.0797064913336784,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "gate": {
+          "mean_lift_lower_above_20pp": true,
+          "wgmm_minus_wkm_lower_above_zero": true,
+          "training_free_pair": true,
+          "joint_vs_historical": "pass"
+        }
+      },
+      "B": {
+        "n_samples": 4649,
+        "test_pool": "B",
+        "joint_train_pool": "A",
+        "exposure_class": "uneven",
+        "wkm_mean": {
+          "precision": {
+            "mean": 0.06182692307692308,
+            "ci95": [
+              0.051919167570731395,
+              0.07173467858311476
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 0.060737179487179487,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 0.07548076923076923,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 0.05625,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 0.05592948717948718,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 0.060737179487179487,
+                "n_valid_starts": 5
+              }
+            ]
+          }
+        },
+        "wgmm_mean": {
+          "precision": {
+            "mean": 0.9731305312015022,
+            "ci95": [
+              0.9381151996704273,
+              1.008145862732577
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 1.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 1.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 0.9779365760548382,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 0.9435104410226942,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 0.9442056389299787,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "chance_precision": {
+            "mean": 0.018050317834736,
+            "ci95": [
+              0.018043864994278857,
+              0.01805677067519314
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 0.0180483000167898,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 0.018049100823736806,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 0.01805929883626884,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 0.018045815029417992,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 0.01804907446746656,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "true_pair_recall": {
+            "mean": 0.5393416936077791,
+            "ci95": [
+              0.5199259562050924,
+              0.5587574310104657
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 0.5542725630671578,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 0.5543256077043105,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 0.5418141078460206,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 0.5230480108725554,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 0.5232481785488512,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "n_covered_ge1": {
+            "mean": 31.16,
+            "ci95": [
+              27.500144024585882,
+              34.81985597541412
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 35.4,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 32.4,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 30.8,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 27.6,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 29.6,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "gini_all": {
+            "mean": 0.43099013125431707,
+            "ci95": [
+              0.3512049011220076,
+              0.5107753613866266
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 0.3385429936929534,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 0.3931638531816606,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 0.4501780167145047,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 0.48620078569719927,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 0.48686500698526747,
+                "n_valid_starts": 5
+              }
+            ]
+          }
+        },
+        "wgmm_joint": {
+          "mean": 0.945409948941939,
+          "ci95": [
+            0.8934714798029154,
+            0.9973484180809625
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2870001,
+              "mean": 1.0,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870002,
+              "mean": 0.9572496830725972,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870003,
+              "mean": 0.9525671631938609,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870004,
+              "mean": 0.9322797449826785,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870005,
+              "mean": 0.8849531534605583,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "wgmm_mean_minus_chance": {
+          "mean": 0.9550802133667662,
+          "ci95": [
+            0.9200662636241915,
+            0.9900941631093408
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2870001,
+              "mean": 0.9819516999832102,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870002,
+              "mean": 0.9819508991762632,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870003,
+              "mean": 0.9598772772185693,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870004,
+              "mean": 0.9254646259932763,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870005,
+              "mean": 0.926156564462512,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "wgmm_minus_wkm_mean": {
+          "mean": 0.9113036081245791,
+          "ci95": [
+            0.8808781773770465,
+            0.9417290388721117
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2870001,
+              "mean": 0.9392628205128205,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870002,
+              "mean": 0.9245192307692308,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870003,
+              "mean": 0.9216865760548382,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870004,
+              "mean": 0.887580953843207,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870005,
+              "mean": 0.8834684594427992,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "ref4a_joint": {
+          "mean": 0.9899562829053579,
+          "ci95": [
+            0.9785339522137474,
+            1.0013786135969682
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "joint_minus_ref4a": {
+          "mean": -0.044546333963418915,
+          "ci95": [
+            -0.09648480310244245,
+            0.007392135175604629
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2870001,
+              "mean": 0.010043717094642135,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870002,
+              "mean": -0.03270659983276074,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870003,
+              "mean": -0.03738911971149694,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870004,
+              "mean": -0.05767653792267937,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870005,
+              "mean": -0.10500312944479964,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "gate": {
+          "mean_lift_lower_above_20pp": true,
+          "wgmm_minus_wkm_lower_above_zero": true,
+          "training_free_pair": true,
+          "joint_vs_historical": "pass"
+        }
+      }
+    },
+    "mnist": {
+      "A": {
+        "n_samples": 7500,
+        "test_pool": "A",
+        "joint_train_pool": "B",
+        "exposure_class": "broad",
+        "wkm_mean": {
+          "precision": {
+            "mean": 0.03560897435897436,
+            "ci95": [
+              0.028699593543488548,
+              0.04251835517446017
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 0.03173076923076923,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 0.035416666666666666,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 0.03125,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 0.03461538461538461,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 0.04503205128205128,
+                "n_valid_starts": 5
+              }
+            ]
+          }
+        },
+        "wgmm_mean": {
+          "precision": {
+            "mean": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 1.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 1.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 1.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 1.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 1.0,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "chance_precision": {
+            "mean": 0.01805190891717644,
+            "ci95": [
+              0.01804881464493566,
+              0.01805500318941722
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 0.01805003691988627,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 0.018051356270539547,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 0.018051273195741624,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 0.01805061561482196,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 0.018056262584892797,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "true_pair_recall": {
+            "mean": 0.5541825255402157,
+            "ci95": [
+              0.5540092841348927,
+              0.5543557669455388
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 0.554329089090096,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 0.5540713866989259,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 0.5542177310655884,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 0.554289162627408,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 0.5540052582190607,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "n_covered_ge1": {
+            "mean": 35.04,
+            "ci95": [
+              33.675298854254926,
+              36.40470114574507
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 34.6,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 34.6,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 37,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 34.6,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 34.4,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "gini_all": {
+            "mean": 0.3378278734470461,
+            "ci95": [
+              0.3110193125147015,
+              0.36463643437939075
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 0.34175398961632714,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 0.34521499426197977,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 0.2999119904245533,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 0.3498627271953674,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 0.3523956657370029,
+                "n_valid_starts": 5
+              }
+            ]
+          }
+        },
+        "wgmm_joint": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2860001,
+              "mean": 1.0,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860002,
+              "mean": 1.0,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860003,
+              "mean": 1.0,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860004,
+              "mean": 1.0,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860005,
+              "mean": 1.0,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "wgmm_mean_minus_chance": {
+          "mean": 0.9819480910828235,
+          "ci95": [
+            0.9819449968105828,
+            0.9819511853550643
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2860001,
+              "mean": 0.9819499630801137,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860002,
+              "mean": 0.9819486437294604,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860003,
+              "mean": 0.9819487268042584,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860004,
+              "mean": 0.9819493843851781,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860005,
+              "mean": 0.9819437374151072,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "wgmm_minus_wkm_mean": {
+          "mean": 0.9643910256410256,
+          "ci95": [
+            0.9574816448255399,
+            0.9713004064565114
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2860001,
+              "mean": 0.9682692307692308,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860002,
+              "mean": 0.9645833333333333,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860003,
+              "mean": 0.96875,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860004,
+              "mean": 0.9653846153846154,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2860005,
+              "mean": 0.9549679487179488,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "ref4a_joint": null,
+        "joint_minus_ref4a": null,
+        "gate": {
+          "mean_lift_lower_above_20pp": true,
+          "wgmm_minus_wkm_lower_above_zero": true,
+          "training_free_pair": true,
+          "joint_vs_historical": "no_prior_reference"
+        },
+        "kfed_mean": {
+          "precision": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2860001,
+                "mean": 0.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860002,
+                "mean": 0.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860003,
+                "mean": 0.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860004,
+                "mean": 0.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2860005,
+                "mean": 0.0,
+                "n_valid_starts": 5
+              }
+            ]
+          }
+        }
+      },
+      "B": {
+        "n_samples": 7500,
+        "test_pool": "B",
+        "joint_train_pool": "A",
+        "exposure_class": "uneven",
+        "wkm_mean": {
+          "precision": {
+            "mean": 0.037884615384615385,
+            "ci95": [
+              0.02010770361229417,
+              0.0556615271569366
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 0.04230769230769231,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 0.022275641025641026,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 0.05512820512820513,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 0.04583333333333334,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 0.023878205128205127,
+                "n_valid_starts": 5
+              }
+            ]
+          }
+        },
+        "wgmm_mean": {
+          "precision": {
+            "mean": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 1.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 1.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 1.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 1.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 1.0,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "chance_precision": {
+            "mean": 0.018057099281727704,
+            "ci95": [
+              0.018053120022622226,
+              0.01806107854083318
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 0.01806123325046677,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 0.018055866941998996,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 0.01805502973442888,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 0.0180536961957399,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 0.018059670286003974,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "true_pair_recall": {
+            "mean": 0.5540426945955161,
+            "ci95": [
+              0.5540076113801172,
+              0.554077777810915
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 0.5540406937068606,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 0.5540440574450339,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 0.5540003730340244,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 0.5540795633661849,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 0.5540487854254766,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "n_covered_ge1": {
+            "mean": 33.48,
+            "ci95": [
+              31.39785127566923,
+              35.56214872433076
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 33,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 35.8,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 32,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 32,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 34.6,
+                "n_valid_starts": 5
+              }
+            ]
+          },
+          "gini_all": {
+            "mean": 0.37214727628056465,
+            "ci95": [
+              0.33344982283748126,
+              0.41084472972364805
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 0.3809244693344944,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 0.32558022658281255,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 0.4005143227739504,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 0.39674102834547675,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 0.35697633436608917,
+                "n_valid_starts": 5
+              }
+            ]
+          }
+        },
+        "wgmm_joint": {
+          "mean": 0.999271523178808,
+          "ci95": [
+            0.9972489472743592,
+            1.0012940990832566
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2870001,
+              "mean": 1.0,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870002,
+              "mean": 1.0,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870003,
+              "mean": 1.0,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870004,
+              "mean": 0.9963576158940397,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870005,
+              "mean": 1.0,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "wgmm_mean_minus_chance": {
+          "mean": 0.9819429007182723,
+          "ci95": [
+            0.9819389214591668,
+            0.9819468799773777
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2870001,
+              "mean": 0.9819387667495332,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870002,
+              "mean": 0.981944133058001,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870003,
+              "mean": 0.9819449702655711,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870004,
+              "mean": 0.9819463038042601,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870005,
+              "mean": 0.981940329713996,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "wgmm_minus_wkm_mean": {
+          "mean": 0.9621153846153846,
+          "ci95": [
+            0.9443384728430634,
+            0.9798922963877058
+          ],
+          "n_valid_partitions": 5,
+          "n_valid_units": 25,
+          "partition_means": [
+            {
+              "partition_seed": 2870001,
+              "mean": 0.9576923076923077,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870002,
+              "mean": 0.9777243589743589,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870003,
+              "mean": 0.9448717948717948,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870004,
+              "mean": 0.9541666666666666,
+              "n_valid_starts": 5
+            },
+            {
+              "partition_seed": 2870005,
+              "mean": 0.9761217948717948,
+              "n_valid_starts": 5
+            }
+          ]
+        },
+        "ref4a_joint": null,
+        "joint_minus_ref4a": null,
+        "gate": {
+          "mean_lift_lower_above_20pp": true,
+          "wgmm_minus_wkm_lower_above_zero": true,
+          "training_free_pair": true,
+          "joint_vs_historical": "no_prior_reference"
+        },
+        "kfed_mean": {
+          "precision": {
+            "mean": 0.00020100502512562817,
+            "ci95": [
+              -0.0003570743930045828,
+              0.0007590844432558391
+            ],
+            "n_valid_partitions": 5,
+            "n_valid_units": 25,
+            "partition_means": [
+              {
+                "partition_seed": 2870001,
+                "mean": 0.0010050251256281408,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870002,
+                "mean": 0.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870003,
+                "mean": 0.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870004,
+                "mean": 0.0,
+                "n_valid_starts": 5
+              },
+              {
+                "partition_seed": 2870005,
+                "mean": 0.0,
+                "n_valid_starts": 5
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

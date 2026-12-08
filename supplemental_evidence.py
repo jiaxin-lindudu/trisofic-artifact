@@ -7,6 +7,7 @@ from statistics import median
 
 from supplemental_dual_replay import verify_dual_replays
 from supplemental_efdpc import verify_efdpc
+from supplemental_latest import verify_latest_supplements
 from supplemental_partition_stats import verify_partition_summaries
 from supplemental_wan import verify_wan
 
@@ -167,3 +168,4 @@ def verify_supplements(directory: Path, wire_dir: Path) -> None:
     verify_wan(directory)
     verify_efdpc(directory)
     verify_dual_replays(wire_dir, read_record(directory, "dual_signature.json"))
+    verify_latest_supplements(directory)

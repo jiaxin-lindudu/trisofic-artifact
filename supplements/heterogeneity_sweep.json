@@ -1,0 +1,3918 @@
+{
+  "schema": "trisofic.ifipsec2027.step1.linkage_alpha.summary.v1",
+  "regression_max_error_lt_1e12": true,
+  "cells": {
+    "reuters_0.05_kfed": {
+      "dataset": "reuters",
+      "setting": "0.05",
+      "method": "kfed",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 100.0,
+          "ci_lo": 100.0,
+          "ci_hi": 100.0,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 2.0,
+          "ci_lo": 2.0,
+          "ci_hi": 2.0,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.010101010101010102,
+          "ci_lo": 0.010101010101010102,
+          "ci_hi": 0.010101010101010102,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 589712.0007404153,
+          "ci_lo": 546695.104914586,
+          "ci_hi": 632728.8965662447,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 544220.4093736627,
+          "ci_lo": 511598.189417855,
+          "ci_hi": 576842.6293294703,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 1.0830454476984106,
+          "ci_lo": 1.057211379729885,
+          "ci_hi": 1.1088795156669362,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.48776195918367343,
+            "ci_lo": 0.4845451977920822,
+            "ci_hi": 0.49097872057526465,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "gini_all_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "precision_5pct": {
+            "mean": 0.000967741935483871,
+            "ci_lo": -0.0008235129710953541,
+            "ci_hi": 0.002758996842063096,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.0048000000000000004,
+            "ci_lo": -0.004084624336632956,
+            "ci_hi": 0.013684624336632957,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.0048000000000000004,
+            "ci_lo": -0.004084624336632956,
+            "ci_hi": 0.013684624336632957,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "reuters_0.05_wgmm": {
+      "dataset": "reuters",
+      "setting": "0.05",
+      "method": "wgmm",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 200.0,
+          "ci_lo": 200.0,
+          "ci_hi": 200.0,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 4.0,
+          "ci_lo": 4.0,
+          "ci_hi": 4.0,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.01507537688442211,
+          "ci_lo": 0.01507537688442211,
+          "ci_hi": 0.01507537688442211,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 119662.08681389708,
+          "ci_lo": 62197.434104285436,
+          "ci_hi": 177126.73952350873,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 411257.6658135463,
+          "ci_lo": 394115.97212799586,
+          "ci_hi": 428399.3594990967,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 0.28999725007873894,
+          "ci_lo": 0.1482350878635839,
+          "ci_hi": 0.43175941229389403,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.7184545850340138,
+            "ci_lo": 0.6939182915830094,
+            "ci_hi": 0.7429908784850182,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.681608040201005,
+            "ci_lo": 0.6357792189505229,
+            "ci_hi": 0.727436861451487,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.4521333333333334,
+            "ci_lo": 0.4217335485705137,
+            "ci_hi": 0.48253311809615307,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.4888,
+            "ci_lo": 0.4780325463906484,
+            "ci_hi": 0.4995674536093516,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 24.439999999999998,
+            "ci_lo": 23.901627319532416,
+            "ci_hi": 24.97837268046758,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.22197750125091792,
+            "ci_lo": 0.20704911040442514,
+            "ci_hi": 0.2369058920974107,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.5465256227603603,
+            "ci_lo": 0.5174251952937617,
+            "ci_hi": 0.5756260502269589,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.13965829145728642,
+            "ci_lo": 0.13143461675644422,
+            "ci_hi": 0.14788196615812862,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.46319999999999995,
+            "ci_lo": 0.43592481224220664,
+            "ci_hi": 0.49047518775779325,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.5056,
+            "ci_lo": 0.48322247251047146,
+            "ci_hi": 0.5279775274895286,
+            "n_valid": 5
+          }
+        },
+        "weight": {
+          "auroc": {
+            "mean": 0.5048268367346939,
+            "ci_lo": 0.4936089403877876,
+            "ci_hi": 0.5160447330816001,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "gini_all_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "precision_5pct": {
+            "mean": 0.010572864321608042,
+            "ci_lo": 0.003241816168003938,
+            "ci_hi": 0.017903912475212145,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.03506666666666667,
+            "ci_lo": 0.010752023623879732,
+            "ci_hi": 0.05938130970945361,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.12160000000000001,
+            "ci_lo": 0.0423977972132681,
+            "ci_hi": 0.20080220278673194,
+            "n_valid": 5
+          }
+        },
+        "diagonal": {
+          "auroc": {
+            "mean": 0.6591520272108843,
+            "ci_lo": 0.6330000116538539,
+            "ci_hi": 0.6853040427679147,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.34070351758793976,
+            "ci_lo": 0.3173740623209684,
+            "ci_hi": 0.36403297285491115,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.22600000000000003,
+            "ci_lo": 0.21052479467290902,
+            "ci_hi": 0.24147520532709105,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.4888,
+            "ci_lo": 0.4780325463906484,
+            "ci_hi": 0.4995674536093516,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 24.439999999999998,
+            "ci_lo": 23.901627319532416,
+            "ci_hi": 24.97837268046758,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.222090477085462,
+            "ci_lo": 0.2068072897984947,
+            "ci_hi": 0.23737366437242932,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.5459608837651083,
+            "ci_lo": 0.5170254019772428,
+            "ci_hi": 0.5748963655529739,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.11626130653266334,
+            "ci_lo": 0.10196466680444018,
+            "ci_hi": 0.1305579462608865,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.3856,
+            "ci_lo": 0.3381828115680599,
+            "ci_hi": 0.4330171884319401,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.8071999999999999,
+            "ci_lo": 0.7315990770909587,
+            "ci_hi": 0.8828009229090411,
+            "n_valid": 5
+          }
+        },
+        "joint": {
+          "auroc": {
+            "mean": 0.7323567551020409,
+            "ci_lo": 0.708006239474788,
+            "ci_hi": 0.7567072707292938,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.4349748743718592,
+            "ci_lo": 0.40054539955454965,
+            "ci_hi": 0.4694043491891688,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.28853333333333336,
+            "ci_lo": 0.2656951150378514,
+            "ci_hi": 0.3113715516288153,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.4888,
+            "ci_lo": 0.4780325463906484,
+            "ci_hi": 0.4995674536093516,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 24.439999999999998,
+            "ci_lo": 23.901627319532416,
+            "ci_hi": 24.97837268046758,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.33619684245175857,
+            "ci_lo": 0.3130430135231174,
+            "ci_hi": 0.3593506713803997,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.6128081250170486,
+            "ci_lo": 0.5836407598290901,
+            "ci_hi": 0.6419754902050071,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.13993969849246232,
+            "ci_lo": 0.13113618361621615,
+            "ci_hi": 0.1487432133687085,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.4641333333333334,
+            "ci_lo": 0.4349350089937836,
+            "ci_hi": 0.4933316576728832,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.5128,
+            "ci_lo": 0.47103872137023006,
+            "ci_hi": 0.55456127862977,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "reuters_0.05_wkm": {
+      "dataset": "reuters",
+      "setting": "0.05",
+      "method": "wkm",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 200.0,
+          "ci_lo": 200.0,
+          "ci_hi": 200.0,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 4.0,
+          "ci_lo": 4.0,
+          "ci_hi": 4.0,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.01507537688442211,
+          "ci_lo": 0.01507537688442211,
+          "ci_hi": 0.01507537688442211,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 444297.2288917368,
+          "ci_lo": 408894.2508864008,
+          "ci_hi": 479700.20689707284,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 699467.8808321187,
+          "ci_lo": 678786.0468296966,
+          "ci_hi": 720149.7148345407,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 0.6354198547049666,
+          "ci_lo": 0.5862198760348696,
+          "ci_hi": 0.6846198333750637,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.526501081632653,
+            "ci_lo": 0.517976794865639,
+            "ci_hi": 0.535025368399667,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.0038190954773869345,
+            "ci_lo": -0.0006280656896639316,
+            "ci_hi": 0.008266256644437801,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.002533333333333333,
+            "ci_lo": -0.0004166169074770747,
+            "ci_hi": 0.0054832835741437415,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.015200000000000002,
+            "ci_lo": -0.002499701444862449,
+            "ci_hi": 0.032899701444862456,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 0.76,
+            "ci_lo": -0.12498507224312227,
+            "ci_hi": 1.6449850722431223,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 4
+          },
+          "gini_all_1pct": {
+            "mean": 0.975,
+            "ci_lo": 0.9654526610841472,
+            "ci_hi": 0.9845473389158528,
+            "n_valid": 4
+          },
+          "precision_5pct": {
+            "mean": 0.022231155778894472,
+            "ci_lo": 0.018547831619235084,
+            "ci_hi": 0.02591447993855386,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.07373333333333333,
+            "ci_lo": 0.061516974870463016,
+            "ci_hi": 0.08594969179620365,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.32880000000000004,
+            "ci_lo": 0.294677952777631,
+            "ci_hi": 0.3629220472223691,
+            "n_valid": 5
+          }
+        },
+        "weight": {
+          "auroc": {
+            "mean": 0.6210716734693877,
+            "ci_lo": 0.6181794004369046,
+            "ci_hi": 0.6239639465018709,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.030078147709785636,
+            "ci_lo": 0.027404309300055937,
+            "ci_hi": 0.03275198611951534,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.01995183798082447,
+            "ci_lo": 0.018178191835703766,
+            "ci_hi": 0.021725484125945174,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.251101678659662,
+            "ci_lo": 0.22400017065035593,
+            "ci_hi": 0.27820318666896804,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.5845297050593192,
+            "ci_lo": 0.5491732094523016,
+            "ci_hi": 0.6198862006663368,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.030078147709785636,
+            "ci_lo": 0.027404309300055937,
+            "ci_hi": 0.03275198611951534,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.09975918990412236,
+            "ci_lo": 0.09089095917851885,
+            "ci_hi": 0.10862742062972587,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.348,
+            "ci_lo": 0.2832427286116517,
+            "ci_hi": 0.4127572713883483,
+            "n_valid": 5
+          }
+        },
+        "joint": {
+          "auroc": {
+            "mean": 0.5793871700680272,
+            "ci_lo": 0.568840701239545,
+            "ci_hi": 0.5899336388965094,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.026733668341708546,
+            "ci_lo": 0.014424252926199173,
+            "ci_hi": 0.03904308375721792,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.017733333333333334,
+            "ci_lo": 0.00956808777437878,
+            "ci_hi": 0.025898578892287888,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.09599999999999999,
+            "ci_lo": 0.05371044807585423,
+            "ci_hi": 0.13828955192414574,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 4.799999999999999,
+            "ci_lo": 2.6855224037927106,
+            "ci_hi": 6.914477596207288,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.9050317460317461,
+            "ci_lo": 0.7769331149394172,
+            "ci_hi": 1.033130377124075,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.9094342857142858,
+            "ci_lo": 0.8692810881161609,
+            "ci_hi": 0.9495874833124106,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.03003015075376884,
+            "ci_lo": 0.026419415734090495,
+            "ci_hi": 0.033640885773447184,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.0996,
+            "ci_lo": 0.0876243955180668,
+            "ci_hi": 0.11157560448193318,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.36000000000000004,
+            "ci_lo": 0.3261319215717823,
+            "ci_hi": 0.3938680784282178,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "reuters_0.5_kfed": {
+      "dataset": "reuters",
+      "setting": "0.5",
+      "method": "kfed",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 100.0,
+          "ci_lo": 100.0,
+          "ci_hi": 100.0,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 2.0,
+          "ci_lo": 2.0,
+          "ci_hi": 2.0,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.010101010101010102,
+          "ci_lo": 0.010101010101010102,
+          "ci_hi": 0.010101010101010102,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 355477.80253003084,
+          "ci_lo": 326767.37197211414,
+          "ci_hi": 384188.23308794753,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 324110.80133881187,
+          "ci_lo": 299962.8799669739,
+          "ci_hi": 348258.72271064983,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 1.0972504979728654,
+          "ci_lo": 1.0827298551891391,
+          "ci_hi": 1.1117711407565918,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.4172404897959184,
+            "ci_lo": 0.4130780490022609,
+            "ci_hi": 0.42140293058957584,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "gini_all_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "precision_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "reuters_0.5_wgmm": {
+      "dataset": "reuters",
+      "setting": "0.5",
+      "method": "wgmm",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 200.0,
+          "ci_lo": 200.0,
+          "ci_hi": 200.0,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 4.0,
+          "ci_lo": 4.0,
+          "ci_hi": 4.0,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.01507537688442211,
+          "ci_lo": 0.01507537688442211,
+          "ci_hi": 0.01507537688442211,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 148550.85690625044,
+          "ci_lo": 142613.7707464727,
+          "ci_hi": 154487.94306602818,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.9648555714285715,
+            "ci_lo": 0.9410639714799802,
+            "ci_hi": 0.9886471713771627,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.6633333333333333,
+            "ci_lo": 0.6633333333333333,
+            "ci_hi": 0.6633333333333333,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.9495999999999999,
+            "ci_lo": 0.9097737361332109,
+            "ci_hi": 0.9894262638667889,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 47.48,
+            "ci_lo": 45.488686806660546,
+            "ci_hi": 49.47131319333945,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.10491968424095263,
+            "ci_lo": 0.10101091550875156,
+            "ci_hi": 0.1088284529731537,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.045780503549105435,
+            "ci_lo": 0.01096846861760803,
+            "ci_hi": 0.08059253848060284,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.29029145728643213,
+            "ci_lo": 0.2827101995002195,
+            "ci_hi": 0.2978727150726448,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.9627999999999999,
+            "ci_lo": 0.9376554950090612,
+            "ci_hi": 0.9879445049909386,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.9776,
+            "ci_lo": 0.9632912028621196,
+            "ci_hi": 0.9919087971378805,
+            "n_valid": 5
+          }
+        },
+        "weight": {
+          "auroc": {
+            "mean": 0.4751253537414966,
+            "ci_lo": 0.4726854037820466,
+            "ci_hi": 0.47756530370094663,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "gini_all_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "precision_5pct": {
+            "mean": 0.0005628140703517588,
+            "ci_lo": -0.00025358573553552037,
+            "ci_hi": 0.0013792138762390382,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.001866666666666667,
+            "ci_lo": -0.0008410593561928087,
+            "ci_hi": 0.004574392689526143,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.007200000000000001,
+            "ci_lo": -0.002353553552399937,
+            "ci_hi": 0.01675355355239994,
+            "n_valid": 5
+          }
+        },
+        "diagonal": {
+          "auroc": {
+            "mean": 0.5912339387755102,
+            "ci_lo": 0.5840244011308052,
+            "ci_hi": 0.5984434764202152,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.7224120603015075,
+            "ci_lo": 0.6993781816218705,
+            "ci_hi": 0.7454459389811445,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.47919999999999996,
+            "ci_lo": 0.46392086047584075,
+            "ci_hi": 0.4944791395241592,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.976,
+            "ci_lo": 0.9615198339138251,
+            "ci_hi": 0.9904801660861748,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 48.8,
+            "ci_lo": 48.07599169569125,
+            "ci_hi": 49.524008304308744,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.10441615144933813,
+            "ci_lo": 0.10105692605296064,
+            "ci_hi": 0.10777537684571563,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.0412535050869305,
+            "ci_lo": 0.011214506159097588,
+            "ci_hi": 0.07129250401476342,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.1444824120603015,
+            "ci_lo": 0.1398756363243741,
+            "ci_hi": 0.14908918779622887,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.47919999999999996,
+            "ci_lo": 0.46392086047584075,
+            "ci_hi": 0.4944791395241592,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.976,
+            "ci_lo": 0.9615198339138251,
+            "ci_hi": 0.9904801660861748,
+            "n_valid": 5
+          }
+        },
+        "joint": {
+          "auroc": {
+            "mean": 0.9648798231292517,
+            "ci_lo": 0.9411086164253817,
+            "ci_hi": 0.9886510298331217,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.6633333333333333,
+            "ci_lo": 0.6633333333333333,
+            "ci_hi": 0.6633333333333333,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.9704,
+            "ci_lo": 0.9519496918680656,
+            "ci_hi": 0.9888503081319345,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 48.519999999999996,
+            "ci_lo": 47.59748459340327,
+            "ci_hi": 49.44251540659672,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.1507537688442211,
+            "ci_lo": 0.1507537688442211,
+            "ci_hi": 0.1507537688442211,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.2652140703517588,
+            "ci_lo": 0.25675053147643145,
+            "ci_hi": 0.27367760922708617,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.29029145728643213,
+            "ci_lo": 0.2827101995002195,
+            "ci_hi": 0.2978727150726448,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.9627999999999999,
+            "ci_lo": 0.9376554950090612,
+            "ci_hi": 0.9879445049909386,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.9776,
+            "ci_lo": 0.9632912028621196,
+            "ci_hi": 0.9919087971378805,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "reuters_0.5_wkm": {
+      "dataset": "reuters",
+      "setting": "0.5",
+      "method": "wkm",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 200.0,
+          "ci_lo": 200.0,
+          "ci_hi": 200.0,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 4.0,
+          "ci_lo": 4.0,
+          "ci_hi": 4.0,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.01507537688442211,
+          "ci_lo": 0.01507537688442211,
+          "ci_hi": 0.01507537688442211,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 292861.8489371054,
+          "ci_lo": 284719.9366616824,
+          "ci_hi": 301003.7612125284,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 527028.8817964057,
+          "ci_lo": 510677.5793501976,
+          "ci_hi": 543380.1842426137,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 0.5561522895553367,
+          "ci_lo": 0.5378395954014734,
+          "ci_hi": 0.5744649837092,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.4961037346938776,
+            "ci_lo": 0.4938315081503668,
+            "ci_hi": 0.49837596123738837,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "gini_all_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "precision_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          }
+        },
+        "weight": {
+          "auroc": {
+            "mean": 0.4953311224489796,
+            "ci_lo": 0.48640868722178116,
+            "ci_hi": 0.504253557676178,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.01846388909629599,
+            "ci_lo": 0.011401852096561776,
+            "ci_hi": 0.025525926096030202,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.012247713100543007,
+            "ci_lo": 0.0075632285573859785,
+            "ci_hi": 0.016932197643700034,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0056,
+            "ci_lo": -0.007351454277669649,
+            "ci_hi": 0.01855145427766965,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 0.27999999999999997,
+            "ci_lo": -0.3675727138834825,
+            "ci_hi": 0.9275727138834824,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.8217081807081807,
+            "ci_lo": 0.760186061139044,
+            "ci_hi": 0.8832303002773175,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.8814964102564101,
+            "ci_lo": 0.8673845906701331,
+            "ci_hi": 0.8956082298426872,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.017332659695695855,
+            "ci_lo": 0.014807010999968352,
+            "ci_hi": 0.019858308391423357,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.057486654657391244,
+            "ci_lo": 0.04910991981656169,
+            "ci_hi": 0.06586338949822079,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.1496,
+            "ci_lo": 0.12461816469313285,
+            "ci_hi": 0.17458183530686716,
+            "n_valid": 5
+          }
+        },
+        "joint": {
+          "auroc": {
+            "mean": 0.5052512857142857,
+            "ci_lo": 0.5000750072999376,
+            "ci_hi": 0.5104275641286338,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.017085427135678392,
+            "ci_lo": 0.011645941819092578,
+            "ci_hi": 0.022524912452264206,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.011333333333333334,
+            "ci_lo": 0.007725141406664743,
+            "ci_hi": 0.014941525260001925,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0432,
+            "ci_lo": 0.02352050695545835,
+            "ci_hi": 0.06287949304454166,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 2.1599999999999997,
+            "ci_lo": 1.1760253477729172,
+            "ci_hi": 3.143974652227082,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.9955555555555555,
+            "ci_lo": 0.9832157995324542,
+            "ci_hi": 1.0078953115786569,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.9611733333333333,
+            "ci_lo": 0.9442983120431078,
+            "ci_hi": 0.9780483546235589,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.0175678391959799,
+            "ci_lo": 0.014970520556280025,
+            "ci_hi": 0.020165157835679775,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.05826666666666667,
+            "ci_lo": 0.04965222651166208,
+            "ci_hi": 0.06688110682167125,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.23759999999999998,
+            "ci_lo": 0.20809120787275268,
+            "ci_hi": 0.2671087921272473,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "reuters_iid_kfed": {
+      "dataset": "reuters",
+      "setting": "iid",
+      "method": "kfed",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 100.0,
+          "ci_lo": 100.0,
+          "ci_hi": 100.0,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 2.0,
+          "ci_lo": 2.0,
+          "ci_hi": 2.0,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.010101010101010102,
+          "ci_lo": 0.010101010101010102,
+          "ci_hi": 0.010101010101010102,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 329775.1930640708,
+          "ci_lo": 324718.4462523356,
+          "ci_hi": 334831.9398758059,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 258160.9888935658,
+          "ci_lo": 251899.89887545342,
+          "ci_hi": 264422.0789116782,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 1.2800075139160159,
+          "ci_lo": 1.248589282983087,
+          "ci_hi": 1.3114257448489448,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.36259967346938776,
+            "ci_lo": 0.3591057723889052,
+            "ci_hi": 0.36609357454987035,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "gini_all_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "precision_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "reuters_iid_wgmm": {
+      "dataset": "reuters",
+      "setting": "iid",
+      "method": "wgmm",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 200.0,
+          "ci_lo": 200.0,
+          "ci_hi": 200.0,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 4.0,
+          "ci_lo": 4.0,
+          "ci_hi": 4.0,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.01507537688442211,
+          "ci_lo": 0.01507537688442211,
+          "ci_hi": 0.01507537688442211,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 61856.69958002508,
+          "ci_lo": 61254.9926599222,
+          "ci_hi": 62458.40650012796,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.9993419863945577,
+            "ci_lo": 0.9975150477405742,
+            "ci_hi": 1.0011689250485412,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.9999999999999998,
+            "ci_lo": 0.9999999999999998,
+            "ci_hi": 0.9999999999999998,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.6633333333333332,
+            "ci_lo": 0.6633333333333331,
+            "ci_hi": 0.6633333333333333,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.9992000000000001,
+            "ci_lo": 0.9969788439158419,
+            "ci_hi": 1.0014211560841582,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 49.96,
+            "ci_lo": 49.848942195792084,
+            "ci_hi": 50.07105780420792,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.10006779661016948,
+            "ci_lo": 0.0998795630437154,
+            "ci_hi": 0.10025603017662357,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.0006644067796610253,
+            "ci_lo": -0.0011802821715890372,
+            "ci_hi": 0.0025090957309110875,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.30130653266331653,
+            "ci_lo": 0.30074845324518634,
+            "ci_hi": 0.3018646120814467,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.9993333333333334,
+            "ci_lo": 0.9974823699298683,
+            "ci_hi": 1.0011842967367985,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          }
+        },
+        "weight": {
+          "auroc": {
+            "mean": 0.4469723401360544,
+            "ci_lo": 0.4437186660644315,
+            "ci_hi": 0.4502260142076773,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "gini_all_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "precision_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          }
+        },
+        "diagonal": {
+          "auroc": {
+            "mean": 0.5942261156462585,
+            "ci_lo": 0.5936530815960744,
+            "ci_hi": 0.5947991496964425,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.7533668341708543,
+            "ci_lo": 0.7522506753345938,
+            "ci_hi": 0.7544829930071147,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.49973333333333336,
+            "ci_lo": 0.49899294797194726,
+            "ci_hi": 0.5004737186947195,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 50.0,
+            "ci_lo": 50.0,
+            "ci_hi": 50.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.10005405405405406,
+            "ci_lo": 0.09990397594025958,
+            "ci_hi": 0.10020413216784853,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.0005297297297297297,
+            "ci_lo": -0.0009410357854561312,
+            "ci_hi": 0.0020004952449155906,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.15067336683417082,
+            "ci_lo": 0.15045013506691873,
+            "ci_hi": 0.1508965986014229,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.49973333333333336,
+            "ci_lo": 0.49899294797194726,
+            "ci_hi": 0.5004737186947195,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          }
+        },
+        "joint": {
+          "auroc": {
+            "mean": 0.9993419863945577,
+            "ci_lo": 0.9975150477405742,
+            "ci_hi": 1.0011689250485412,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.6633333333333333,
+            "ci_lo": 0.6633333333333333,
+            "ci_hi": 0.6633333333333333,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 50.0,
+            "ci_lo": 50.0,
+            "ci_hi": 50.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.14762789416055747,
+            "ci_lo": 0.14430089200749133,
+            "ci_hi": 0.1509548963136236,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.14609045226130654,
+            "ci_lo": 0.13088583481927002,
+            "ci_hi": 0.16129506970334306,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.30130653266331653,
+            "ci_lo": 0.30074845324518634,
+            "ci_hi": 0.3018646120814467,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.9993333333333334,
+            "ci_lo": 0.9974823699298683,
+            "ci_hi": 1.0011842967367985,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "reuters_iid_wkm": {
+      "dataset": "reuters",
+      "setting": "iid",
+      "method": "wkm",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 200.0,
+          "ci_lo": 200.0,
+          "ci_hi": 200.0,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 4.0,
+          "ci_lo": 4.0,
+          "ci_hi": 4.0,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.01507537688442211,
+          "ci_lo": 0.01507537688442211,
+          "ci_hi": 0.01507537688442211,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 248630.01574616917,
+          "ci_lo": 241396.91570746648,
+          "ci_hi": 255863.11578487186,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 478633.83703393035,
+          "ci_lo": 464751.943359371,
+          "ci_hi": 492515.7307084897,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 0.5204915789270946,
+          "ci_lo": 0.5063264558743794,
+          "ci_hi": 0.5346567019798099,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.4658603537414966,
+            "ci_lo": 0.46344153751565914,
+            "ci_hi": 0.46827916996733404,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "gini_all_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "precision_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          }
+        },
+        "weight": {
+          "auroc": {
+            "mean": 0.4465042210884354,
+            "ci_lo": 0.44270271870921457,
+            "ci_hi": 0.45030572346765624,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.011392138058917622,
+            "ci_lo": 0.010220490077132284,
+            "ci_hi": 0.01256378604070296,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.007556784912415357,
+            "ci_lo": 0.006779591751164418,
+            "ci_hi": 0.008333978073666298,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0008,
+            "ci_lo": -0.0014211560841582392,
+            "ci_hi": 0.003021156084158239,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 0.04,
+            "ci_lo": -0.07105780420791194,
+            "ci_hi": 0.15105780420791196,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.9225595238095238,
+            "ci_lo": 0.9008091717846269,
+            "ci_hi": 0.9443098758344206,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.9074500000000001,
+            "ci_lo": 0.8921915458263856,
+            "ci_hi": 0.9227084541736146,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.01159350570257095,
+            "ci_lo": 0.010604251402696397,
+            "ci_hi": 0.012582760002445502,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.03845179391352699,
+            "ci_lo": 0.035170767152276385,
+            "ci_hi": 0.04173282067477759,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.1096,
+            "ci_lo": 0.09816589923605189,
+            "ci_hi": 0.12103410076394812,
+            "n_valid": 5
+          }
+        },
+        "joint": {
+          "auroc": {
+            "mean": 0.5652879727891157,
+            "ci_lo": 0.5624676892469627,
+            "ci_hi": 0.5681082563312687,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.04120603015075377,
+            "ci_lo": 0.03591162392109496,
+            "ci_hi": 0.046500436380412576,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.027333333333333338,
+            "ci_lo": 0.023821377200993005,
+            "ci_hi": 0.03084528946567367,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.12400000000000003,
+            "ci_lo": 0.10178843915841763,
+            "ci_hi": 0.14621156084158243,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 6.2,
+            "ci_lo": 5.08942195792088,
+            "ci_hi": 7.31057804207912,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.8551645021645022,
+            "ci_lo": 0.7530076415027152,
+            "ci_hi": 0.9573213628262893,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.8941040115440115,
+            "ci_lo": 0.8749075908128155,
+            "ci_hi": 0.9133004322752075,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.02850251256281407,
+            "ci_lo": 0.026929956065479873,
+            "ci_hi": 0.030075069060148268,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.09453333333333333,
+            "ci_lo": 0.0893176876171749,
+            "ci_hi": 0.09974897904949176,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.35760000000000003,
+            "ci_lo": 0.33881842109835253,
+            "ci_hi": 0.37638157890164753,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "usps_0.05_kfed": {
+      "dataset": "usps",
+      "setting": "0.05",
+      "method": "kfed",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 200.0,
+          "ci_lo": 200.0,
+          "ci_hi": 200.0,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 4.0,
+          "ci_lo": 4.0,
+          "ci_hi": 4.0,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.01507537688442211,
+          "ci_lo": 0.01507537688442211,
+          "ci_hi": 0.01507537688442211,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 2660245.057877873,
+          "ci_lo": 2600678.649826149,
+          "ci_hi": 2719811.465929597,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 4588726.241084384,
+          "ci_lo": 4518761.366826909,
+          "ci_hi": 4658691.115341859,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 0.5798123073433488,
+          "ci_lo": 0.5627502100685478,
+          "ci_hi": 0.5968744046181498,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.6627437074829933,
+            "ci_lo": 0.6323323613753576,
+            "ci_hi": 0.6931550535906289,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.010653266331658293,
+            "ci_lo": -0.0006676329303720082,
+            "ci_hi": 0.021974165593688595,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.0070666666666666655,
+            "ci_lo": -0.0004428631771467677,
+            "ci_hi": 0.014576196510480099,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.033600000000000005,
+            "ci_lo": 0.002266737551151185,
+            "ci_hi": 0.06493326244884882,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 1.6799999999999997,
+            "ci_lo": 0.11333687755755895,
+            "ci_hi": 3.2466631224424405,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.9653066666666665,
+            "ci_lo": 0.9474104635329045,
+            "ci_hi": 0.9832028698004286,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.02456281407035176,
+            "ci_lo": 0.01638471286917953,
+            "ci_hi": 0.03274091527152399,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.08146666666666666,
+            "ci_lo": 0.05434263101611208,
+            "ci_hi": 0.10859070231722123,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.31840000000000007,
+            "ci_lo": 0.24237608605674607,
+            "ci_hi": 0.39442391394325405,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "usps_0.05_wgmm": {
+      "dataset": "usps",
+      "setting": "0.05",
+      "method": "wgmm",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 488.44000000000005,
+          "ci_lo": 486.1545286058962,
+          "ci_hi": 490.7254713941039,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 9.768799999999999,
+          "ci_lo": 9.723090572117922,
+          "ci_hi": 9.814509427882076,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.018055143880059625,
+          "ci_lo": 0.018052361883789923,
+          "ci_hi": 0.018057925876329328,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 3375780.004164229,
+          "ci_lo": 3263311.831016428,
+          "ci_hi": 3488248.1773120305,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.8959091957873155,
+            "ci_lo": 0.8823564454437257,
+            "ci_hi": 0.9094619461309054,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.554059205003618,
+            "ci_lo": 0.5538897183225369,
+            "ci_hi": 0.5542286916846992,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.6992,
+            "ci_lo": 0.6638354562057707,
+            "ci_hi": 0.7345645437942294,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 34.96,
+            "ci_lo": 33.19177281028853,
+            "ci_hi": 36.72822718971147,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.1583725569397958,
+            "ci_lo": 0.15242542578297988,
+            "ci_hi": 0.1643196880966117,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.3543305795185702,
+            "ci_lo": 0.32684642056968977,
+            "ci_hi": 0.3818147384674507,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.25372835957503737,
+            "ci_lo": 0.24382031850012392,
+            "ci_hi": 0.2636364006499508,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.7027002136029019,
+            "ci_lo": 0.6752787205866532,
+            "ci_hi": 0.7301217066191507,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.8343999999999999,
+            "ci_lo": 0.8002418256661646,
+            "ci_hi": 0.8685581743338352,
+            "n_valid": 5
+          }
+        },
+        "weight": {
+          "auroc": {
+            "mean": 0.5636659597011318,
+            "ci_lo": 0.5581561115095476,
+            "ci_hi": 0.5691758078927159,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.014339379632717541,
+            "ci_lo": 0.009341226689409982,
+            "ci_hi": 0.0193375325760251,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.007944825821238385,
+            "ci_lo": 0.005177933545552676,
+            "ci_hi": 0.010711718096924096,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.2496,
+            "ci_lo": 0.21654280927592628,
+            "ci_hi": 0.2826571907240737,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 12.48,
+            "ci_lo": 10.827140463796315,
+            "ci_hi": 14.132859536203686,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.4915938443304867,
+            "ci_lo": 0.40175884453605154,
+            "ci_hi": 0.5814288441249219,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.7745866484656636,
+            "ci_lo": 0.7429079433957335,
+            "ci_hi": 0.8062653535355937,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.0246756657215078,
+            "ci_lo": 0.02290369877832287,
+            "ci_hi": 0.02644763266469273,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.06833929594646648,
+            "ci_lo": 0.06343771605155889,
+            "ci_hi": 0.07324087584137408,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.5104,
+            "ci_lo": 0.49034799138388513,
+            "ci_hi": 0.5304520086161147,
+            "n_valid": 5
+          }
+        },
+        "diagonal": {
+          "auroc": {
+            "mean": 0.7301978384100529,
+            "ci_lo": 0.7178878845117336,
+            "ci_hi": 0.7425077923083723,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.961164429244573,
+            "ci_lo": 0.9333411495177016,
+            "ci_hi": 0.9889877089714444,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.5325386445841038,
+            "ci_lo": 0.5171609825666988,
+            "ci_hi": 0.5479163066015088,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.7272000000000001,
+            "ci_lo": 0.6828602499042679,
+            "ci_hi": 0.7715397500957323,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 36.36,
+            "ci_lo": 34.1430124952134,
+            "ci_hi": 38.5769875047866,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.15662726043240588,
+            "ci_lo": 0.15182147530326795,
+            "ci_hi": 0.1614330455615438,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.3470481034743096,
+            "ci_lo": 0.3224265749974677,
+            "ci_hi": 0.3716696319511515,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.20386148302508572,
+            "ci_lo": 0.1941819639195151,
+            "ci_hi": 0.21354100213065635,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.5645937122937943,
+            "ci_lo": 0.5378151896404353,
+            "ci_hi": 0.5913722349471533,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.8376000000000001,
+            "ci_lo": 0.7822267971068583,
+            "ci_hi": 0.892973202893142,
+            "n_valid": 5
+          }
+        },
+        "joint": {
+          "auroc": {
+            "mean": 0.8975931137254856,
+            "ci_lo": 0.8841636354518081,
+            "ci_hi": 0.911022591999163,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.9884906825204467,
+            "ci_lo": 0.9688681996583525,
+            "ci_hi": 1.008113165382541,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.5476810130985215,
+            "ci_lo": 0.5367895237240796,
+            "ci_hi": 0.5585725024729633,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.6992,
+            "ci_lo": 0.6638354562057707,
+            "ci_hi": 0.7345645437942294,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 34.96,
+            "ci_lo": 33.19177281028853,
+            "ci_hi": 36.72822718971147,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.17304541923044178,
+            "ci_lo": 0.15687371992555565,
+            "ci_hi": 0.1892171185353279,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.3623381327726416,
+            "ci_lo": 0.329286768043274,
+            "ci_hi": 0.3953894975020092,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.25385508773891974,
+            "ci_lo": 0.2441878521284507,
+            "ci_hi": 0.26352232334938874,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.7030512430276169,
+            "ci_lo": 0.6762978956250085,
+            "ci_hi": 0.7298045904302253,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.8375999999999999,
+            "ci_lo": 0.8056817474896433,
+            "ci_hi": 0.8695182525103565,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "usps_0.05_wkm": {
+      "dataset": "usps",
+      "setting": "0.05",
+      "method": "wkm",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 500.0,
+          "ci_lo": 500.0,
+          "ci_hi": 500.0,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 10.0,
+          "ci_lo": 10.0,
+          "ci_hi": 10.0,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.018036072144288578,
+          "ci_lo": 0.018036072144288578,
+          "ci_hi": 0.018036072144288578,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 2179965.06571344,
+          "ci_lo": 2084635.0978083517,
+          "ci_hi": 2275295.0336185284,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 5216194.648132896,
+          "ci_lo": 5197726.522937426,
+          "ci_hi": 5234662.773328366,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 0.41796571317702413,
+          "ci_lo": 0.3986973465140294,
+          "ci_hi": 0.4372340798400189,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.6743335547936509,
+            "ci_lo": 0.6529217630840478,
+            "ci_hi": 0.6957453465032539,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.05493589743589744,
+            "ci_lo": 0.0415081950411931,
+            "ci_hi": 0.06836359983060178,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.030471111111111115,
+            "ci_lo": 0.02302321218284844,
+            "ci_hi": 0.03791901003937379,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.2584,
+            "ci_lo": 0.15382859431372675,
+            "ci_hi": 0.3629714056862733,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 12.919999999999998,
+            "ci_lo": 7.691429715686336,
+            "ci_hi": 18.14857028431366,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.8036637781097917,
+            "ci_lo": 0.7532364064514031,
+            "ci_hi": 0.8540911497681803,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.8755993013039818,
+            "ci_lo": 0.8509301234663672,
+            "ci_hi": 0.9002684791415964,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.0665084963129208,
+            "ci_lo": 0.05961057990334512,
+            "ci_hi": 0.07340641272249648,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.18439111111111112,
+            "ci_lo": 0.16526702108314084,
+            "ci_hi": 0.2035152011390814,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.932,
+            "ci_lo": 0.9087043184576787,
+            "ci_hi": 0.9552956815423214,
+            "n_valid": 5
+          }
+        },
+        "weight": {
+          "auroc": {
+            "mean": 0.6817440164716554,
+            "ci_lo": 0.6683512954529673,
+            "ci_hi": 0.6951367374903434,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.05320196581534413,
+            "ci_lo": 0.04953732190176213,
+            "ci_hi": 0.056866609728926126,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.029509357038910878,
+            "ci_lo": 0.027476701214844065,
+            "ci_hi": 0.03154201286297769,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.2816,
+            "ci_lo": 0.25978060347320214,
+            "ci_hi": 0.3034193965267979,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 14.079999999999998,
+            "ci_lo": 12.989030173660105,
+            "ci_hi": 15.170969826339892,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.46797990310157295,
+            "ci_lo": 0.4038217998406689,
+            "ci_hi": 0.532138006362477,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.6879464112875412,
+            "ci_lo": 0.6767144564529595,
+            "ci_hi": 0.6991783661221229,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.05320196581534413,
+            "ci_lo": 0.04953732190176213,
+            "ci_hi": 0.056866609728926126,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.1474994945582741,
+            "ci_lo": 0.13733947289919657,
+            "ci_hi": 0.15765951621735164,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.6304000000000001,
+            "ci_lo": 0.5998641523420996,
+            "ci_hi": 0.6609358476579006,
+            "n_valid": 5
+          }
+        },
+        "joint": {
+          "auroc": {
+            "mean": 0.7453101746213151,
+            "ci_lo": 0.7203410499504421,
+            "ci_hi": 0.7702792992921881,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.1042948717948718,
+            "ci_lo": 0.07654511345807632,
+            "ci_hi": 0.13204463013166728,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.057848888888888894,
+            "ci_lo": 0.042457022931413,
+            "ci_hi": 0.07324075484636479,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.616,
+            "ci_lo": 0.34299199609618913,
+            "ci_hi": 0.8890080039038109,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 30.8,
+            "ci_lo": 17.14959980480946,
+            "ci_hi": 44.45040019519054,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.5630063823244835,
+            "ci_lo": 0.3491423308526311,
+            "ci_hi": 0.7768704337963359,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.6907781481289001,
+            "ci_lo": 0.5136877753760473,
+            "ci_hi": 0.867868520881753,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.08564924655338249,
+            "ci_lo": 0.07650598420472479,
+            "ci_hi": 0.09479250890204019,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.23745777777777777,
+            "ci_lo": 0.21210859087514367,
+            "ci_hi": 0.26280696468041187,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.9904,
+            "ci_lo": 0.9801009229282837,
+            "ci_hi": 1.0006990770717163,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "usps_0.5_kfed": {
+      "dataset": "usps",
+      "setting": "0.5",
+      "method": "kfed",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 200.0,
+          "ci_lo": 200.0,
+          "ci_hi": 200.0,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 4.0,
+          "ci_lo": 4.0,
+          "ci_hi": 4.0,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.01507537688442211,
+          "ci_lo": 0.01507537688442211,
+          "ci_hi": 0.01507537688442211,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 3002439.452159685,
+          "ci_lo": 2965309.145845829,
+          "ci_hi": 3039569.758473541,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 3835692.1816597967,
+          "ci_lo": 3799425.6783069726,
+          "ci_hi": 3871958.685012621,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 0.7828423950423647,
+          "ci_lo": 0.7669813746987921,
+          "ci_hi": 0.7987034153859374,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.4538033537414966,
+            "ci_lo": 0.44661828480438015,
+            "ci_hi": 0.46098842267861306,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "gini_all_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "precision_5pct": {
+            "mean": 0.000964824120603015,
+            "ci_lo": -0.0003722391299722087,
+            "ci_hi": 0.0023018873711782386,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.0032,
+            "ci_lo": -0.0012345931144078256,
+            "ci_hi": 0.0076345931144078255,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.0128,
+            "ci_lo": -0.0059157938347192355,
+            "ci_hi": 0.03151579383471924,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "usps_0.5_wgmm": {
+      "dataset": "usps",
+      "setting": "0.5",
+      "method": "wgmm",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 486.64,
+          "ci_lo": 484.8717728102885,
+          "ci_hi": 488.40822718971145,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 9.732800000000001,
+          "ci_lo": 9.697435456205774,
+          "ci_hi": 9.768164543794228,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.018051091277499157,
+          "ci_lo": 0.01804527693232822,
+          "ci_hi": 0.018056905622670094,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 1686316.592996406,
+          "ci_lo": 1626278.423928626,
+          "ci_hi": 1746354.7620641857,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.9512068343524707,
+            "ci_lo": 0.9331310079043049,
+            "ci_hi": 0.9692826608006364,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.5542941954175744,
+            "ci_lo": 0.554055735868474,
+            "ci_hi": 0.5545326549666748,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.9975999999999999,
+            "ci_lo": 0.9909365317475252,
+            "ci_hi": 1.0042634682524747,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 49.88,
+            "ci_lo": 49.546826587376266,
+            "ci_hi": 50.21317341262374,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.11918955973009693,
+            "ci_lo": 0.11449508149897253,
+            "ci_hi": 0.12388403796122133,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.11184733395270094,
+            "ci_lo": 0.09430189483077744,
+            "ci_hi": 0.12939277307462443,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.33805302290353306,
+            "ci_lo": 0.3298461613333292,
+            "ci_hi": 0.3462598844737369,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.9364753563676059,
+            "ci_lo": 0.9134920183855477,
+            "ci_hi": 0.9594586943496641,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.9975999999999999,
+            "ci_lo": 0.9909365317475252,
+            "ci_hi": 1.0042634682524747,
+            "n_valid": 5
+          }
+        },
+        "weight": {
+          "auroc": {
+            "mean": 0.5239245075903441,
+            "ci_lo": 0.5174871311726984,
+            "ci_hi": 0.5303618840079899,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.008621014415176211,
+            "ci_lo": 0.005402265760672743,
+            "ci_hi": 0.011839763069679678,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.004778666820634896,
+            "ci_lo": 0.002994827815300271,
+            "ci_hi": 0.006562505825969521,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.1992,
+            "ci_lo": 0.12762154358554806,
+            "ci_hi": 0.2707784564144519,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 9.959999999999999,
+            "ci_lo": 6.381077179277401,
+            "ci_hi": 13.538922820722597,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.5116773789935555,
+            "ci_lo": 0.3604184110931258,
+            "ci_hi": 0.6629363468939852,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.7805737394957983,
+            "ci_lo": 0.7234108972470054,
+            "ci_hi": 0.8377365817445913,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.01857769178618715,
+            "ci_lo": 0.017477945979954876,
+            "ci_hi": 0.019677437592419425,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.05146401861756807,
+            "ci_lo": 0.0484263846943235,
+            "ci_hi": 0.05450165254081265,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.5664,
+            "ci_lo": 0.5322418256661647,
+            "ci_hi": 0.6005581743338353,
+            "n_valid": 5
+          }
+        },
+        "diagonal": {
+          "auroc": {
+            "mean": 0.7761879726943655,
+            "ci_lo": 0.7632609110698606,
+            "ci_hi": 0.7891150343188703,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.5542941954175744,
+            "ci_lo": 0.554055735868474,
+            "ci_hi": 0.5545326549666748,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.9975999999999999,
+            "ci_lo": 0.9909365317475252,
+            "ci_hi": 1.0042634682524747,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 49.88,
+            "ci_lo": 49.546826587376266,
+            "ci_hi": 50.21317341262374,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.11423746155152673,
+            "ci_lo": 0.11172669803155483,
+            "ci_hi": 0.11674822507149862,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.08342827188185258,
+            "ci_lo": 0.07351472556387845,
+            "ci_hi": 0.0933418181998267,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.2669270833228955,
+            "ci_lo": 0.2599092581230626,
+            "ci_hi": 0.2739449085227284,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.7394424444301395,
+            "ci_lo": 0.7198045662338359,
+            "ci_hi": 0.7590803226264431,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.9975999999999999,
+            "ci_lo": 0.9909365317475252,
+            "ci_hi": 1.0042634682524747,
+            "n_valid": 5
+          }
+        },
+        "joint": {
+          "auroc": {
+            "mean": 0.9512028771351859,
+            "ci_lo": 0.9331343885485778,
+            "ci_hi": 0.9692713657217941,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.5542941954175744,
+            "ci_lo": 0.554055735868474,
+            "ci_hi": 0.5545326549666748,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.9968,
+            "ci_lo": 0.9903242728611651,
+            "ci_hi": 1.0032757271388348,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 49.84,
+            "ci_lo": 49.51621364305826,
+            "ci_hi": 50.16378635694175,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.14358133432202363,
+            "ci_lo": 0.1397283709594855,
+            "ci_hi": 0.14743429768456176,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.184072450734103,
+            "ci_lo": 0.17964742319300966,
+            "ci_hi": 0.18849747827519633,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.33805302290353306,
+            "ci_lo": 0.3298461613333292,
+            "ci_hi": 0.3462598844737369,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.9364753563676059,
+            "ci_lo": 0.9134920183855477,
+            "ci_hi": 0.9594586943496641,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.9975999999999999,
+            "ci_lo": 0.9909365317475252,
+            "ci_hi": 1.0042634682524747,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "usps_0.5_wkm": {
+      "dataset": "usps",
+      "setting": "0.5",
+      "method": "wkm",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 500.0,
+          "ci_lo": 500.0,
+          "ci_hi": 500.0,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 10.0,
+          "ci_lo": 10.0,
+          "ci_hi": 10.0,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.018036072144288578,
+          "ci_lo": 0.018036072144288578,
+          "ci_hi": 0.018036072144288578,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 2440688.743625462,
+          "ci_lo": 2419568.1726881443,
+          "ci_hi": 2461809.31456278,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 4660252.39235075,
+          "ci_lo": 4639909.734096227,
+          "ci_hi": 4680595.050605273,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 0.5237286898453191,
+          "ci_lo": 0.519163770511621,
+          "ci_hi": 0.5282936091790171,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.5215000987573697,
+            "ci_lo": 0.5146883810914982,
+            "ci_hi": 0.5283118164232412,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.003685897435897436,
+            "ci_lo": -0.0008188083797654932,
+            "ci_hi": 0.008190603251560364,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.0020444444444444442,
+            "ci_lo": -0.0004541657146432611,
+            "ci_hi": 0.004543054603532149,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.027200000000000002,
+            "ci_lo": 0.0001328640044114711,
+            "ci_hi": 0.054267135995588536,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 1.3599999999999999,
+            "ci_lo": 0.006643200220573187,
+            "ci_hi": 2.713356799779427,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 4
+          },
+          "gini_all_1pct": {
+            "mean": 0.9729777777777778,
+            "ci_lo": 0.9611828330530958,
+            "ci_hi": 0.9847727225024598,
+            "n_valid": 4
+          },
+          "precision_5pct": {
+            "mean": 0.008150048092337287,
+            "ci_lo": 0.006151538588463308,
+            "ci_hi": 0.010148557596211267,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.022595555555555556,
+            "ci_lo": 0.01705479898437072,
+            "ci_hi": 0.028136312126740393,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.5248,
+            "ci_lo": 0.4923452686998299,
+            "ci_hi": 0.5572547313001701,
+            "n_valid": 5
+          }
+        },
+        "weight": {
+          "auroc": {
+            "mean": 0.5327842628934241,
+            "ci_lo": 0.5245250012079283,
+            "ci_hi": 0.5410435245789198,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.02090355346648105,
+            "ci_lo": 0.01968048115684645,
+            "ci_hi": 0.02212662577611565,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.011594504322741488,
+            "ci_lo": 0.010916106881664162,
+            "ci_hi": 0.012272901763818815,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.1312,
+            "ci_lo": 0.11152050695545837,
+            "ci_hi": 0.15087949304454165,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 6.5600000000000005,
+            "ci_lo": 5.576025347772918,
+            "ci_hi": 7.543974652227083,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.27679352793430123,
+            "ci_lo": 0.26644406454706615,
+            "ci_hi": 0.2871429913215363,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.42467577567233306,
+            "ci_lo": 0.40243500202700816,
+            "ci_hi": 0.44691654931765795,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.020849321444604735,
+            "ci_lo": 0.019781596499838055,
+            "ci_hi": 0.021917046389371416,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.05780358540953081,
+            "ci_lo": 0.05484337731821767,
+            "ci_hi": 0.060763793500843946,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.8656,
+            "ci_lo": 0.8541658992360519,
+            "ci_hi": 0.8770341007639482,
+            "n_valid": 5
+          }
+        },
+        "joint": {
+          "auroc": {
+            "mean": 0.5354167890430839,
+            "ci_lo": 0.5296219964115546,
+            "ci_hi": 0.5412115816746131,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.00923076923076923,
+            "ci_lo": 0.00576249535947054,
+            "ci_hi": 0.01269904310206792,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.00512,
+            "ci_lo": 0.0031962640927196617,
+            "ci_hi": 0.007043735907280339,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.1952,
+            "ci_lo": 0.141776694022302,
+            "ci_hi": 0.24862330597769802,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 9.760000000000002,
+            "ci_lo": 7.0888347011151005,
+            "ci_hi": 12.431165298884903,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.623063877642825,
+            "ci_lo": 0.5287772896992258,
+            "ci_hi": 0.7173504655864242,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.8248054430949168,
+            "ci_lo": 0.7829974141073157,
+            "ci_hi": 0.8666134720825178,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.01946136582237897,
+            "ci_lo": 0.018026835636514974,
+            "ci_hi": 0.020895896008242962,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.053955555555555555,
+            "ci_lo": 0.04997840031136907,
+            "ci_hi": 0.05793271079974204,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.9088,
+            "ci_lo": 0.8859317984721038,
+            "ci_hi": 0.9316682015278963,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "usps_iid_kfed": {
+      "dataset": "usps",
+      "setting": "iid",
+      "method": "kfed",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 200.0,
+          "ci_lo": 200.0,
+          "ci_hi": 200.0,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 4.0,
+          "ci_lo": 4.0,
+          "ci_hi": 4.0,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.01507537688442211,
+          "ci_lo": 0.01507537688442211,
+          "ci_hi": 0.01507537688442211,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 3034596.841845332,
+          "ci_lo": 3011537.6861060965,
+          "ci_hi": 3057655.997584568,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 3406271.928771199,
+          "ci_lo": 3393463.4379944974,
+          "ci_hi": 3419080.419547901,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 0.890892784935702,
+          "ci_lo": 0.8842358834825473,
+          "ci_hi": 0.8975496863888567,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.36559578231292517,
+            "ci_lo": 0.36391611264396206,
+            "ci_hi": 0.36727545198188827,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "gini_all_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "precision_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "usps_iid_wgmm": {
+      "dataset": "usps",
+      "setting": "iid",
+      "method": "wgmm",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 490.0,
+          "ci_lo": 488.5626700068727,
+          "ci_hi": 491.4373299931273,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 9.8,
+          "ci_lo": 9.771253400137454,
+          "ci_hi": 9.828746599862548,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.018049176251536365,
+          "ci_lo": 0.018045115974593656,
+          "ci_hi": 0.018053236528479073,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 476462.5176108678,
+          "ci_lo": 470993.133684733,
+          "ci_hi": 481931.9015370026,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.9056660265040506,
+            "ci_lo": 0.893908216699823,
+            "ci_hi": 0.9174238363082782,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 1.0,
+            "ci_lo": 0.9999999999999999,
+            "ci_hi": 1.0000000000000002,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.5542883447242158,
+            "ci_lo": 0.5541949510371321,
+            "ci_hi": 0.5543817384112996,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 50.0,
+            "ci_lo": 50.0,
+            "ci_hi": 50.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.12769824528236792,
+            "ci_lo": 0.12362044357604234,
+            "ci_hi": 0.1317760469886935,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.12302779166681362,
+            "ci_lo": 0.12055723952720633,
+            "ci_hi": 0.1254983438064209,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.3251033236761483,
+            "ci_lo": 0.32041370785150813,
+            "ci_hi": 0.3297929395007885,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.9006733471656954,
+            "ci_lo": 0.8877957423927472,
+            "ci_hi": 0.9135509519386436,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          }
+        },
+        "weight": {
+          "auroc": {
+            "mean": 0.5204961664196706,
+            "ci_lo": 0.517080683395974,
+            "ci_hi": 0.5239116494433671,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.0018994443861524647,
+            "ci_lo": -0.000928051553835739,
+            "ci_hi": 0.004726940326140669,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.0010526856030651703,
+            "ci_lo": -0.0005138571022180408,
+            "ci_hi": 0.0026192283083483815,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.04560000000000001,
+            "ci_lo": -0.021825899354053845,
+            "ci_hi": 0.11302589935405385,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 2.2800000000000002,
+            "ci_lo": -1.0912949677026922,
+            "ci_hi": 5.651294967702693,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.8747863247863247,
+            "ci_lo": 0.6474548806923239,
+            "ci_hi": 1.1021177688803254,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.9283333333333333,
+            "ci_lo": 0.8430583424611353,
+            "ci_hi": 1.0136083242055314,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.014547682591765065,
+            "ci_lo": 0.013688971503641472,
+            "ci_hi": 0.015406393679888658,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.04030240967030842,
+            "ci_lo": 0.0379226603621319,
+            "ci_hi": 0.04268215897848494,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.46799999999999997,
+            "ci_lo": 0.4301750748638412,
+            "ci_hi": 0.5058249251361587,
+            "n_valid": 5
+          }
+        },
+        "diagonal": {
+          "auroc": {
+            "mean": 0.7480649216801061,
+            "ci_lo": 0.7397150643172299,
+            "ci_hi": 0.7564147790429823,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.554288344724216,
+            "ci_lo": 0.5541949510371322,
+            "ci_hi": 0.5543817384112997,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 50.0,
+            "ci_lo": 50.0,
+            "ci_hi": 50.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.11758070907249021,
+            "ci_lo": 0.11535345868882253,
+            "ci_hi": 0.1198079594561579,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.07962597887986973,
+            "ci_lo": 0.07503367907690721,
+            "ci_hi": 0.08421827868283226,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.2556749693035408,
+            "ci_lo": 0.2514550887362828,
+            "ci_hi": 0.25989484987079875,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.7083277917549494,
+            "ci_lo": 0.6967236588765535,
+            "ci_hi": 0.7199319246333453,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          }
+        },
+        "joint": {
+          "auroc": {
+            "mean": 0.9056659225889232,
+            "ci_lo": 0.8939078555090575,
+            "ci_hi": 0.9174239896687889,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.5542883447242158,
+            "ci_lo": 0.5541949510371321,
+            "ci_hi": 0.5543817384112996,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 50.0,
+            "ci_lo": 50.0,
+            "ci_hi": 50.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.14308768576857767,
+            "ci_lo": 0.13910986663910302,
+            "ci_hi": 0.1470655048980523,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.17326307146654552,
+            "ci_lo": 0.17166697457766117,
+            "ci_hi": 0.17485916835542986,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.3251033236761483,
+            "ci_lo": 0.32041370785150813,
+            "ci_hi": 0.3297929395007885,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.9006733471656954,
+            "ci_lo": 0.8877957423927472,
+            "ci_hi": 0.9135509519386436,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 1.0,
+            "ci_lo": 1.0,
+            "ci_hi": 1.0,
+            "n_valid": 5
+          }
+        }
+      }
+    },
+    "usps_iid_wkm": {
+      "dataset": "usps",
+      "setting": "iid",
+      "method": "wkm",
+      "n_units": 25,
+      "structure": {
+        "n_records": {
+          "mean": 500.0,
+          "ci_lo": 500.0,
+          "ci_hi": 500.0,
+          "n_valid": 5
+        },
+        "n_eligible": {
+          "mean": 50.0,
+          "ci_lo": 50.0,
+          "ci_hi": 50.0,
+          "n_valid": 5
+        },
+        "mean_components_per_client": {
+          "mean": 10.0,
+          "ci_lo": 10.0,
+          "ci_hi": 10.0,
+          "n_valid": 5
+        },
+        "chance_precision": {
+          "mean": 0.018036072144288578,
+          "ci_lo": 0.018036072144288578,
+          "ci_hi": 0.018036072144288578,
+          "n_valid": 5
+        },
+        "median_intra_nearest_q6": {
+          "mean": 2727843.57390992,
+          "ci_lo": 2696274.1656152243,
+          "ci_hi": 2759412.982204616,
+          "n_valid": 5
+        },
+        "median_all_pair_mean_q6": {
+          "mean": 4322287.661748758,
+          "ci_lo": 4308857.959891996,
+          "ci_hi": 4335717.363605519,
+          "n_valid": 5
+        },
+        "intra_over_global_ratio": {
+          "mean": 0.6311113894065314,
+          "ci_lo": 0.6253748995549799,
+          "ci_hi": 0.636847879258083,
+          "n_valid": 5
+        }
+      },
+      "fields": {
+        "mean": {
+          "auroc": {
+            "mean": 0.4546128401995465,
+            "ci_lo": 0.45429362217673375,
+            "ci_hi": 0.45493205822235927,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "gini_all_1pct": {
+            "mean": null,
+            "ci_lo": null,
+            "ci_hi": null,
+            "n_valid": 0
+          },
+          "precision_5pct": {
+            "mean": 3.206155819172812e-05,
+            "ci_lo": -1.6695146322271182e-05,
+            "ci_hi": 8.081826270572742e-05,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 8.888888888888889e-05,
+            "ci_lo": -4.628636567036786e-05,
+            "ci_hi": 0.00022406414344814564,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.004,
+            "ci_lo": -0.002082886455166553,
+            "ci_hi": 0.010082886455166553,
+            "n_valid": 5
+          }
+        },
+        "weight": {
+          "auroc": {
+            "mean": 0.4817023504399093,
+            "ci_lo": 0.48018399091091307,
+            "ci_hi": 0.4832207099689055,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.016853260198946684,
+            "ci_lo": 0.016130361063440835,
+            "ci_hi": 0.017576159334452533,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.00934794165701576,
+            "ci_lo": 0.008946973603188515,
+            "ci_hi": 0.009748909710843004,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.0352,
+            "ci_lo": 0.021418088939394626,
+            "ci_hi": 0.04898191106060538,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 1.7600000000000002,
+            "ci_lo": 1.0709044469697315,
+            "ci_hi": 2.449095553030269,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.25317006562765226,
+            "ci_lo": 0.24168229465764077,
+            "ci_hi": 0.26465783659766373,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.3824607242857931,
+            "ci_lo": 0.36019102842905537,
+            "ci_hi": 0.4047304201425308,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.01688708873149868,
+            "ci_lo": 0.016205952920229624,
+            "ci_hi": 0.017568224542767734,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.0468185153364839,
+            "ci_lo": 0.04493010414061884,
+            "ci_hi": 0.04870692653234896,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.8688,
+            "ci_lo": 0.8399677170864404,
+            "ci_hi": 0.8976322829135597,
+            "n_valid": 5
+          }
+        },
+        "joint": {
+          "auroc": {
+            "mean": 0.5474656927346939,
+            "ci_lo": 0.5471704658741174,
+            "ci_hi": 0.5477609195952704,
+            "n_valid": 5
+          },
+          "precision_1pct": {
+            "mean": 0.01967948717948718,
+            "ci_lo": 0.018796300292248398,
+            "ci_hi": 0.020562674066725965,
+            "n_valid": 5
+          },
+          "recall_1pct": {
+            "mean": 0.010915555555555557,
+            "ci_lo": 0.010425681228767112,
+            "ci_hi": 0.011405429882344002,
+            "n_valid": 5
+          },
+          "coverage_ge1_1pct": {
+            "mean": 0.37120000000000003,
+            "ci_lo": 0.33893584422473205,
+            "ci_hi": 0.403464155775268,
+            "n_valid": 5
+          },
+          "n_covered_ge1_1pct": {
+            "mean": 18.560000000000002,
+            "ci_lo": 16.946792211236605,
+            "ci_hi": 20.1732077887634,
+            "n_valid": 5
+          },
+          "top_group_share_1pct": {
+            "mean": 0.4319322590674915,
+            "ci_lo": 0.38114553899906584,
+            "ci_hi": 0.48271897913591716,
+            "n_valid": 5
+          },
+          "gini_all_1pct": {
+            "mean": 0.6966199600250933,
+            "ci_lo": 0.6601927016767456,
+            "ci_hi": 0.733047218373441,
+            "n_valid": 5
+          },
+          "precision_5pct": {
+            "mean": 0.0196344982366143,
+            "ci_lo": 0.01942271970535684,
+            "ci_hi": 0.019846276767871762,
+            "n_valid": 5
+          },
+          "recall_5pct": {
+            "mean": 0.05443555555555555,
+            "ci_lo": 0.05384841134311819,
+            "ci_hi": 0.05502269976799291,
+            "n_valid": 5
+          },
+          "coverage_ge1_5pct": {
+            "mean": 0.9096,
+            "ci_lo": 0.8708728203652949,
+            "ci_hi": 0.948327179634705,
+            "n_valid": 5
+          }
+        }
+      }
+    }
+  }
+}

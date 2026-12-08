@@ -1,0 +1,472 @@
+{
+  "schema": "ifipsec2027.e1.coverage.v1",
+  "valid": true,
+  "plan_sha256": "16741a6d85a3f553fd44aacb4677c2794a6a7b1617e25f42811340f0d0fa215d",
+  "source_sha256": {
+    "audit_linkage_coverage.py": "cf8a267e333abad80e48bdee8b2a1e14b44600458d3c64ef9f521bd2d9bf0050",
+    "coverage_metrics.py": "8ce52796549b4139d7931a549ec10a02593c2380b7a7a79ea9bee339b08223c3",
+    "cosa_inputs.py": "b9c28cbcd6aea8805a7a21c5ecb46e89d82ec8ab3392d75340a6a3c8a9fd8f3d",
+    "external_inputs.py": "d48b6a2c5e0f21d112c4cc0a0097d7d32b2638b88fe6f892fef8a4b7e19179ff"
+  },
+  "summarizer_sha256": "a0dd2ef0ba05f9ab9ccea60ca33e9fb4439490595c75d2e427dfd0fa793b9868",
+  "units_file_sha256": {
+    "digits/wkm": "46d37fc11addbdceb70922002f891e18952387e405112e566674bc4f91f28e09",
+    "digits/wgmm": "b33b3e113afe0df3a46420e23d7b770f6eba6844f52346bdd5f9e73d22503f69",
+    "digits/kfed": "2dc01a17d99f8332ed1d36ab68d9607ab40eb69c20530189ebd3bb6df3325ecc",
+    "digits/efdpc": "7ef69639d298ece776a7d401c72f4a65f9d1805f9985a6501701fc73b2f2fc76",
+    "reuters/wkm": "99ce3197d764759666c981ee2295dfaa86330139d560c376412ecd0976221a03",
+    "reuters/wgmm": "5afffdc9dddc2406661711a7636ed7a801e5481f1e0916a99c7b686c68afdd58",
+    "reuters/kfed": "1482b64ee3ba3132bf53085d42690508ac0f30c77edbd80d339ef1566080dcd5",
+    "reuters/efdpc": "b7aeb2b99e5b3cf209ce5f921bbab018b044d898b16088007a368a099c14fe14",
+    "usps/wkm": "43d99aab81ddab9e0dd5d8c212b15fc3c4a1819973fc9309a030b39603f0213c",
+    "usps/wgmm": "8fd9250955bb38cc1f95ab034f547f88ac762c96345670cf0f9de73f0260c53a",
+    "usps/kfed": "399a3caf38c58acb4151211a93db922566d19b2301f707cc0286178ce59656e8",
+    "usps/efdpc": "1dc13463af16a9ee722e476a3a6ced1d9664efcd0cc2b1997bf7787007342eef"
+  },
+  "counts": {
+    "data_method_files": 12,
+    "cells": 176,
+    "unit_metric_records": 8800,
+    "panel_views": {
+      "A": 600,
+      "B": 400,
+      "C": 300
+    },
+    "checked_precision_comparisons": {
+      "unit": 2650,
+      "partition": 740
+    },
+    "max_precision_regression_error": 4.440892098500626e-16,
+    "cross_cohort_logistic_fits": {
+      "A": 24,
+      "B": 16
+    },
+    "usps_local_fits_for_reconstruction": 5000,
+    "external_archive_replays_per_method": 150,
+    "new_global_cosa_fits": 0,
+    "encrypted_sessions": 0
+  },
+  "paper": {
+    "clean_mean": {
+      "digits": {
+        "wkm": {
+          "n_clients": 10.0,
+          "n_eligible": 10.0,
+          "chance_precision": 0.09090909090909091,
+          "precision": 0.0,
+          "true_pair_recall": 0.0,
+          "n_covered_any": 0.0,
+          "coverage_any": 0.0,
+          "n_covered_ge1": 0.0,
+          "coverage_ge1": 0.0,
+          "eligible_coverage_any": 0.0,
+          "eligible_coverage_ge1": 0.0,
+          "top_group_size": 2.0,
+          "top_group_share": null,
+          "top10_share": null,
+          "max_client_share": null,
+          "gini_all": null,
+          "gini_eligible": null
+        },
+        "wgmm": {
+          "n_clients": 10.0,
+          "n_eligible": 10.0,
+          "chance_precision": 0.09090909090909091,
+          "precision": 0.35760000000000003,
+          "true_pair_recall": 0.03973333333333333,
+          "n_covered_any": 2.2800000000000002,
+          "coverage_any": 0.22800000000000004,
+          "n_covered_ge1": 2.2800000000000002,
+          "coverage_ge1": 0.22800000000000004,
+          "eligible_coverage_any": 0.22800000000000004,
+          "eligible_coverage_ge1": 0.22800000000000004,
+          "top_group_size": 2.0,
+          "top_group_share": 0.9383331350910901,
+          "top10_share": null,
+          "max_client_share": 0.7276684147620098,
+          "gini_all": 0.8308742718850116,
+          "gini_eligible": 0.8308742718850116,
+          "classification": "concentrated"
+        },
+        "kfed": {
+          "n_clients": 10.0,
+          "n_eligible": 10.0,
+          "chance_precision": 0.07692307692307691,
+          "precision": 0.0,
+          "true_pair_recall": 0.0,
+          "n_covered_any": 0.0,
+          "coverage_any": 0.0,
+          "n_covered_ge1": 0.0,
+          "coverage_ge1": 0.0,
+          "eligible_coverage_any": 0.0,
+          "eligible_coverage_ge1": 0.0,
+          "top_group_size": 2.0,
+          "top_group_share": null,
+          "top10_share": null,
+          "max_client_share": null,
+          "gini_all": null,
+          "gini_eligible": null
+        },
+        "efdpc": {
+          "n_clients": 10.0,
+          "n_eligible": 10.0,
+          "chance_precision": 0.09090909090909091,
+          "precision": 0.0,
+          "true_pair_recall": 0.0,
+          "n_covered_any": 0.0,
+          "coverage_any": 0.0,
+          "n_covered_ge1": 0.0,
+          "coverage_ge1": 0.0,
+          "eligible_coverage_any": 0.0,
+          "eligible_coverage_ge1": 0.0,
+          "top_group_size": 2.0,
+          "top_group_share": null,
+          "top10_share": null,
+          "max_client_share": null,
+          "gini_all": null,
+          "gini_eligible": null
+        }
+      },
+      "reuters": {
+        "wkm": {
+          "n_clients": 50.0,
+          "n_eligible": 50.0,
+          "chance_precision": 0.015075376884422112,
+          "precision": 0.003919597989949748,
+          "true_pair_recall": 0.0026000000000000003,
+          "n_covered_any": 0.78,
+          "coverage_any": 0.015600000000000003,
+          "n_covered_ge1": 0.78,
+          "coverage_ge1": 0.015600000000000003,
+          "eligible_coverage_any": 0.015600000000000003,
+          "eligible_coverage_ge1": 0.015600000000000003,
+          "top_group_size": 5.0,
+          "top_group_share": 1.0,
+          "top10_share": 1.0,
+          "max_client_share": 0.8533333333333333,
+          "gini_all": 0.9719999999999999,
+          "gini_eligible": 0.9719999999999999
+        },
+        "wgmm": {
+          "n_clients": 50.0,
+          "n_eligible": 50.0,
+          "chance_precision": 0.015075376884422112,
+          "precision": 0.7088442211055277,
+          "true_pair_recall": 0.4702,
+          "n_covered_any": 25.3,
+          "coverage_any": 0.506,
+          "n_covered_ge1": 25.3,
+          "coverage_ge1": 0.506,
+          "eligible_coverage_any": 0.506,
+          "eligible_coverage_ge1": 0.506,
+          "top_group_size": 5.0,
+          "top_group_share": 0.21527217036308416,
+          "top10_share": 0.4305443407261683,
+          "max_client_share": 0.04305443407261683,
+          "gini_all": 0.5285669366696399,
+          "gini_eligible": 0.5285669366696399,
+          "classification": "skewed"
+        },
+        "kfed": {
+          "n_clients": 50.0,
+          "n_eligible": 50.0,
+          "chance_precision": 0.0101010101010101,
+          "precision": 0.0,
+          "true_pair_recall": 0.0,
+          "n_covered_any": 0.0,
+          "coverage_any": 0.0,
+          "n_covered_ge1": 0.0,
+          "coverage_ge1": 0.0,
+          "eligible_coverage_any": 0.0,
+          "eligible_coverage_ge1": 0.0,
+          "top_group_size": 5.0,
+          "top_group_share": null,
+          "top10_share": null,
+          "max_client_share": null,
+          "gini_all": null,
+          "gini_eligible": null
+        },
+        "efdpc": {
+          "n_clients": 50.0,
+          "n_eligible": 50.0,
+          "chance_precision": 0.015075376884422112,
+          "precision": 0.007939698492462312,
+          "true_pair_recall": 0.005266666666666667,
+          "n_covered_any": 1.52,
+          "coverage_any": 0.030400000000000003,
+          "n_covered_ge1": 1.52,
+          "coverage_ge1": 0.030400000000000003,
+          "eligible_coverage_any": 0.030400000000000003,
+          "eligible_coverage_ge1": 0.030400000000000003,
+          "top_group_size": 5.0,
+          "top_group_share": 1.0,
+          "top10_share": 1.0,
+          "max_client_share": 0.7533333333333332,
+          "gini_all": 0.966,
+          "gini_eligible": 0.966
+        }
+      },
+      "usps": {
+        "wkm": {
+          "n_clients": 50.0,
+          "n_eligible": 50.0,
+          "chance_precision": 0.018036072144288574,
+          "precision": 0.053509615384615385,
+          "true_pair_recall": 0.02968,
+          "n_covered_any": 12.739999999999998,
+          "coverage_any": 0.2548,
+          "n_covered_ge1": 12.739999999999998,
+          "coverage_ge1": 0.2548,
+          "eligible_coverage_any": 0.2548,
+          "eligible_coverage_ge1": 0.2548,
+          "top_group_size": 5.0,
+          "top_group_share": 0.8205759519367153,
+          "top10_share": 0.9530847444303567,
+          "max_client_share": 0.30380308838142234,
+          "gini_all": 0.8824719320022535,
+          "gini_eligible": 0.8824719320022535
+        },
+        "wgmm": {
+          "n_clients": 50.0,
+          "n_eligible": 50.0,
+          "chance_precision": 0.018053081717120258,
+          "precision": 1.0,
+          "true_pair_recall": 0.5541555506928975,
+          "n_covered_any": 35.12,
+          "coverage_any": 0.7024,
+          "n_covered_ge1": 35.12,
+          "coverage_ge1": 0.7024,
+          "eligible_coverage_any": 0.7024,
+          "eligible_coverage_ge1": 0.7024,
+          "top_group_size": 5.0,
+          "top_group_share": 0.1584576872555723,
+          "top10_share": 0.3169153745111446,
+          "max_client_share": 0.031691537451114464,
+          "gini_all": 0.3534539075603458,
+          "gini_eligible": 0.3534539075603458,
+          "classification": "broad"
+        },
+        "kfed": {
+          "n_clients": 50.0,
+          "n_eligible": 50.0,
+          "chance_precision": 0.015075376884422112,
+          "precision": 0.010653266331658293,
+          "true_pair_recall": 0.007066666666666667,
+          "n_covered_any": 1.7199999999999995,
+          "coverage_any": 0.0344,
+          "n_covered_ge1": 1.7199999999999995,
+          "coverage_ge1": 0.0344,
+          "eligible_coverage_any": 0.0344,
+          "eligible_coverage_ge1": 0.0344,
+          "top_group_size": 5.0,
+          "top_group_share": 1.0,
+          "top10_share": 1.0,
+          "max_client_share": 0.7046666666666667,
+          "gini_all": 0.9656533333333333,
+          "gini_eligible": 0.9656533333333333
+        },
+        "efdpc": {
+          "n_clients": 50.0,
+          "n_eligible": 50.0,
+          "chance_precision": 0.01807584961293486,
+          "precision": 0.09327786839519794,
+          "true_pair_recall": 0.051629948058481645,
+          "n_covered_any": 25.919999999999998,
+          "coverage_any": 0.5184,
+          "n_covered_ge1": 25.919999999999998,
+          "coverage_ge1": 0.5184,
+          "eligible_coverage_any": 0.5184,
+          "eligible_coverage_ge1": 0.5184,
+          "top_group_size": 5.0,
+          "top_group_share": 0.526646096950586,
+          "top10_share": 0.7340993774480246,
+          "max_client_share": 0.16722041059641002,
+          "gini_all": 0.720698217547471,
+          "gini_eligible": 0.720698217547471
+        }
+      }
+    },
+    "paired_max_single": {
+      "reuters": {
+        "precision": {
+          "mean": -0.0006030150753768826,
+          "ci95": [
+            -0.0019671299474497018,
+            0.0007610997966959368
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "true_pair_recall": {
+          "mean": -0.0003999999999999981,
+          "ci95": [
+            -0.0013048628651416336,
+            0.0005048628651416373
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "coverage_any": {
+          "mean": 0.012400000000000005,
+          "ci95": [
+            -0.00021410423754949538,
+            0.025014104237549503
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "coverage_ge1": {
+          "mean": 0.012400000000000005,
+          "ci95": [
+            -0.00021410423754949538,
+            0.025014104237549503
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "n_covered_any": {
+          "mean": 0.62,
+          "ci95": [
+            -0.010705211877474974,
+            1.250705211877475
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "n_covered_ge1": {
+          "mean": 0.62,
+          "ci95": [
+            -0.010705211877474974,
+            1.250705211877475
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "eligible_coverage_any": {
+          "mean": 0.012400000000000005,
+          "ci95": [
+            -0.00021410423754949538,
+            0.025014104237549503
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "eligible_coverage_ge1": {
+          "mean": 0.012400000000000005,
+          "ci95": [
+            -0.00021410423754949538,
+            0.025014104237549503
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        }
+      },
+      "usps": {
+        "precision": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "true_pair_recall": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "coverage_any": {
+          "mean": 0.006000000000000004,
+          "ci95": [
+            0.0012788852875321617,
+            0.010721114712467845
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "coverage_ge1": {
+          "mean": 0.006000000000000004,
+          "ci95": [
+            0.0012788852875321617,
+            0.010721114712467845
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "n_covered_any": {
+          "mean": 0.3,
+          "ci95": [
+            0.06394426437660802,
+            0.5360557356233919
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "n_covered_ge1": {
+          "mean": 0.3,
+          "ci95": [
+            0.06394426437660802,
+            0.5360557356233919
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "eligible_coverage_any": {
+          "mean": 0.006000000000000004,
+          "ci95": [
+            0.0012788852875321617,
+            0.010721114712467845
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        },
+        "eligible_coverage_ge1": {
+          "mean": 0.006000000000000004,
+          "ci95": [
+            0.0012788852875321617,
+            0.010721114712467845
+          ],
+          "n_partitions": 10,
+          "n_total_partitions": 10,
+          "n_valid_units": 50,
+          "n_total_units": 50
+        }
+      }
+    }
+  }
+}
