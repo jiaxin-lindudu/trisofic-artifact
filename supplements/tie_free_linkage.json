@@ -1,0 +1,47 @@
+{
+  "schema": "trisofic.ifipsec2027.tie-free-linkage.v1",
+  "definition": "top ceil(1% * n_positive) pairs among distance>0 pairs; coverage counts clients with at least one same-client selected pair",
+  "source": "results/paper_campaign_20261124/numeric/private_inputs + results/ifipsec2027_linkage_coverage_20261203/units",
+  "units": "25 fixture-backed units per Digits/Reuters cell (5 partitions x 5 starts); USPS tie share from 50 aggregate units because per-unit means were not retained",
+  "cells": {
+    "digits_wgmm": {
+      "n_units": 25,
+      "metric_precision_mean": 0.3936,
+      "tie_free_precision_mean": 0.1392,
+      "coverage_mean": 0.236,
+      "tie_free_coverage_mean": 0.172,
+      "zero_distance_pair_share_mean": 0.002715151515151533
+    },
+    "reuters_wgmm": {
+      "n_units": 25,
+      "metric_precision_mean": 0.681608040201005,
+      "tie_free_precision_mean": 0.3453266331658291,
+      "coverage_mean": 0.48879999999999996,
+      "tie_free_coverage_mean": 0.4704,
+      "zero_distance_pair_share_mean": 0.0034070351758793958
+    },
+    "usps_wgmm": {
+      "n_units": 50,
+      "metric_precision_mean": 1.0,
+      "tie_share_mean": 0.01196,
+      "n_units_with_no_pairs_below_cut": 50,
+      "tie_free_precision": "not_estimable because every selected pair is tied at distance zero"
+    },
+    "digits_wkm": {
+      "n_units": 25,
+      "metric_precision_mean": 0.0,
+      "tie_free_precision_mean": 0.0,
+      "coverage_mean": 0.0,
+      "tie_free_coverage_mean": 0.0,
+      "zero_distance_pair_share_mean": 0.0
+    },
+    "reuters_wkm": {
+      "n_units": 25,
+      "metric_precision_mean": 0.0038190954773869345,
+      "tie_free_precision_mean": 0.0038190954773869345,
+      "coverage_mean": 0.0152,
+      "tie_free_coverage_mean": 0.0152,
+      "zero_distance_pair_share_mean": 0.0
+    }
+  }
+}

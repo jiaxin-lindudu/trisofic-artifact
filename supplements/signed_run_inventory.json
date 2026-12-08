@@ -1,0 +1,27 @@
+{
+  "schema": "trisofic.ifipsec2027.signed-run-inventory.v1",
+  "source": "manuscript/appendix.tex (cohort composition) and reports/trisofic_evidence_boundary_20261206.md",
+  "cohorts": {
+    "initial": 300,
+    "extended_five_dataset": 2600,
+    "weight_inflation": 10,
+    "letter_tail": 3
+  },
+  "entries_total": 2913,
+  "duplicate_reused_letter_receipt": 1,
+  "distinct_sessions": 2912,
+  "extended_datasets": [
+    "digits",
+    "reuters",
+    "usps",
+    "gesture",
+    "letter"
+  ],
+  "process_level_receipts": {
+    "reuters_ablations": 110,
+    "usps": 4,
+    "total": 114
+  },
+  "stored_wire_frames": false,
+  "note": "2,912 distinct frozen-configuration sessions; the 2,600 extended receipts reuse one Letter receipt. Only 114 sessions have process-level receipts; no full wire frames were retained."
+}

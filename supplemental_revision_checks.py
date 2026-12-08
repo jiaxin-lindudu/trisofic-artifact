@@ -99,7 +99,31 @@ def verify_protocol_hardening(directory: Path) -> None:
     print("Hardening: four tests, 176.51/101.01/24.20/1.03 MB ladder, rolled-back third guard, decode boundaries, and fixed-prior summary checked.")
 
 
+def verify_tie_free_linkage(directory: Path) -> None:
+    rec = _read(directory, "tie_free_linkage.json")
+    require(rec["schema"] == "trisofic.ifipsec2027.tie-free-linkage.v1", "Tie-free schema")
+    cells = rec["cells"]
+    require(f'{cells["digits_wgmm"]["tie_free_precision_mean"]:.4f}' == "0.1392", "Digits tie-free")
+    require(f'{cells["reuters_wgmm"]["tie_free_precision_mean"]:.4f}' == "0.3453", "Reuters tie-free")
+    require(cells["usps_wgmm"]["n_units_with_no_pairs_below_cut"] == 50, "USPS tie-only units")
+    require(cells["usps_wgmm"]["tie_free_precision"].startswith("not_estimable"), "USPS tie-free status")
+    print("Tie-free linkage: Digits 0.1392, Reuters 0.3453; USPS WGMM is tie-only in 50/50 units.")
+
+
+def verify_signed_run_inventory(directory: Path) -> None:
+    rec = _read(directory, "signed_run_inventory.json")
+    require(rec["schema"] == "trisofic.ifipsec2027.signed-run-inventory.v1", "Inventory schema")
+    cohorts = rec["cohorts"]
+    require(sum(cohorts.values()) == rec["entries_total"] == 2913, "Inventory entries")
+    require(rec["entries_total"] - rec["duplicate_reused_letter_receipt"] == rec["distinct_sessions"] == 2912,
+            "Distinct sessions")
+    require(rec["process_level_receipts"]["total"] == 114, "Process-level receipts")
+    print("Signed-run inventory: 300+2,600+10+3 entries, 2,912 distinct sessions, 114 process-level receipts.")
+
+
 def verify_revision_supplements(directory: Path) -> None:
     verify_quota_dose(directory)
     verify_baseline_table(directory)
     verify_protocol_hardening(directory)
+    verify_tie_free_linkage(directory)
+    verify_signed_run_inventory(directory)
